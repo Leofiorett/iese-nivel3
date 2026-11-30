@@ -2,12 +2,18 @@
 import { computed, onMounted, ref } from 'vue'
 import { RouterLink } from 'vue-router'
 import { api, mediaUrl } from '../api'
+import AcademicBanner from '../components/AcademicBanner.vue'
 import type { Program, SourceFile } from '../types'
 
 const props = defineProps<{ track: string }>()
 const programa = ref<Program | null>(null)
 const fuentes = ref<Record<string, SourceFile>>({})
 const pdf = computed(() => fuentes.value[`programa_${props.track}`])
+const bannerImage = computed(() =>
+  props.track === 'general'
+    ? 'content/images/general-p5-foto-a.jpg'
+    : 'content/images/itm-p2-000.jpg',
+)
 
 onMounted(() => {
   void Promise.all([
@@ -23,22 +29,21 @@ onMounted(() => {
 <template>
   <div v-if="programa" class="space-y-6">
     <RouterLink to="/" class="back-link">← Inicio</RouterLink>
-    <section class="hero !py-6">
-      <div class="hero-content">
-        <p class="eyebrow">Programa oficial</p>
-        <h1 class="mt-2 text-2xl font-extrabold leading-tight sm:text-3xl">{{ programa.titulo }}</h1>
-        <div class="mt-4 flex flex-wrap gap-2">
-          <span class="chip chip-soft">{{ programa.equivalencia }}</span>
-          <span class="chip chip-soft">{{ programa.carga_horaria }}</span>
-          <span v-if="programa.carga_acumulada" class="chip chip-soft">{{ programa.carga_acumulada }}</span>
-        </div>
+    <AcademicBanner
+      eyebrow="Plan de estudios oficial"
+      :title="programa.titulo"
+      subtitle="Contenidos, objetivos, evaluación y materiales de la Escuela de Idiomas del Ejército Argentino."
+      :image="bannerImage"
+      tone="blue"
+    >
+      <div class="mt-4 flex flex-wrap gap-2">
+        <span class="chip chip-soft">{{ programa.equivalencia }}</span>
+        <span class="chip chip-soft">{{ programa.carga_horaria }}</span>
+        <span v-if="programa.carga_acumulada" class="chip chip-soft">{{ programa.carga_acumulada }}</span>
       </div>
-      <div class="hero-content hidden justify-self-end lg:block">
-        <span class="text-7xl font-black text-white/20">N3</span>
-      </div>
-    </section>
+    </AcademicBanner>
 
-    <section class="card card-hover">
+    <section class="card card-hover border-l-4 border-l-[#b8912e]">
       <div class="mb-3 flex items-center gap-3">
         <span class="icon-box bg-blue-600">★</span>
         <h2 class="section-heading">Objetivo general</h2>
@@ -48,14 +53,14 @@ onMounted(() => {
     </section>
 
     <div class="mt-6 grid gap-5 lg:grid-cols-2">
-      <section v-if="programa.expectativas?.length" class="card">
-        <h2 class="mb-2 text-lg font-bold">Expectativas de logro</h2>
+      <section v-if="programa.expectativas?.length" class="card border-t-4 border-t-[#1d4ed8]">
+        <h2 class="section-heading mb-2 text-lg">Expectativas de logro</h2>
         <ul class="list-disc space-y-1 pl-5 text-sm">
           <li v-for="(texto, i) in programa.expectativas" :key="i">{{ texto }}</li>
         </ul>
       </section>
-      <section class="card">
-        <h2 class="mb-2 text-lg font-bold">Competencias temáticas</h2>
+      <section class="card border-t-4 border-t-[#0f766e]">
+        <h2 class="section-heading mb-2 text-lg">Competencias temáticas</h2>
         <ul class="list-disc space-y-1 pl-5 text-sm">
           <li v-for="(texto, i) in programa.competencias_tematicas ?? []" :key="i">{{ texto }}</li>
         </ul>
@@ -66,8 +71,8 @@ onMounted(() => {
           <li v-for="(texto, i) in programa.reflexion_intercultural" :key="i">{{ texto }}</li>
         </ul>
       </section>
-      <section class="card">
-        <h2 class="mb-2 text-lg font-bold">Gramática</h2>
+      <section class="card border-t-4 border-t-[#b8912e]">
+        <h2 class="section-heading mb-2 text-lg">Gramática</h2>
         <ul class="space-y-2 text-sm">
           <li v-for="(item, i) in programa.gramatica" :key="i" class="border-b border-slate-100 pb-2">
             <strong>{{ item.tema }}</strong>

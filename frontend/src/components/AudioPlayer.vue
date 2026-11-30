@@ -18,7 +18,7 @@ function hablar(): void {
 </script>
 
 <template>
-  <div class="soft-panel flex flex-wrap items-center gap-3 border border-blue-100 bg-blue-50/60">
+  <div class="soft-panel flex flex-wrap items-center gap-3 border-l-4 border-l-[#b8912e] bg-[#f4f7fb]">
     <span class="icon-box h-9 w-9 shrink-0 bg-blue-600">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
         <path d="M4 10v4m4-7v10m4-14v18m4-14v10m4-7v4" stroke="currentColor" stroke-width="2" stroke-linecap="round" />

@@ -363,3 +363,7 @@ export function mediaUrl(path: string): string {
   const prefix = STATIC ? `${BASE}media/` : '/media/'
   return path.replace(/^content\//, prefix)
 }
+
+export function assetUrl(name: string): string {
+  return `${BASE}${name.replace(/^\//, '')}`
+}

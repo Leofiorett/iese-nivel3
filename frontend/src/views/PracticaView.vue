@@ -2,6 +2,7 @@
 import { computed, onMounted, ref, watch } from 'vue'
 import { useRoute, RouterLink } from 'vue-router'
 import { api, profileId } from '../api'
+import AcademicBanner from '../components/AcademicBanner.vue'
 import type { ExamItem } from '../types'
 
 type PracticaItem = ExamItem & { key: string; track: string; parte: number; tarea: string }
@@ -57,17 +58,13 @@ onMounted(() => void cargar())
 <template>
   <div class="space-y-6">
     <RouterLink to="/" class="back-link">← Inicio</RouterLink>
-    <header class="flex flex-wrap items-center gap-4">
-      <span class="icon-box bg-sky-600">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="M5 12.5 10 17l9-10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-        </svg>
-      </span>
-      <div>
-        <h1 class="page-title">Práctica por tópico</h1>
-        <p class="page-subtitle">Ítems oficiales con corrección inmediata y repaso espaciado.</p>
-      </div>
-    </header>
+    <AcademicBanner
+      eyebrow="Banco de ítems oficial"
+      title="Práctica por tópico"
+      subtitle="Ítems de los modelos de examen con corrección inmediata y repaso espaciado."
+      image="content/images/itm-p2-014.jpg"
+      tone="blue"
+    />
     <div class="card flex flex-wrap gap-3">
       <select v-model="track" class="input max-w-56">
         <option value="">Ambas variantes</option>

@@ -1,7 +1,8 @@
 <script setup lang="ts">
-import { onMounted, ref, watch } from 'vue'
+import { computed, onMounted, ref, watch } from 'vue'
 import { RouterLink } from 'vue-router'
 import { api, mediaUrl, profileId } from '../api'
+import AcademicBanner from '../components/AcademicBanner.vue'
 import type { Exam, ExamTask } from '../types'
 
 const props = defineProps<{ track: string; tipo: string }>()
@@ -15,6 +16,16 @@ let recorder: MediaRecorder | null = null
 let chunks: Blob[] = []
 
 const parte = props.tipo === 'speaking' ? 5 : 4
+const bannerImage = computed(() => {
+  if (props.tipo === 'speaking') {
+    return props.track === 'itm'
+      ? 'content/images/itm-p5-000.jpg'
+      : 'content/images/general-p5-foto-b.jpg'
+  }
+  return props.track === 'itm'
+    ? 'content/images/itm-p2-000.jpg'
+    : 'content/images/general-p2-senal-10.jpg'
+})
 
 async function cargar(): Promise<void> {
   exam.value = await api<Exam>(`/examenes/${props.track}/${parte}`)
@@ -72,22 +83,16 @@ onMounted(() => void cargar())
 <template>
   <div class="space-y-6">
     <RouterLink to="/" class="back-link">← Inicio</RouterLink>
-    <header class="flex flex-wrap items-center gap-4">
-      <span class="icon-box" :class="tipo === 'writing' ? 'bg-indigo-600' : 'bg-rose-500'">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path v-if="tipo === 'writing'" d="m4 20 4-1 11-11-3-3L5 16l-1 4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
-          <path v-else d="M12 3a5 5 0 0 0-5 5v5a5 5 0 0 0 10 0V8a5 5 0 0 0-5-5Z" stroke="currentColor" stroke-width="2" />
-        </svg>
-      </span>
-      <div>
-        <p class="eyebrow text-blue-700">Producción · {{ track === 'itm' ? 'ITM' : 'General' }}</p>
-        <h1 class="page-title">{{ tipo === 'writing' ? 'Expresión escrita' : 'Producción oral' }}</h1>
-        <p class="page-subtitle">Consignas oficiales con modelo y rúbrica orientativa.</p>
-      </div>
-    </header>
+    <AcademicBanner
+      :eyebrow="`Producción · ${track === 'itm' ? 'ITM' : 'General'}`"
+      :title="tipo === 'writing' ? 'Expresión escrita' : 'Producción oral'"
+      subtitle="Consignas oficiales con modelo y rúbrica orientativa."
+      :image="bannerImage"
+      :tone="tipo === 'writing' ? 'blue' : 'gold'"
+    />
 
     <div v-if="exam" class="space-y-5">
-      <article v-for="tarea in exam.tareas" :key="tarea.id" class="card card-hover">
+      <article v-for="tarea in exam.tareas" :key="tarea.id" class="card card-hover border-l-4 border-l-[#1d4ed8]">
         <div class="mb-4 flex items-center gap-3">
           <span class="icon-box bg-blue-600">{{ tarea.numero }}</span>
           <div>
@@ -97,7 +102,9 @@ onMounted(() => void cargar())
         </div>
         <p class="text-sm font-medium text-slate-800">{{ tarea.instruccion_en }}</p>
         <p v-if="tarea.estimulo" class="soft-panel mt-3 whitespace-pre-line text-sm">{{ tarea.estimulo }}</p>
-        <img v-if="imagen(tarea)" :src="imagen(tarea)" class="my-3 max-h-80 rounded-xl border border-slate-200 object-contain" alt="Estímulo visual" />
+        <div v-if="imagen(tarea)" class="image-frame my-3">
+          <img :src="imagen(tarea)" class="max-h-80" alt="Estímulo visual" />
+        </div>
 
         <div v-for="item in tarea.items" :key="item.n" class="mt-5 border-t pt-4">
           <p class="mb-2 font-medium">{{ item.prompt }}</p>

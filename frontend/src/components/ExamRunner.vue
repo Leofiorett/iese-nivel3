@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, onMounted, onUnmounted, ref } from 'vue'
-import { api, mediaUrl, profileId } from '../api'
+import { api, assetUrl, mediaUrl, profileId } from '../api'
 import type { Exam, ExamTask, SourceFile } from '../types'
 import AudioPlayer from './AudioPlayer.vue'
 
@@ -120,14 +120,17 @@ onUnmounted(() => {
 
 <template>
   <div class="space-y-6">
-    <div class="flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-gradient-to-r from-slate-900 to-blue-800 px-5 py-4 text-white">
-      <div>
-        <RouterLink to="/" class="text-xs font-semibold text-blue-200 hover:text-white">← Inicio</RouterLink>
-        <h1 class="mt-1 text-xl font-extrabold sm:text-2xl">{{ exam?.titulo ?? 'Cargando examen…' }}</h1>
-        <p class="text-xs text-blue-100">{{ track === 'itm' ? 'Inglés Técnico Militar' : 'Inglés General' }} · Parte {{ parte }}</p>
-        <a v-if="pdf" :href="mediaUrl(pdf.file)" target="_blank" rel="noopener" class="mt-1 inline-block text-xs font-semibold text-amber-200 underline hover:text-amber-100">
-          Ver PDF oficial ↗
-        </a>
+    <div class="flex flex-wrap items-center justify-between gap-4 rounded-lg border-l-4 border-l-[#d9b85c] bg-gradient-to-r from-[#0b1f3a] to-[#123a63] px-5 py-4 text-white">
+      <div class="flex items-center gap-4">
+        <img class="h-12 w-12 shrink-0" :src="assetUrl('crest.svg')" alt="Escudo IESE" />
+        <div>
+          <RouterLink to="/" class="text-xs font-semibold text-blue-200 hover:text-white">← Inicio</RouterLink>
+          <h1 class="mt-1 font-serif text-xl font-bold sm:text-2xl">{{ exam?.titulo ?? 'Cargando examen…' }}</h1>
+          <p class="text-xs text-blue-100">{{ track === 'itm' ? 'Inglés Técnico Militar' : 'Inglés General' }} · Parte {{ parte }}</p>
+          <a v-if="pdf" :href="mediaUrl(pdf.file)" target="_blank" rel="noopener" class="mt-1 inline-block text-xs font-semibold text-[#d9b85c] underline hover:text-white">
+            Ver PDF oficial ↗
+          </a>
+        </div>
       </div>
       <div v-if="exam" class="rounded-xl bg-white/10 px-4 py-2 text-right backdrop-blur">
         <div class="font-mono text-3xl font-extrabold tabular-nums text-amber-200">{{ restante }}</div>
@@ -156,13 +159,17 @@ onUnmounted(() => {
             <p class="mt-2 rounded-lg bg-slate-50 p-3 text-slate-600">{{ tarea.transcripcion }}</p>
             <p class="text-xs text-slate-400">{{ tarea.transcripcion_nota }}</p>
           </details>
-          <img v-if="tarea.imagen_adicional" :src="mediaUrl(tarea.imagen_adicional)" class="my-3 max-h-72 rounded border" alt="Estímulo visual" />
+          <div v-if="tarea.imagen_adicional" class="image-frame my-3">
+            <img :src="mediaUrl(tarea.imagen_adicional)" class="max-h-72" alt="Estímulo visual" />
+          </div>
 
           <div v-for="item in tarea.items" :key="item.n" class="border-t border-slate-100 py-4 first:border-0">
             <div class="flex gap-3">
               <span class="chip shrink-0">{{ item.n }}</span>
               <div class="min-w-0 flex-1">
-                <img v-if="imagen(tarea, item.n)" :src="imagen(tarea, item.n)" class="mb-3 max-h-56 rounded border" alt="Estímulo visual" />
+                <div v-if="imagen(tarea, item.n)" class="image-frame mb-3">
+                  <img :src="imagen(tarea, item.n)" class="max-h-56" alt="Estímulo visual" />
+                </div>
                 <p class="mb-2 text-sm font-medium">{{ item.prompt }}</p>
 
                 <div v-if="item.answer === undefined" class="space-y-2">

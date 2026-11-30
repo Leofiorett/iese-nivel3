@@ -2,6 +2,7 @@
 import { onMounted, ref } from 'vue'
 import { RouterLink } from 'vue-router'
 import { api, profileId } from '../api'
+import AcademicBanner from '../components/AcademicBanner.vue'
 
 interface Progreso {
   intentos: number
@@ -21,17 +22,13 @@ onMounted(() => {
 <template>
   <div class="space-y-6">
     <RouterLink to="/" class="back-link">← Inicio</RouterLink>
-    <header class="flex flex-wrap items-center gap-4">
-      <span class="icon-box bg-emerald-600">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="M5 19V9m7 10V5m7 14v-7" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
-        </svg>
-      </span>
-      <div>
-        <h1 class="page-title">Tu progreso</h1>
-        <p class="page-subtitle">Un vistazo rápido a tu práctica y tus resultados.</p>
-      </div>
-    </header>
+    <AcademicBanner
+      eyebrow="Seguimiento académico"
+      title="Tu progreso"
+      subtitle="Un vistazo rápido a tu práctica, tus resultados y tus próximos repasos."
+      image="content/images/gen-p5-004.jpg"
+      tone="teal"
+    />
 
     <div v-if="datos" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
       <div class="card card-hover border-t-4 border-t-blue-500">

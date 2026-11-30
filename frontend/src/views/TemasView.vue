@@ -2,6 +2,7 @@
 import { computed, onMounted, ref } from 'vue'
 import { RouterLink } from 'vue-router'
 import { api, profileId } from '../api'
+import AcademicBanner from '../components/AcademicBanner.vue'
 import type { ExamItem, Topic } from '../types'
 
 type TopicDetalle = Topic & {
@@ -48,18 +49,13 @@ async function revisar(calidad: number): Promise<void> {
 <template>
   <div class="space-y-6">
     <RouterLink to="/" class="back-link">← Inicio</RouterLink>
-    <header class="flex flex-wrap items-center gap-4">
-      <span class="icon-box bg-teal-600">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="M4 5.5 12 2l8 3.5-8 3.5-8-3.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
-          <path d="M7 9v5c0 1.7 2.2 3 5 3s5-1.3 5-3V9" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-        </svg>
-      </span>
-      <div>
-        <h1 class="page-title">Temas del programa</h1>
-        <p class="page-subtitle">Gramática, vocabulario, actos de habla y habilidades de ambas variantes.</p>
-      </div>
-    </header>
+    <AcademicBanner
+      eyebrow="Contenidos del plan de estudios"
+      title="Temas del programa"
+      subtitle="Gramática, vocabulario, actos de habla y habilidades de ambas variantes."
+      image="content/images/general-p2-senal-7.jpg"
+      tone="teal"
+    />
 
     <div class="card flex flex-wrap items-center gap-3">
       <input v-model="busqueda" class="input max-w-xs" placeholder="Buscar tema…" />
@@ -87,7 +83,7 @@ async function revisar(calidad: number): Promise<void> {
         >
           <span class="flex items-center justify-between gap-2">
             <strong class="text-sm">{{ tema.titulo_es }}</strong>
-            <span class="chip">{{ tema.area }}</span>
+            <span class="chip" :class="`area-chip-${areas.indexOf(tema.area) % 4}`">{{ tema.area }}</span>
           </span>
           <span class="mt-1 block text-xs text-slate-500">{{ tema.titulo_en }}</span>
         </button>
