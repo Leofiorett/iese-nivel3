@@ -138,7 +138,7 @@ const muestras = [
         <div class="relative overflow-hidden rounded-lg border border-slate-200 shadow-sm">
           <img
             :src="mediaUrl('content/images/ludmila-fioretto-elegida.jpg')"
-            class="h-[26rem] w-full object-cover object-top"
+            class="h-auto w-full"
             alt="Foto de Pexels elegida para el retrato de Ludmila Fioretto"
           />
           <span class="absolute bottom-3 left-3 rounded-full bg-[#0b1f3a]/90 px-3 py-1 text-[10px] font-bold uppercase tracking-wide text-white">
