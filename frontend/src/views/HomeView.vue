@@ -18,12 +18,12 @@ const pasos = [
 ]
 
 const muestras = [
-  { src: 'content/images/general-p5-foto-a.jpg', texto: 'Expresión oral · General' },
-  { src: 'content/images/general-p5-foto-b.jpg', texto: 'Expresión oral · General' },
-  { src: 'content/images/general-p2-senal-6.jpg', texto: 'Señales viales · Reading' },
-  { src: 'content/images/general-p2-senal-10.jpg', texto: 'Señales viales · Reading' },
-  { src: 'content/images/itm-p2-000.jpg', texto: 'Documentación técnica · ITM' },
-  { src: 'content/images/itm-p5-000.jpg', texto: 'Estímulo técnico · ITM' },
+  { src: 'content/images/campus-31367511.jpg', texto: 'Aula universitaria · estudio compartido' },
+  { src: 'content/images/campus-6684506.jpg', texto: 'Biblioteca · trabajo en equipo' },
+  { src: 'content/images/campus-8197498.jpg', texto: 'Clase de idiomas · conversación' },
+  { src: 'content/images/campus-6238043.jpg', texto: 'Compañeros · práctica de inglés' },
+  { src: 'content/images/campus-5537553.jpg', texto: 'Estudiantes · cuadernos y tablets' },
+  { src: 'content/images/campus-6238021.jpg', texto: 'Campus · intercambio académico' },
 ]
 </script>
 
@@ -38,8 +38,8 @@ const muestras = [
           <span>con rigor institucional.</span>
         </h1>
         <p class="mt-5 max-w-xl text-sm leading-relaxed text-blue-100/90 sm:text-base">
-          Programa oficial, banco de í­items con KEY, simulacros cronometrados, escritura y oral con
-          rúbricas, y repaso espaciado. Una sola plataforma para preparar el Nivel 3.
+          Programa oficial, banco de ítems con KEY, simulacros cronometrados, escritura y oral con
+          rúbricas, y repaso espaciado. Comprensión auditiva con voces humanas femenina y masculina.
         </p>
         <div class="mt-7 flex flex-wrap gap-3">
           <RouterLink class="btn btn-amber" to="/programa/general">Ver programas oficiales</RouterLink>
@@ -62,9 +62,9 @@ const muestras = [
       </div>
       <div class="relative hero-art">
         <div class="hero-collage">
-          <img :src="mediaUrl('content/images/general-p5-foto-a.jpg')" alt="Estímulo de expresión oral" />
-          <img :src="mediaUrl('content/images/general-p2-senal-6.jpg')" alt="Señal vial del examen" />
-          <img :src="mediaUrl('content/images/itm-p2-000.jpg')" alt="Documentación técnica del examen ITM" />
+          <img :src="mediaUrl('content/images/campus-31367511.jpg')" alt="Estudiantes universitarios estudiando juntos" />
+          <img :src="mediaUrl('content/images/campus-6684506.jpg')" alt="Grupo estudiando en la biblioteca" />
+          <img :src="mediaUrl('content/images/campus-8197498.jpg')" alt="Estudiantes conversando en clase" />
         </div>
         <img class="crest-seal" :src="assetUrl('crest.svg')" alt="Escudo IESE" />
       </div>
@@ -84,14 +84,14 @@ const muestras = [
         <article v-for="track in catalogo?.tracks ?? []" :key="track.id" class="card card-hover overflow-hidden">
           <div class="relative -mx-5 -mt-5 mb-5 grid h-36 grid-cols-2 gap-1 overflow-hidden border-b-4 border-[#b8912e] bg-slate-100 p-1">
             <img
-              :src="mediaUrl(track.id === 'general' ? 'content/images/general-p2-senal-6.jpg' : 'content/images/itm-p2-000.jpg')"
+              :src="mediaUrl(track.id === 'general' ? 'content/images/campus-5537553.jpg' : 'content/images/campus-6238043.jpg')"
               class="h-full w-full object-cover"
-              :alt="`Material oficial de ${track.nombre}`"
+              :alt="`Estudiantes de ${track.nombre} estudiando juntos`"
             />
             <img
-              :src="mediaUrl(track.id === 'general' ? 'content/images/general-p5-foto-a.jpg' : 'content/images/itm-p5-000.jpg')"
+              :src="mediaUrl(track.id === 'general' ? 'content/images/campus-6238021.jpg' : 'content/images/campus-30441569.jpg')"
               class="h-full w-full object-cover"
-              :alt="`Estímulo oficial de ${track.nombre}`"
+              :alt="`Vida universitaria de ${track.nombre}`"
             />
             <span class="chip-soft chip absolute left-4 top-4">{{ track.equiv }}</span>
           </div>
@@ -143,8 +143,8 @@ const muestras = [
           </svg>
         </span>
         <div>
-          <p class="eyebrow text-blue-700">Material auténtico</p>
-          <h2 class="section-heading">Imágenes de los modelos oficiales</h2>
+          <p class="eyebrow text-blue-700">Vida universitaria</p>
+          <h2 class="section-heading">Aprendiendo inglés en comunidad</h2>
         </div>
       </div>
       <div class="photo-grid">

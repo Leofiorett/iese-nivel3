@@ -53,7 +53,7 @@ async function revisar(calidad: number): Promise<void> {
       eyebrow="Contenidos del plan de estudios"
       title="Temas del programa"
       subtitle="Gramática, vocabulario, actos de habla y habilidades de ambas variantes."
-      image="content/images/general-p2-senal-7.jpg"
+      image="content/images/campus-31367511.jpg"
       tone="teal"
     />
 

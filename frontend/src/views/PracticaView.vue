@@ -62,7 +62,7 @@ onMounted(() => void cargar())
       eyebrow="Banco de ítems oficial"
       title="Práctica por tópico"
       subtitle="Ítems de los modelos de examen con corrección inmediata y repaso espaciado."
-      image="content/images/itm-p2-014.jpg"
+      image="content/images/campus-6238043.jpg"
       tone="blue"
     />
     <div class="card flex flex-wrap gap-3">

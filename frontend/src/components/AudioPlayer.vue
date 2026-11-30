@@ -1,10 +1,27 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, ref, watch } from 'vue'
 import { mediaUrl } from '../api'
 
 const props = defineProps<{ src?: string; texto?: string; titulo?: string }>()
+const patron = /-voz-(femenina|masculina)\.mp3$/
+const voz = ref<'femenina' | 'masculina'>('femenina')
+const conVoces = computed(() => !!props.src && patron.test(props.src))
+const base = computed(() => props.src?.replace(patron, '') ?? '')
 
-const url = computed(() => (props.src ? mediaUrl(props.src) : ''))
+watch(
+  () => props.src,
+  (src) => {
+    const coincidencia = src?.match(patron)
+    if (coincidencia) voz.value = coincidencia[1] as 'femenina' | 'masculina'
+  },
+  { immediate: true },
+)
+
+const url = computed(() => {
+  if (!props.src) return ''
+  if (!conVoces.value) return mediaUrl(props.src)
+  return mediaUrl(`${base.value}-voz-${voz.value}.mp3`)
+})
 const soportaTts = typeof window !== 'undefined' && 'speechSynthesis' in window
 
 function hablar(): void {
@@ -28,7 +45,27 @@ function hablar(): void {
       <p v-if="titulo" class="text-xs font-bold uppercase tracking-wide text-blue-700">
         {{ titulo }}
       </p>
-      <audio v-if="url" :src="url" controls class="mt-2 w-full" />
+      <div v-if="conVoces" class="mt-2 flex flex-wrap gap-2" aria-label="Elegir voz">
+        <button
+          type="button"
+          class="btn-alt !py-1.5 !text-xs"
+          :class="voz === 'femenina' ? '!border-[#0b1f3a] !bg-[#0b1f3a] !text-white' : ''"
+          :aria-pressed="voz === 'femenina'"
+          @click="voz = 'femenina'"
+        >
+          Voz femenina
+        </button>
+        <button
+          type="button"
+          class="btn-alt !py-1.5 !text-xs"
+          :class="voz === 'masculina' ? '!border-[#0b1f3a] !bg-[#0b1f3a] !text-white' : ''"
+          :aria-pressed="voz === 'masculina'"
+          @click="voz = 'masculina'"
+        >
+          Voz masculina
+        </button>
+      </div>
+      <audio v-if="url" :key="url" :src="url" controls class="mt-2 w-full" />
       <div v-else class="text-sm text-slate-600">
         <p class="mb-2">Audio no disponible en el sitio oficial. Podés practicar con síntesis de voz:</p>
         <button class="btn-alt" type="button" :disabled="!texto || !soportaTts" @click="hablar">

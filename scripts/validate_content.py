@@ -87,9 +87,10 @@ def main() -> int:
                         errors.append(f"{path}: tarea sin rubrica orientativa")
 
     for n in range(1, 4):
-        audio = CONTENT / "audio" / f"general-ej{n}.mp3"
-        if not audio.exists() or audio.stat().st_size < 100_000:
-            errors.append(f"falta audio {audio}")
+        for voz in ("femenina", "masculina"):
+            audio = CONTENT / "audio" / f"general-ej{n}-voz-{voz}.mp3"
+            if not audio.exists() or audio.stat().st_size < 100_000:
+                errors.append(f"falta audio {audio}")
 
     if total_items != 125:
         errors.append(f"total de items objetivos {total_items} != 125")

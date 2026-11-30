@@ -19,12 +19,12 @@ const parte = props.tipo === 'speaking' ? 5 : 4
 const bannerImage = computed(() => {
   if (props.tipo === 'speaking') {
     return props.track === 'itm'
-      ? 'content/images/itm-p5-000.jpg'
-      : 'content/images/general-p5-foto-b.jpg'
+      ? 'content/images/campus-8197498.jpg'
+      : 'content/images/campus-6238021.jpg'
   }
   return props.track === 'itm'
-    ? 'content/images/itm-p2-000.jpg'
-    : 'content/images/general-p2-senal-10.jpg'
+    ? 'content/images/campus-30441569.jpg'
+    : 'content/images/campus-5537553.jpg'
 })
 
 async function cargar(): Promise<void> {

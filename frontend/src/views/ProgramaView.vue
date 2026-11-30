@@ -11,8 +11,8 @@ const fuentes = ref<Record<string, SourceFile>>({})
 const pdf = computed(() => fuentes.value[`programa_${props.track}`])
 const bannerImage = computed(() =>
   props.track === 'general'
-    ? 'content/images/general-p5-foto-a.jpg'
-    : 'content/images/itm-p2-000.jpg',
+    ? 'content/images/campus-6684506.jpg'
+    : 'content/images/campus-8197498.jpg',
 )
 
 onMounted(() => {

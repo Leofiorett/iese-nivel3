@@ -26,7 +26,7 @@ onMounted(() => {
       eyebrow="Seguimiento académico"
       title="Tu progreso"
       subtitle="Un vistazo rápido a tu práctica, tus resultados y tus próximos repasos."
-      image="content/images/gen-p5-004.jpg"
+      image="content/images/campus-5676733.jpg"
       tone="teal"
     />
 

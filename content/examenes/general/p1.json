@@ -13,7 +13,7 @@
       "instruccion_en": "Listen to three different commercials and circle the correct option: A, B or C. You will hear the recording twice. After that will you have a minute to complete your answers.",
       "instruccion_es": "Escuchá tres comerciales diferentes y rodeá la opción correcta: A, B o C. Escucharás la grabación dos veces. Después de eso tendrás un minuto para completar tus respuestas.",
       "estimulo": "Audio: three different commercials (First commercial, Second commercial, Third comercial).",
-      "audio": "content/audio/general-ej1.mp3",
+      "audio": "content/audio/general-ej1-voz-femenina.mp3",
       "items": [
         {
           "n": 1,
@@ -131,7 +131,7 @@
       ],
       "notas": "Se conserva la errata del PDF original: «After that will you have a minute to complete your answers» y «Third comercial». La KEY oficial es B, A, B, C, A, B, C.",
       "transcripcion": "Listen to these advertisements. One. Protect your teeth and fight tooth decay with new Polydent. New formula Polydent contains fluoride and other active ingredients to protect your teeth, keep them white and fresh in your breath. Polydant, buy a tube today. Only $2.99 for the new economy size. It's not only cheaper, it's better. Polydant. Two. Is your hair dull and lifeless? Too oily or too dry? Do you have to wash it twice as often? You haven't tried goldilocks. The new hair care line from Banks & Cook. Goldilocks shampoos are scientifically designed to treat problem hair. They're more effective than other shampoos. More economical too. Look for the distinctive gold bottle in your store now. Only $5.00. Save 50 cents. Give your hair a treat. Goldilocks. Three. My oh my. Do you have the washing day blues? Are your whites never white white? Say goodbye to the blues with white hoe. The washing powder that makes whites bright and says bye-bye to the blues. Bye-bye blues. Choose white hoe right now. It's kinder to your clothes than other washing powders. $9.99 for a king size pack. White hoe. My oh my.",
-      "transcripcion_nota": "Transcripción automática revisada; verificar con el audio oficial."
+      "transcripcion_nota": "Voces neuronales en inglés, Grabación didáctica basada en el modelo oficial."
     },
     {
       "id": "general-p1-ej2",
@@ -140,7 +140,7 @@
       "instruccion_en": "You will listen to somebody speaking about an important experience. Say if the following sentences are TRUE or FALSE. You will hear the recording twice and then you will have a minute to complete your answers.",
       "instruccion_es": "Escucharás a alguien hablar sobre una experiencia importante. Decí si las siguientes oraciones son VERDADERAS o FALSAS. Escucharás la grabación dos veces y luego tendrás un minuto para completar tus respuestas.",
       "estimulo": "Audio: somebody speaking about an important experience.",
-      "audio": "content/audio/general-ej2.mp3",
+      "audio": "content/audio/general-ej2-voz-femenina.mp3",
       "items": [
         {
           "n": 8,
@@ -225,7 +225,7 @@
       ],
       "notas": "La KEY oficial es FALSE, TRUE, TRUE, FALSE, TRUE (ítems 8-12).",
       "transcripcion": "Listen to these people talking about how they met their partners. Hey! I met my girlfriend, erm... It was at the theatre actually, it was Sunset Boulevard and she was standing in the queue when I saw her first. And she was on her own, so was I. And er, by chance we ended up sitting next to each other in the theatre. She didn't have a programme, so I lent her mine. And I think I said something like erm... Are you enjoying it? And she said, well, no, it's a matter of fact. So I said, well, come on, let's go and have an ice cream. And we did, and we've been going out together for three years now.",
-      "transcripcion_nota": "Transcripción automática revisada; verificar con el audio oficial."
+      "transcripcion_nota": "Voces neuronales en inglés, Grabación didáctica basada en el modelo oficial."
     },
     {
       "id": "general-p1-ej3",
@@ -234,7 +234,7 @@
       "instruccion_en": "You will hear six telephone messages about a party. Complete the table with YES / NO / NOT SURE and the excuse when needed. You will hear the conversations twice.",
       "instruccion_es": "Escucharás seis mensajes telefónicos sobre una fiesta. Completá el cuadro con YES / NO / NOT SURE y la excusa cuando corresponda. Escucharás las conversaciones dos veces.",
       "estimulo": "CALLER’S NAME | YES / NO / NOT SURE | IF NO, WHAT EXCUSE?\n1st) Janet | ………………………………….. | …………………………………..\n2nd) James | ………………………………….. | …………………………………..\n3rd) Carol | ………………………………….. | …………………………………..\n4th) Tom | ………………………………….. | …………………………………..\n5th) Susan | ………………………………….. | …………………………………..\n6th) Brian | NOT SURE | Finish assignment",
-      "audio": "content/audio/general-ej3.mp3",
+      "audio": "content/audio/general-ej3-voz-femenina.mp3",
       "items": [
         {
           "n": 13,
@@ -341,7 +341,7 @@
       ],
       "notas": "Errata del PDF: la consigna dice «complete questions 11-15», pero el ejercicio y la KEY numeran 13-20; se normalizó la numeración. La KEY aclara: «17 and 19: any of the options are accepted». Brian (NOT SURE / Finish assignment) figura como ejemplo en el cuadro y no tiene ítem numerado en la KEY. El PDF dice «a man asking for information about a train», pero el audio y la KEY corresponden a mensajes telefónicos sobre la fiesta de Kevin; se ajustó la consigna a la grabación oficial.",
       "transcripcion": "Listen to the telephone messages and fill in the table. One. Hello, Kevin. This is Janet. I got your message about the party. I'm afraid I can't come. I've already agreed to babysit for my sister on Saturday. I hope you have a lovely time. Happy birthday for Saturday. Bye now. Two. Kevin, James here. Yes, I'd love to come. I may be a little late. I have to pick up Amanda from the gym. See you on Saturday. Bye. Three. Hello, Kevin. Carol speaking. Thanks for your invitation. I'd love to come to the party, but unfortunately I'm working at the hospital on Saturday night. What a shame. I hope the party goes well. Thanks once again. I'll speak to you soon. Bye. Four. Tom here, Kevin. Got your message about the party. Thanks. I'm going to France that weekend. There's a sales conference in Paris and I can't really miss it unfortunately. I'll give you a call on Saturday night though. All the best. Bye. Five. Hello, Kevin. This is Susan. Why are you never at home when I call? Thanks for your invitation. How old are you going to be? Yes, I'd love to come. I've got to take Jeremy to the airport on Saturday night, but I'll be back about ten. See you then. Bye. Bye. Six. Kevin, this is Brian. I'm not sure if I can come to your party or not. I've got an assignment to do and I haven't finished it yet. Can I call you back on Saturday morning? Bye.",
-      "transcripcion_nota": "Transcripción automática revisada; verificar con el audio oficial."
+      "transcripcion_nota": "Voces neuronales en inglés, Grabación didáctica basada en el modelo oficial."
     }
   ],
   "notas": "El MP3 oficial del ejercicio 1 contiene también los ejercicios 2 y 3; se recortó a 119 s para que coincida con la consigna."
