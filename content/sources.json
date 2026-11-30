@@ -1,0 +1,115 @@
+{
+  "fetched_at": "2026-11-30T08:22:36.488129+00:00",
+  "base_url": "https://ecidiomas.ejercito.mil.ar",
+  "note": "Material publico del sitio oficial de la Escuela de Idiomas del Ejercito Argentino.",
+  "sources": {
+    "programa_general": {
+      "url": "https://ecidiomas.ejercito.mil.ar/files/Programas/Ingles/03-Escuela-Idiomas-Programa-Ingles-Nivel-3.pdf",
+      "file": "content/raw/03-Escuela-Idiomas-Programa-Ingles-Nivel-3.pdf",
+      "bytes": 275051,
+      "sha256": "40ec1777f107f54e0471f92ff9e6b9bd937bbcd3d841fe41740425b6842b6d54"
+    },
+    "programa_itm": {
+      "url": "https://ecidiomas.ejercito.mil.ar/files/Programas/ITM/Escuela-Idiomas-Programa-ITM-Nivel-3.pdf",
+      "file": "content/raw/Escuela-Idiomas-Programa-ITM-Nivel-3.pdf",
+      "bytes": 422934,
+      "sha256": "bb8f2f54e1252120391bf2d383da02ce56fbd5b8db062635bdbee8cdb8faf655"
+    },
+    "formato_nivel3": {
+      "url": "https://ecidiomas.ejercito.mil.ar/files/Directivas/Formato-Nivel-3.pdf",
+      "file": "content/raw/Formato-Nivel-3.pdf",
+      "bytes": 229226,
+      "sha256": "9feda9a219c942271f941882c4321de8422f0462d1fc062ffe8608d1de1934b0"
+    },
+    "directiva_deadia": {
+      "url": "https://ecidiomas.ejercito.mil.ar/files/Directivas/1-Directiva-DEADIA.pdf",
+      "file": "content/raw/1-Directiva-DEADIA.pdf",
+      "bytes": 383258,
+      "sha256": "a17af3d9fbd466bfeed4c27668d3504ced52ab558885c1f42b0cec315516647a"
+    },
+    "directiva_idiomas": {
+      "url": "https://ecidiomas.ejercito.mil.ar/files/Directivas/2-Directiva-IDIOMAS.pdf",
+      "file": "content/raw/2-Directiva-IDIOMAS.pdf",
+      "bytes": 177058,
+      "sha256": "07fe7aed5bffd7f554ded8e8733fba849b76e7cb4da3d3c15ddccf66c2110667"
+    },
+    "general_p1": {
+      "url": "https://ecidiomas.ejercito.mil.ar/files/Modelos-Examenes/Ingles/Ingles-Nivel-3/Escuela-Idiomas-Examen-Ingles-Nivel-3-Parte-1.pdf",
+      "file": "content/raw/Escuela-Idiomas-Examen-Ingles-Nivel-3-Parte-1.pdf",
+      "bytes": 389104,
+      "sha256": "75a5ce5bd96f637bc5d3d06c99c34a9e535f68157dd6dacd3df022b586c6936f"
+    },
+    "itm_p1": {
+      "url": "https://ecidiomas.ejercito.mil.ar/files/Modelos-Examenes/Ingles-Tecnico-Militar/ITM-Nivel-3/Escuela-Idiomas-Examen-ITM-Nivel-3-Parte-1.pdf",
+      "file": "content/raw/Escuela-Idiomas-Examen-ITM-Nivel-3-Parte-1.pdf",
+      "bytes": 382106,
+      "sha256": "deb0e02663cfdecf5327fb1d0b50a08a5adb1e286cb111a0379aa70f3d7e1491"
+    },
+    "general_p2": {
+      "url": "https://ecidiomas.ejercito.mil.ar/files/Modelos-Examenes/Ingles/Ingles-Nivel-3/Escuela-Idiomas-Examen-Ingles-Nivel-3-Parte-2.pdf",
+      "file": "content/raw/Escuela-Idiomas-Examen-Ingles-Nivel-3-Parte-2.pdf",
+      "bytes": 455168,
+      "sha256": "b065cfb4c63f260878491be3daa410c71023fac4a8cacf7abeb64c795f5258eb"
+    },
+    "itm_p2": {
+      "url": "https://ecidiomas.ejercito.mil.ar/files/Modelos-Examenes/Ingles-Tecnico-Militar/ITM-Nivel-3/Escuela-Idiomas-Examen-ITM-Nivel-3-Parte-2.pdf",
+      "file": "content/raw/Escuela-Idiomas-Examen-ITM-Nivel-3-Parte-2.pdf",
+      "bytes": 394529,
+      "sha256": "94a7a83081f7d085099c95d886973af0f47715f7d61c32b24d9c253a318af743"
+    },
+    "general_p3": {
+      "url": "https://ecidiomas.ejercito.mil.ar/files/Modelos-Examenes/Ingles/Ingles-Nivel-3/Escuela-Idiomas-Examen-Ingles-Nivel-3-Parte-3.pdf",
+      "file": "content/raw/Escuela-Idiomas-Examen-Ingles-Nivel-3-Parte-3.pdf",
+      "bytes": 399637,
+      "sha256": "a7deb3af0b43474bf3796497ca24fd5e6512b32b869c6af1ef7b268ddac3d80a"
+    },
+    "itm_p3": {
+      "url": "https://ecidiomas.ejercito.mil.ar/files/Modelos-Examenes/Ingles-Tecnico-Militar/ITM-Nivel-3/Escuela-Idiomas-Examen-ITM-Nivel-3-Parte-3.pdf",
+      "file": "content/raw/Escuela-Idiomas-Examen-ITM-Nivel-3-Parte-3.pdf",
+      "bytes": 497070,
+      "sha256": "758f255def6b30304031b3d7fcceb820ab1a980ec2961a0cb35698e151bf9203"
+    },
+    "general_p4": {
+      "url": "https://ecidiomas.ejercito.mil.ar/files/Modelos-Examenes/Ingles/Ingles-Nivel-3/Escuela-Idiomas-Examen-Ingles-Nivel-3-Parte-4.pdf",
+      "file": "content/raw/Escuela-Idiomas-Examen-Ingles-Nivel-3-Parte-4.pdf",
+      "bytes": 283007,
+      "sha256": "8df076373099a5ed39f5b27ff86e8777ce8421b1b1c393509ab785e0b77d59a8"
+    },
+    "itm_p4": {
+      "url": "https://ecidiomas.ejercito.mil.ar/files/Modelos-Examenes/Ingles-Tecnico-Militar/ITM-Nivel-3/Escuela-Idiomas-Examen-ITM-Nivel-3-Parte-4.pdf",
+      "file": "content/raw/Escuela-Idiomas-Examen-ITM-Nivel-3-Parte-4.pdf",
+      "bytes": 304022,
+      "sha256": "83158f60d765c69e4bc9e66c6f268985b6a51ba6dd40623eee5957dca15d0a2c"
+    },
+    "general_p5": {
+      "url": "https://ecidiomas.ejercito.mil.ar/files/Modelos-Examenes/Ingles/Ingles-Nivel-3/Escuela-Idiomas-Examen-Ingles-Nivel-3-Parte-5.pdf",
+      "file": "content/raw/Escuela-Idiomas-Examen-Ingles-Nivel-3-Parte-5.pdf",
+      "bytes": 359014,
+      "sha256": "ccef61dcc5327646c39506573b40caf0d9a2b559bcc3cc0a33380e281b254e22"
+    },
+    "itm_p5": {
+      "url": "https://ecidiomas.ejercito.mil.ar/files/Modelos-Examenes/Ingles-Tecnico-Militar/ITM-Nivel-3/Escuela-Idiomas-Examen-ITM-Nivel-3-Parte-5.pdf",
+      "file": "content/raw/Escuela-Idiomas-Examen-ITM-Nivel-3-Parte-5.pdf",
+      "bytes": 393843,
+      "sha256": "5d556f746735cd64ed09108c526b1608398e68dba595de5876d3c961ff1fa62b"
+    },
+    "audio_general_ej1": {
+      "url": "https://ecidiomas.ejercito.mil.ar/files/Modelos-Examenes/Ingles/Ingles-Nivel-3/Audio-Ingles-Nivel-3-Ejercicio-1.mp3",
+      "file": "content/raw/Audio-Ingles-Nivel-3-Ejercicio-1.mp3",
+      "bytes": 6455423,
+      "sha256": "9acb7c9ee80d0290dd8fa2c998f0cffb4633c06d482e7390ffbd2fdb74a6b9b2"
+    },
+    "audio_general_ej2": {
+      "url": "https://ecidiomas.ejercito.mil.ar/files/Modelos-Examenes/Ingles/Ingles-Nivel-3/Audio-Ingles-Nivel-3-Ejercicio-2.mp3",
+      "file": "content/raw/Audio-Ingles-Nivel-3-Ejercicio-2.mp3",
+      "bytes": 821751,
+      "sha256": "f41124cdb9e3f634e3bdca79cb5af0caf5c068fe1ed538049f29e24be2cdeda3"
+    },
+    "audio_general_ej3": {
+      "url": "https://ecidiomas.ejercito.mil.ar/files/Modelos-Examenes/Ingles/Ingles-Nivel-3/Audio-Ingles-Nivel-3-Ejercicio-3.mp3",
+      "file": "content/raw/Audio-Ingles-Nivel-3-Ejercicio-3.mp3",
+      "bytes": 2591391,
+      "sha256": "dd99c699860448fdbc1703292b7a08d62ce8afdf1ffda74b42a12364e0c8db77"
+    }
+  }
+}

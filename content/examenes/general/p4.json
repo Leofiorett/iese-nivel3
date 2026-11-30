@@ -1,0 +1,151 @@
+{
+  "track": "general",
+  "parte": 4,
+  "titulo": "IDIOMA INGLÉS – EXAMEN NIVEL 3 – PARTE 4 (WRITING)",
+  "duracion_min": 45,
+  "puntaje": 20,
+  "fuente": "content/raw/txt/Escuela-Idiomas-Examen-Ingles-Nivel-3-Parte-4.txt (PDF original: content/raw/Escuela-Idiomas-Examen-Ingles-Nivel-3-Parte-4.pdf)",
+  "tareas": [
+    {
+      "id": "general-p4-t1",
+      "numero": 1,
+      "tipo": "writing",
+      "instruccion_en": "Exercise 1 - Questions 1-5. Read the information about Work Canada. Then write a short formal email applying for a job there. Include personal information, language(s) you speak, studies, any previous experience in the tourist industry. Write about 80 - 100 words.",
+      "instruccion_es": "Ejercicio 1 - Preguntas 1-5. Leé la información sobre Work Canada y escribí un correo electrónico formal breve postulándote para un puesto allí. Incluí información personal, los idiomas que hablás, tus estudios y cualquier experiencia previa en la industria del turismo. Escribí entre 80 y 100 palabras.",
+      "estimulo": "Work Canada is an organisation helping young people (aged 18-27) to find work within the tourist industry in Canada. Jobs include hotel and restaurant work, child day care, sports instructors, activity leaders, tour guides for foreign visitors, etc.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Write a short formal email applying for a job at Work Canada. Include personal information, language(s) you speak, studies, any previous experience in the tourist industry. Write about 80 - 100 words.",
+          "requisitos": [
+            "Incluir información personal (nombre, edad y lugar de residencia).",
+            "Mencionar los idiomas que habla el candidato.",
+            "Describir los estudios realizados.",
+            "Mencionar toda experiencia previa en la industria del turismo.",
+            "Escribir un correo formal de 80 a 100 palabras, con saludo y despedida adecuados."
+          ],
+          "modelo": "Dear Sir or Madam,\n\nI am writing to apply for a position with Work Canada. My name is Lucía Fernández, I am 24 years old and I live in Buenos Aires. I speak Spanish and English, and I can also understand some French. I studied Tourism at university and I finished a hotel reception course last year. Last summer I worked as a tour guide for a group of foreign visitors, and I also helped in a restaurant for three months. I enjoy meeting people and I am available to start in June.\n\nYours faithfully,\nLucía Fernández",
+          "rubrica": [
+            {
+              "criterio": "Contenido y cumplimiento de la consigna",
+              "descripcion": "Incluye los cinco puntos pedidos (información personal, idiomas, estudios, experiencia turística y extensión) con información relevante.",
+              "puntos": 6
+            },
+            {
+              "criterio": "Registro y formato",
+              "descripcion": "Emplea un registro formal y la estructura de correo electrónico: saludo, cuerpo y despedida apropiados.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Precisión gramatical",
+              "descripcion": "Control de tiempos verbales, artículos, preposiciones y estructuras de la solicitud.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Vocabulario",
+              "descripcion": "Léxico adecuado para una solicitud de empleo en el rubro turístico; variedad y precisión.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Ortografía y puntuación",
+              "descripcion": "Escritura legible con mayúsculas, signos de puntuación y ortografía correctos.",
+              "puntos": 2
+            }
+          ],
+          "temas": ["writing", "job-search", "present-perfect-simple", "social-life", "express-opinion"]
+        }
+      ],
+      "notas": "Rúbrica orientativa: propuesta didáctica propia; el modelo de examen del PDF no incluye KEY ni criterios oficiales de corrección. El texto modelo respeta el rango de 80-100 palabras."
+    },
+    {
+      "id": "general-p4-t2",
+      "numero": 2,
+      "tipo": "writing",
+      "instruccion_en": "Exercise 2. A. A friend from abroad is staying at your place. Write an email to another friend in which you: - tell them what you have done since your friend is there. - say what film(s) you saw together and give your opinion. - Mention something else you did on that occasion and recommend it. - Suggest an activity for your friend to try. B. Write a story starting with the following sentence: 'I was finishing my coffee when suddenly my phone rang...'",
+      "instruccion_es": "Ejercicio 2. Opción A: un amigo del exterior se está quedando en tu casa. Escribí un correo a otro amigo en el que cuentes qué hicieron desde que él está allí, digas qué película(s) vieron juntos y des tu opinión, menciones algo más que hicieron en esa ocasión y lo recomiendes, y sugieras una actividad para que tu amigo pruebe. Opción B: escribí una historia que empiece con la frase 'I was finishing my coffee when suddenly my phone rang...'.",
+      "estimulo": "A. A friend from abroad is staying at your place. Write an email to another friend in which you: - tell them what you have done since your friend is there. - say what film(s) you saw together and give your opinion. - Mention something else you did on that occasion and recommend it. - Suggest an activity for your friend to try. / B. Write a story starting with the following sentence: 'I was finishing my coffee when suddenly my phone rang...'",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Option A. Write an email to another friend about the visit of a friend from abroad, including what you have done, the film(s) you saw and your opinion, another activity you recommend and a suggestion for your friend to try.",
+          "requisitos": [
+            "Contar qué han hecho desde que el amigo extranjero está en casa.",
+            "Mencionar la película o películas que vieron juntos y dar una opinión.",
+            "Mencionar otra actividad realizada en esa ocasión y recomendarla.",
+            "Sugerir una actividad para que el destinatario la pruebe.",
+            "Mantener el registro informal propio de un correo entre amigos y una extensión cercana a 80-100 palabras."
+          ],
+          "modelo": "Hi Marta,\n\nMy friend Tom has been staying with me since Monday, so we have done a lot of things this week. On Tuesday we went to the new cinema downtown and saw The Grand Budapest Hotel. I thought it was hilarious and beautifully filmed, and Tom loved it too. We also visited the botanic gardens on Thursday, and I would really recommend them: the orchid house is amazing. Next weekend I suggest we try the river tour; it is cheap and the guide is very funny. Let me know what you think.\n\nLove,\nAna",
+          "rubrica": [
+            {
+              "criterio": "Contenido y cumplimiento de la consigna",
+              "descripcion": "Cubre los cuatro puntos de la consigna: actividades desde la llegada, película y opinión, recomendación y sugerencia.",
+              "puntos": 6
+            },
+            {
+              "criterio": "Organización y coherencia",
+              "descripcion": "Secuencia clara de ideas, con conectores y párrafos que favorecen la lectura.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Precisión gramatical",
+              "descripcion": "Uso adecuado de presente perfecto, pasado simple y estructuras de recomendación y sugerencia.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Vocabulario y registro",
+              "descripcion": "Léxico de tiempo libre y entretenimiento; tono informal coherente con un correo entre amigos.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Ortografía y puntuación",
+              "descripcion": "Control de ortografía, mayúsculas, signos de puntuación y formato de correo.",
+              "puntos": 2
+            }
+          ],
+          "temas": ["writing", "hobbies", "entertainment", "present-perfect-simple", "recommend", "suggest-advise"]
+        },
+        {
+          "n": 2,
+          "prompt": "Option B. Write a story starting with the following sentence: 'I was finishing my coffee when suddenly my phone rang...'",
+          "requisitos": [
+            "Empezar exactamente con la frase indicada.",
+            "Continuar con una narración coherente con personajes, acción y desenlace.",
+            "Usar pasado continuo, pasado simple y conectores de secuencia.",
+            "Cuidar la ortografía y la puntuación; extensión cercana a 80-100 palabras."
+          ],
+          "modelo": "I was finishing my coffee when suddenly my phone rang. It was my sister, and she sounded worried. 'I have lost my passport,' she said. 'I am at the bus station.' I put down my cup, grabbed my jacket and ran outside. On the way, I remembered that I had seen her passport on the kitchen table the night before. I called her back, and she laughed with relief. Twenty minutes later we were on the bus, the passport safely in my bag, and the coffee was still warm when we arrived.",
+          "rubrica": [
+            {
+              "criterio": "Contenido y cumplimiento de la consigna",
+              "descripcion": "La historia comienza con la frase dada y presenta una secuencia narrativa completa con desenlace.",
+              "puntos": 6
+            },
+            {
+              "criterio": "Organización y coherencia",
+              "descripcion": "Progresión narrativa clara, con conectores temporales y referencias comprensibles.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Precisión gramatical",
+              "descripcion": "Empleo correcto de pasado continuo, pasado simple y pasado perfecto en la narración.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Vocabulario y registro",
+              "descripcion": "Léxico narrativo variado y apropiado; diálogo integrado de forma natural.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Ortografía y puntuación",
+              "descripcion": "Uso correcto de comillas, signos de puntuación y ortografía; extensión adecuada.",
+              "puntos": 2
+            }
+          ],
+          "temas": ["writing", "narrate-past", "past-continuous", "past-perfect", "past-time-clauses"]
+        }
+      ],
+      "notas": "Los candidatos eligen la opción A o la B. Rúbrica orientativa: propuesta didáctica propia; el modelo de examen del PDF no incluye KEY ni criterios oficiales de corrección. Los textos modelo respetan el rango de 80-100 palabras."
+    }
+  ]
+}

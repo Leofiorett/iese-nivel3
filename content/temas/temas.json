@@ -1,0 +1,796 @@
+{
+  "temas": [
+    {
+      "id": "present-perfect-simple",
+      "area": "gramatica",
+      "track": ["general"],
+      "titulo_es": "Present Perfect simple",
+      "titulo_en": "Present Perfect Simple",
+      "descripcion_es": "Uso del presente perfecto simple con ever, never, just, already, yet, since, for y how long para referirse a experiencias y a acciones pasadas con relevancia en el presente.",
+      "ejemplos": ["I have already finished my homework.", "Have you ever been to Canada?"]
+    },
+    {
+      "id": "present-perfect-continuous",
+      "area": "gramatica",
+      "track": ["general"],
+      "titulo_es": "Present Perfect continuo",
+      "titulo_en": "Present Perfect Continuous",
+      "descripcion_es": "Uso de have/has been + -ing para acciones que comenzaron en el pasado y continúan en el presente o que explican una situación actual.",
+      "ejemplos": ["She has been studying English for three years.", "It has been raining all morning."]
+    },
+    {
+      "id": "present-perfect-vs-past",
+      "area": "gramatica",
+      "track": ["general"],
+      "titulo_es": "Present Perfect simple vs. Pasado simple",
+      "titulo_en": "Present Perfect Simple vs. Simple Past",
+      "descripcion_es": "Contraste entre una experiencia o resultado con impacto presente y una acción terminada en un momento concreto del pasado.",
+      "ejemplos": ["I have seen that film twice.", "I saw it last Saturday."]
+    },
+    {
+      "id": "past-time-clauses",
+      "area": "gramatica",
+      "track": ["general"],
+      "titulo_es": "Oraciones temporales en el pasado",
+      "titulo_en": "Past Time Clauses",
+      "descripcion_es": "Empleo del pasado simple en cláusulas introducidas por when, before, after, as soon as y since para organizar secuencias pasadas.",
+      "ejemplos": ["As soon as I arrived, my friend called me.", "We had dinner before we went to the cinema."]
+    },
+    {
+      "id": "past-continuous",
+      "area": "gramatica",
+      "track": ["general"],
+      "titulo_es": "Pasado continuo con as",
+      "titulo_en": "Past Continuous with 'as'",
+      "descripcion_es": "Uso del pasado continuo para describir una acción en desarrollo que se cruza con otra acción, frecuentemente introducida por as o when.",
+      "ejemplos": ["As I was walking home, it started to snow.", "They were having coffee when the phone rang."]
+    },
+    {
+      "id": "used-to",
+      "area": "gramatica",
+      "track": ["general"],
+      "titulo_es": "Used to (hábitos pasados)",
+      "titulo_en": "Used to for Past Habits",
+      "descripcion_es": "Expresión de hábitos y estados pasados que ya no se mantienen, en contraste con el presente.",
+      "ejemplos": ["I used to live in a small village.", "Did you used to play tennis at weekends?"]
+    },
+    {
+      "id": "modals",
+      "area": "gramatica",
+      "track": ["general"],
+      "titulo_es": "Verbos modales",
+      "titulo_en": "Modals",
+      "descripcion_es": "Modalidad con can/could/be able to, should/ought to, may/might, have to/must y must/can't para capacidad, consejo, probabilidad, obligación y conclusión (esta última sólo para reconocimiento, sobre todo en descripción de imágenes).",
+      "ejemplos": ["You should take an umbrella; it might rain.", "He must be tired after the long flight."]
+    },
+    {
+      "id": "conditionals-0-1-2",
+      "area": "gramatica",
+      "track": ["general"],
+      "titulo_es": "Oraciones condicionales tipo 0, 1 y 2",
+      "titulo_en": "Conditional Sentences Types 0, 1 and 2",
+      "descripcion_es": "Verdades generales, condiciones reales en el presente/futuro y situaciones hipotéticas o irreales con if.",
+      "ejemplos": ["If you heat water, it boils.", "If I had more time, I would travel around Canada."]
+    },
+    {
+      "id": "comparatives",
+      "area": "gramatica",
+      "track": ["general"],
+      "titulo_es": "Comparativos y superlativos",
+      "titulo_en": "Comparatives and Superlatives",
+      "descripcion_es": "Formas regulares e irregulares de adjetivos y adverbios, comparaciones con as/not as...as y as many/as much...as.",
+      "ejemplos": ["This hotel is cheaper than the one downtown.", "She is not as outgoing as her brother."]
+    },
+    {
+      "id": "participial-adjectives",
+      "area": "gramatica",
+      "track": ["general"],
+      "titulo_es": "Adjetivos participiales (-ing / -ed)",
+      "titulo_en": "Participial Adjectives",
+      "descripcion_es": "Diferencia entre adjetivos que expresan una cualidad que produce una emoción (-ing) y el estado experimentado (-ed).",
+      "ejemplos": ["The film was boring.", "I was bored, so I left early."]
+    },
+    {
+      "id": "gerunds-infinitives",
+      "area": "gramatica",
+      "track": ["general"],
+      "titulo_es": "Gerundios e infinitivos",
+      "titulo_en": "Gerunds and Infinitives",
+      "descripcion_es": "Uso de before/after + -ing, verbos seguidos de infinitivo o gerundio, adjetivo + infinitivo y gerundio como sujeto u objeto (este último sólo para reconocimiento).",
+      "ejemplos": ["I love swimming, but I want to learn skiing.", "It is easy to understand the instructions."]
+    },
+    {
+      "id": "reflexives",
+      "area": "gramatica",
+      "track": ["general"],
+      "titulo_es": "Pronombres reflexivos",
+      "titulo_en": "Reflexive Pronouns",
+      "descripcion_es": "Uso de myself, yourself, himself, etc., cuando el sujeto y el objeto coinciden o para énfasis.",
+      "ejemplos": ["He introduced himself to the group.", "I made this cake myself."]
+    },
+    {
+      "id": "determiners-pronouns",
+      "area": "gramatica",
+      "track": ["general"],
+      "titulo_es": "Determinantes y pronombres",
+      "titulo_en": "Determiners and Pronouns",
+      "descripcion_es": "Both, none, either, neither + of them, all/most + of them (sólo reconocimiento), además de rejoinders (I do too vs. I don't) y too vs. enough.",
+      "ejemplos": ["Both of them work at the hotel.", "I do too."]
+    },
+    {
+      "id": "indefinite-compounds",
+      "area": "gramatica",
+      "track": ["general"],
+      "titulo_es": "Compuestos indefinidos",
+      "titulo_en": "Indefinite Compounds",
+      "descripcion_es": "Formación y uso de some/any/every/no + one, body, thing y where en afirmativas, negativas e interrogativas.",
+      "ejemplos": ["There is somebody at the door.", "Did you go anywhere interesting?"]
+    },
+    {
+      "id": "relative-clauses",
+      "area": "gramatica",
+      "track": ["general"],
+      "titulo_es": "Oraciones relativas",
+      "titulo_en": "Relative Clauses",
+      "descripcion_es": "Cláusulas relativas para personas y cosas con who, which y that, singulares y plurales.",
+      "ejemplos": ["The woman who lives next door is a tour guide.", "This is the book that I told you about."]
+    },
+    {
+      "id": "embedded-questions",
+      "area": "gramatica",
+      "track": ["general"],
+      "titulo_es": "Preguntas incrustadas",
+      "titulo_en": "Embedded Questions",
+      "descripcion_es": "Preguntas integradas en otra estructura con orden declarativo; se trabajan sólo para reconocimiento, no se evalúan directamente.",
+      "ejemplos": ["Could you tell me where the station is?", "I wonder what time the film starts."]
+    },
+    {
+      "id": "question-tags",
+      "area": "gramatica",
+      "track": ["general"],
+      "titulo_es": "Preguntas etiqueta y respuestas breves",
+      "titulo_en": "Question Tags and Short Answers",
+      "descripcion_es": "Formación de preguntas etiqueta y respuestas cortas en presente simple, pasado simple, presente continuo, futuro simple y con modales can y must.",
+      "ejemplos": ["You live here, don't you?", "Yes, I do."]
+    },
+    {
+      "id": "connectors",
+      "area": "gramatica",
+      "track": ["general"],
+      "titulo_es": "Conectores",
+      "titulo_en": "Connectors",
+      "descripcion_es": "Conectores de adición (besides), condición (if not), causa (for this reason), contraste (although, though, even though, however), ejemplificación (for instance), propósito (in order to) y secuencia/conclusión (first, second, third, in the end, after that).",
+      "ejemplos": ["Although it rained, we enjoyed the trip.", "First, we checked in; after that, we visited the city."]
+    },
+    {
+      "id": "phrasal-verbs",
+      "area": "gramatica",
+      "track": ["general"],
+      "titulo_es": "Verbos frasales",
+      "titulo_en": "Phrasal Verbs",
+      "descripcion_es": "Verbos frasales del programa: ask for, get along, take after, look (it) up, look forward to + sustantivo/-ing, find out, run into, run out of, take off vs. land y work out.",
+      "ejemplos": ["I am looking forward to meeting you.", "The plane takes off at 1400 Zulu."]
+    },
+    {
+      "id": "passive-voice",
+      "area": "gramatica",
+      "track": ["general"],
+      "titulo_es": "Voz pasiva",
+      "titulo_en": "Passive Voice",
+      "descripcion_es": "Voz pasiva en presente y pasado; se trabaja sólo para reconocimiento, no se evalúa directamente.",
+      "ejemplos": ["The email was sent yesterday.", "English is spoken in many countries."]
+    },
+    {
+      "id": "past-perfect",
+      "area": "gramatica",
+      "track": ["general"],
+      "titulo_es": "Pasado perfecto",
+      "titulo_en": "Past Perfect",
+      "descripcion_es": "Uso de had + participio para acciones anteriores a otra acción pasada; se trabaja sólo para reconocimiento, no se evalúa directamente.",
+      "ejemplos": ["When I arrived, the film had already started."]
+    },
+    {
+      "id": "prepositions",
+      "area": "gramatica",
+      "track": ["general"],
+      "titulo_es": "Preposiciones dependientes",
+      "titulo_en": "Dependent Prepositions",
+      "descripcion_es": "Preposiciones que dependen de verbos, adjetivos y sustantivos concretos en contextos cotidianos y laborales.",
+      "ejemplos": ["I am interested in learning French.", "She is good at her job."]
+    },
+    {
+      "id": "social-life",
+      "area": "vocabulario",
+      "track": ["general"],
+      "titulo_es": "Vida social",
+      "titulo_en": "Social Life",
+      "descripcion_es": "Vocabulario para interacciones sociales cotidianas, presentaciones, gustos y preferencias en situaciones predecibles.",
+      "ejemplos": ["Let me introduce myself.", "What do you usually do at weekends?"]
+    },
+    {
+      "id": "life-changes",
+      "area": "vocabulario",
+      "track": ["general"],
+      "titulo_es": "Cambios en la vida",
+      "titulo_en": "Life Changes",
+      "descripcion_es": "Léxico para describir cambios de vivienda, de trabajo y de rutina, y para narrar experiencias y planes.",
+      "ejemplos": ["We moved house last year.", "I have changed my job recently."]
+    },
+    {
+      "id": "biographies",
+      "area": "vocabulario",
+      "track": ["general"],
+      "titulo_es": "Biografías",
+      "titulo_en": "Biographies",
+      "descripcion_es": "Textos autobiográficos y biografías de terceros, con vocabulario para hechos de vida, estudios y carrera.",
+      "ejemplos": ["She was born in 1985 and studied medicine.", "He became famous after his first book."]
+    },
+    {
+      "id": "hobbies",
+      "area": "vocabulario",
+      "track": ["general"],
+      "titulo_es": "Tiempo libre y pasatiempos",
+      "titulo_en": "Free Time and Hobbies",
+      "descripcion_es": "Actividades de ocio, aficiones y recomendaciones para disfrutar el tiempo libre.",
+      "ejemplos": ["I go hiking in my free time.", "I would recommend the river tour."]
+    },
+    {
+      "id": "job-search",
+      "area": "vocabulario",
+      "track": ["general"],
+      "titulo_es": "Búsqueda de empleo",
+      "titulo_en": "Looking for a Job",
+      "descripcion_es": "Vocabulario de solicitudes de empleo, entrevistas, experiencia previa, cualidades personales y correo formal de postulación.",
+      "ejemplos": ["I am writing to apply for a position.", "I have previous experience in hotels."]
+    },
+    {
+      "id": "media",
+      "area": "vocabulario",
+      "track": ["general"],
+      "titulo_es": "Medios de comunicación",
+      "titulo_en": "Media",
+      "descripcion_es": "Prensa, televisión, radio e internet; léxico para opinar sobre películas, noticias y programas.",
+      "ejemplos": ["I saw a great film on TV last night.", "The article was in the local newspaper."]
+    },
+    {
+      "id": "body-health",
+      "area": "vocabulario",
+      "track": ["general"],
+      "titulo_es": "Cuerpo, salud y medicina",
+      "titulo_en": "The Body, Health and Medicine",
+      "descripcion_es": "Partes del cuerpo, dolencias, consejos de salud y vocabulario básico de medicina.",
+      "ejemplos": ["I have a headache.", "You should see a doctor."]
+    },
+    {
+      "id": "sports",
+      "area": "vocabulario",
+      "track": ["general"],
+      "titulo_es": "Deportes",
+      "titulo_en": "Sports",
+      "descripcion_es": "Deportes, actividades físicas, resultados y comparaciones relacionadas con la práctica deportiva.",
+      "ejemplos": ["I play tennis twice a week.", "This team is better than last year's."]
+    },
+    {
+      "id": "entertainment",
+      "area": "vocabulario",
+      "track": ["general"],
+      "titulo_es": "Entretenimiento",
+      "titulo_en": "Entertainment",
+      "descripcion_es": "Cine, teatro, conciertos y salidas; expresiones para dar opiniones y recomendaciones.",
+      "ejemplos": ["The film was really entertaining.", "We went to a concert on Saturday."]
+    },
+    {
+      "id": "environment",
+      "area": "vocabulario",
+      "track": ["general"],
+      "titulo_es": "Medio ambiente y entorno",
+      "titulo_en": "Environment",
+      "descripcion_es": "Vocabulario del entorno natural y urbano presente en folletos turísticos y textos informativos adaptados.",
+      "ejemplos": ["The park is near the river.", "We should protect the environment."]
+    },
+    {
+      "id": "military-life-changes",
+      "area": "vocabulario",
+      "track": ["general", "itm"],
+      "titulo_es": "Cambios en la vida militar",
+      "titulo_en": "Changes in Military Life",
+      "descripcion_es": "Cambios de destino, mudanzas y nuevas funciones en la vida militar, compartidos por el programa general y el ITM.",
+      "ejemplos": ["My family moved to a new base.", "He has been assigned to a new unit."]
+    },
+    {
+      "id": "intercultural",
+      "area": "vocabulario",
+      "track": ["general", "itm"],
+      "titulo_es": "Interculturalidad y formas de tratamiento",
+      "titulo_en": "Intercultural Awareness and Modes of Address",
+      "descripcion_es": "Formas de tratamiento y comunicación respetuosa con personas de otros países y culturas, incluida la interacción con contingentes y ONG.",
+      "ejemplos": ["Nice to meet you, Sir.", "Could you repeat that more slowly, please?"]
+    },
+    {
+      "id": "tenses-review",
+      "area": "gramatica",
+      "track": ["itm"],
+      "titulo_es": "Revisión de tiempos verbales",
+      "titulo_en": "Review of Tenses",
+      "descripcion_es": "Revisión de tiempos presentes, verbos dinámicos y estativos, gustos y disgustos, comentarios, ejemplos, generalizaciones y futuro con will.",
+      "ejemplos": ["I usually work in the operations room.", "This unit belongs to the coalition."]
+    },
+    {
+      "id": "sentence-structure",
+      "area": "gramatica",
+      "track": ["itm"],
+      "titulo_es": "Estructura de la oración",
+      "titulo_en": "Sentence Structure",
+      "descripcion_es": "Oraciones simples y compuestas, palabras de referencia y cláusulas introducidas por that en textos militares.",
+      "ejemplos": ["The unit reports that the route is clear.", "This is the vehicle that we used yesterday."]
+    },
+    {
+      "id": "past-tenses",
+      "area": "gramatica",
+      "track": ["itm"],
+      "titulo_es": "Tiempos pasados",
+      "titulo_en": "Past Tenses",
+      "descripcion_es": "Pasado simple y continuo, pasado perfecto frente a pasado simple y expresión de hábitos pasados en informes y narraciones.",
+      "ejemplos": ["We secured the area at 1400 Zulu.", "The convoy had left before the storm began."]
+    },
+    {
+      "id": "present-perfect-itm",
+      "area": "gramatica",
+      "track": ["itm"],
+      "titulo_es": "Present Perfect en contexto militar",
+      "titulo_en": "Present Perfect in Military Contexts",
+      "descripcion_es": "Present Perfect simple y continuo para informar de acciones realizadas y de tareas en curso en misiones y ejercicios.",
+      "ejemplos": ["We have completed the deployment.", "The team has been checking the equipment all morning."]
+    },
+    {
+      "id": "conditionals-itm",
+      "area": "gramatica",
+      "track": ["itm"],
+      "titulo_es": "Condicionales reales e irreales",
+      "titulo_en": "Real and Unreal Conditionals",
+      "descripcion_es": "Condicionales reales, irreales y del pasado para planes, contingencias y decisiones de mando.",
+      "ejemplos": ["If the runway is closed, we will use the taxiways.", "If I had more time, I would inspect the site."]
+    },
+    {
+      "id": "reported-speech",
+      "area": "gramatica",
+      "track": ["itm"],
+      "titulo_es": "Estilo indirecto",
+      "titulo_en": "Reported Speech",
+      "descripcion_es": "Transmisión de declaraciones, preguntas e instrucciones recibidas en briefing, informes y órdenes.",
+      "ejemplos": ["The officer said that we were ready.", "He asked us to report to the tower."]
+    },
+    {
+      "id": "relative-clauses-itm",
+      "area": "gramatica",
+      "track": ["itm"],
+      "titulo_es": "Oraciones relativas definitorias y no definitorias",
+      "titulo_en": "Defining and Non-defining Relative Clauses",
+      "descripcion_es": "Uso de cláusulas relativas con y sin coma para identificar o añadir información sobre personas, unidades y equipos.",
+      "ejemplos": ["The interpreter who accompanied us speaks French.", "The KC-135, which refuelled us, is based nearby."]
+    },
+    {
+      "id": "infinitive-ing",
+      "area": "gramatica",
+      "track": ["itm"],
+      "titulo_es": "Infinitivo con to y formas en -ing",
+      "titulo_en": "To-infinitive and -ing Forms",
+      "descripcion_es": "Selección de infinitivo o gerundio tras verbos, sustantivos y adjetivos en instrucciones y textos técnicos.",
+      "ejemplos": ["We plan to launch at 1400 Zulu.", "I suggest checking the frequency again."]
+    },
+    {
+      "id": "vague-language",
+      "area": "gramatica",
+      "track": ["itm"],
+      "titulo_es": "Lenguaje vago",
+      "titulo_en": "Vague Language",
+      "descripcion_es": "Expresiones como about, approximately, something like y more or less para datos aproximados en informes y conversaciones operativas.",
+      "ejemplos": ["The distance is about 1,410 nautical miles.", "It weighs something like 141,000 kilos."]
+    },
+    {
+      "id": "subordinating-conjunctions",
+      "area": "gramatica",
+      "track": ["itm"],
+      "titulo_es": "Conjunciones subordinantes",
+      "titulo_en": "Subordinating Conjunctions",
+      "descripcion_es": "Cláusulas con as long as, even if, if, unless, whether or not, además de cláusulas de tiempo, contraste y concesión.",
+      "ejemplos": ["We will proceed as long as the weather is clear.", "Unless the radar works, we need a visual approach."]
+    },
+    {
+      "id": "reporting-passive",
+      "area": "gramatica",
+      "track": ["itm"],
+      "titulo_es": "Verbos de reporte en pasiva",
+      "titulo_en": "Reporting Verbs in the Passive",
+      "descripcion_es": "Estructuras como it is reported that, it was decided that y be said to para informar sin identificar la fuente.",
+      "ejemplos": ["It is reported that the road is blocked.", "The area is said to be clear."]
+    },
+    {
+      "id": "cause-effect-itm",
+      "area": "gramatica",
+      "track": ["itm"],
+      "titulo_es": "Causa, efecto y conclusión",
+      "titulo_en": "Cause, Effect and Conclusion",
+      "descripcion_es": "Cláusulas de razón, causa y efecto y conectores de conclusión en argumentaciones y briefings militares.",
+      "ejemplos": ["There was no electricity, so the radar was unavailable.", "In conclusion, the mission can proceed."]
+    },
+    {
+      "id": "overseas-missions",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Misiones en el extranjero",
+      "titulo_en": "Overseas Missions",
+      "descripcion_es": "Léxico para despliegues, destinos, tránsito y vida operativa fuera del país.",
+      "ejemplos": ["We are deployed on an overseas mission.", "The contingent arrives next week."]
+    },
+    {
+      "id": "medical-facilities",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Instalaciones médicas",
+      "titulo_en": "Medical Facilities",
+      "descripcion_es": "Vocabulario de hospitales de campaña, puestos médicos, evacuación y atención a heridos.",
+      "ejemplos": ["The medical facility is near the airfield.", "We need a medical evacuation."]
+    },
+    {
+      "id": "briefing",
+      "area": "vocabulario",
+      "track": ["general", "itm"],
+      "titulo_es": "Sesión informativa (briefing)",
+      "titulo_en": "Briefing",
+      "descripcion_es": "Estructura y léxico de briefings e informes de funciones: objetivo, datos, secuencias, advertencias y confirmación de comprensión.",
+      "ejemplos": ["Launch is at 1400 Zulu.", "Confirm understanding and report any problem."]
+    },
+    {
+      "id": "ranks-career",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Grados y carrera militar",
+      "titulo_en": "Ranks and Military Career",
+      "descripcion_es": "Oficiales, suboficiales, alistamiento, conscriptos, profesionales y progresión en la carrera militar.",
+      "ejemplos": ["She was promoted to sergeant last year.", "He joined the army as a conscript."]
+    },
+    {
+      "id": "military-exercises",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Ejercicios militares",
+      "titulo_en": "Military Exercises",
+      "descripcion_es": "Reuniones de personal, informes, retroalimentación y desarrollo de ejercicios y maniobras.",
+      "ejemplos": ["The exercise starts at dawn.", "We will hold a debriefing after the drill."]
+    },
+    {
+      "id": "humanitarian-assistance",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Asistencia humanitaria",
+      "titulo_en": "Humanitarian Assistance",
+      "descripcion_es": "Suministros, socorro en desastres naturales y coordinación de la ayuda en zonas afectadas.",
+      "ejemplos": ["We are transporting humanitarian supplies.", "The relief mission starts this afternoon."]
+    },
+    {
+      "id": "ngos",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Organizaciones no gubernamentales",
+      "titulo_en": "NGOs and Military Organisations",
+      "descripcion_es": "Organizaciones no gubernamentales y militares, su papel en misiones de paz y humanitarias y la coordinación con ellas.",
+      "ejemplos": ["We are working with local NGOs.", "The NGO coordinates the distribution of aid."]
+    },
+    {
+      "id": "interpreters",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Trabajo con intérpretes",
+      "titulo_en": "Working with Interpreters",
+      "descripcion_es": "Comunicación en el terreno con intérpretes: hablar con claridad, usar frases cortas y verificar la comprensión.",
+      "ejemplos": ["Please ask the interpreter to join the meeting.", "Speak slowly and pause for the interpreter."]
+    },
+    {
+      "id": "strategic-corporal",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Concepto de strategic corporal",
+      "titulo_en": "Strategic Corporal",
+      "descripcion_es": "Concepto según el cual las decisiones de mandos subalternos pueden tener consecuencias estratégicas y políticas.",
+      "ejemplos": ["Every soldier is a strategic corporal.", "His decision had strategic consequences."]
+    },
+    {
+      "id": "rapid-response",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Operación de Ayuda Rápida",
+      "titulo_en": "Rapid Response Operation",
+      "descripcion_es": "Léxico de despliegue rápido, alerta, respuesta inmediata y prioridades operativas.",
+      "ejemplos": ["The rapid response team is ready.", "We must deploy within six hours."]
+    },
+    {
+      "id": "leadership",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Liderazgo y líderes",
+      "titulo_en": "Leadership and Leaders",
+      "descripcion_es": "Cualidades de los líderes militares, personajes memorables, influencia y toma de decisiones.",
+      "ejemplos": ["A good leader remains calm under pressure.", "Leadership styles depend on the situation."]
+    },
+    {
+      "id": "command-dilemmas",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Dilemas de mando",
+      "titulo_en": "Command Dilemmas",
+      "descripcion_es": "Situaciones en las que el mando debe elegir entre alternativas complejas, con consecuencias morales y operativas.",
+      "ejemplos": ["The commander faced a difficult dilemma.", "We had to balance security and speed."]
+    },
+    {
+      "id": "emergency-landings",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Aterrizajes de emergencia",
+      "titulo_en": "Emergency Landings",
+      "descripcion_es": "Procedimientos y vocabulario de aterrizajes de emergencia, pistas, suministro de combustible y factores climáticos.",
+      "ejemplos": ["The aircraft made an emergency landing.", "There is no refuelling on the ground."]
+    },
+    {
+      "id": "engineer-corps",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Cuerpo de Ingenieros",
+      "titulo_en": "Engineer Corps",
+      "descripcion_es": "Funciones del cuerpo de ingenieros militares: construcción, reparación, obstáculos y apoyo a la movilidad.",
+      "ejemplos": ["The engineer corps repaired the bridge.", "They cleared the route overnight."]
+    },
+    {
+      "id": "battlefield-skills",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Habilidades en el campo de batalla",
+      "titulo_en": "Battlefield Skills",
+      "descripcion_es": "Movilidad, contramovilidad y supervivencia (mobility, counter-mobility, survivability) y control del terreno.",
+      "ejemplos": ["We need mobility and survivability.", "The unit improved its field defences."]
+    },
+    {
+      "id": "media-military",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Militares y medios de comunicación",
+      "titulo_en": "The Military and the Media",
+      "descripcion_es": "Relación entre fuerzas armadas y prensa: declaraciones, cobertura, imagen pública y gestión de información.",
+      "ejemplos": ["The officer spoke to the media.", "The story appeared in the local press."]
+    },
+    {
+      "id": "loc",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Leyes del conflicto armado (LOAC)",
+      "titulo_en": "Laws of Armed Conflict",
+      "descripcion_es": "Principios y normas del derecho de la guerra aplicables a operaciones, prisioneros y protección de civiles.",
+      "ejemplos": ["We must respect the laws of armed conflict.", "Civilians must not be targeted."]
+    },
+    {
+      "id": "opsec",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Seguridad operacional (OPSEC)",
+      "titulo_en": "Operational Security (OPSEC)",
+      "descripcion_es": "Protección de información operativa en correspondencia, informes, comunicaciones y coordinación con otros organismos.",
+      "ejemplos": ["Do not share operational details.", "This information is for internal use only."]
+    },
+    {
+      "id": "task-forces",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Grupos de tareas y equipos de trabajo",
+      "titulo_en": "Task Forces and Working Teams",
+      "descripcion_es": "Grupos aéreos de tareas especiales, equipos de trabajo y organización de conferencias.",
+      "ejemplos": ["A special task force is supporting the mission.", "The working team meets every morning."]
+    },
+    {
+      "id": "hostage-rescue",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Rescate de rehenes",
+      "titulo_en": "Hostage Rescue",
+      "descripcion_es": "Léxico de operaciones de rescate, negociación, rehenes y uso de fuerza en situaciones críticas.",
+      "ejemplos": ["The rescue operation was carefully planned.", "Negotiators spoke with the captors."]
+    },
+    {
+      "id": "women-armed-forces",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Mujeres en las fuerzas armadas",
+      "titulo_en": "Women in the Armed Forces",
+      "descripcion_es": "Participación de las mujeres en unidades y fuerzas especiales, igualdad de oportunidades y experiencias personales.",
+      "ejemplos": ["She serves in a special forces unit.", "Women have access to the same training."]
+    },
+    {
+      "id": "coalition",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Coalición multinacional",
+      "titulo_en": "Multinational Coalition",
+      "descripcion_es": "Cooperación entre contingentes de distintos países, mando conjunto y coordinación intercultural.",
+      "ejemplos": ["The coalition includes five countries.", "We coordinate with allied contingents."]
+    },
+    {
+      "id": "generations-of-warfare",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Las cuatro generaciones de guerra",
+      "titulo_en": "Generations of Warfare",
+      "descripcion_es": "Vocabulario para describir la evolución histórica de la guerra y sus cuatro generaciones.",
+      "ejemplos": ["This conflict is an example of fourth-generation warfare.", "Warfare has changed over time."]
+    },
+    {
+      "id": "area-control",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Control del área",
+      "titulo_en": "Area Control",
+      "descripcion_es": "Control y aseguramiento del terreno, patrullas y mantenimiento de la zona de operaciones.",
+      "ejemplos": ["The area is under our control.", "Patrols secure the perimeter."]
+    },
+    {
+      "id": "communications",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Comunicaciones",
+      "titulo_en": "Communications",
+      "descripcion_es": "Frecuencias, radio, torre de control, señales y transmisión de instrucciones en operaciones aéreas y terrestres.",
+      "ejemplos": ["Tehran tower frequency is 141.0.", "Keep the frequency open during the flight."]
+    },
+    {
+      "id": "logistics",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Logística",
+      "titulo_en": "Logistics",
+      "descripcion_es": "Transporte de suministros, peso de despegue, alcance, combustible y planificación de movimientos.",
+      "ejemplos": ["Take-off weight is 141,000 kilos.", "Range is 1,410 nautical miles."]
+    },
+    {
+      "id": "equipment",
+      "area": "vocabulario",
+      "track": ["itm"],
+      "titulo_es": "Equipamiento",
+      "titulo_en": "Equipment",
+      "descripcion_es": "Aeronaves, reabastecimiento en vuelo, radar, calles de rodaje y pistas en operaciones de socorro.",
+      "ejemplos": ["Air refuelling is provided by a KC-135.", "Use taxiways instead of the runway."]
+    },
+    {
+      "id": "ask-give-info",
+      "area": "actos",
+      "track": ["general", "itm"],
+      "titulo_es": "Pedir y dar información",
+      "titulo_en": "Asking for and Giving Information",
+      "descripcion_es": "Formular y responder preguntas sobre datos personales, experiencias, horarios, salario y detalles operativos.",
+      "ejemplos": ["How long have you been studying English?", "What time does the flight take off?"]
+    },
+    {
+      "id": "express-opinion",
+      "area": "actos",
+      "track": ["general", "itm"],
+      "titulo_es": "Expresar opiniones",
+      "titulo_en": "Expressing Opinions",
+      "descripcion_es": "Manifestar gustos, preferencias y puntos de vista, justificándolos con razones y ejemplos.",
+      "ejemplos": ["In my view, it was excellent.", "I think the training is useful."]
+    },
+    {
+      "id": "suggest-advise",
+      "area": "actos",
+      "track": ["general", "itm"],
+      "titulo_es": "Sugerir y aconsejar",
+      "titulo_en": "Suggesting and Advising",
+      "descripcion_es": "Proponer actividades y dar consejos con should, ought to, why don't you...?, I suggest... y recomendaciones.",
+      "ejemplos": ["I suggest we try the river tour.", "You should spend more time outdoors."]
+    },
+    {
+      "id": "negotiate-agree",
+      "area": "actos",
+      "track": ["general", "itm"],
+      "titulo_es": "Negociar y acordar",
+      "titulo_en": "Negotiating and Agreeing",
+      "descripcion_es": "Discutir alternativas, llegar a acuerdos y aceptar o rechazar propuestas en interacciones espontáneas.",
+      "ejemplos": ["That sounds fine to me.", "Could we agree on a different time?"]
+    },
+    {
+      "id": "recommend",
+      "area": "actos",
+      "track": ["general", "itm"],
+      "titulo_es": "Recomendar",
+      "titulo_en": "Recommending",
+      "descripcion_es": "Recomendar lugares, actividades, personas o procedimientos con lenguaje funcional adecuado.",
+      "ejemplos": ["I would highly recommend the botanic gardens.", "I recommend checking the equipment first."]
+    },
+    {
+      "id": "describe-photo",
+      "area": "actos",
+      "track": ["general", "itm"],
+      "titulo_es": "Describir una fotografía",
+      "titulo_en": "Describing a Photograph",
+      "descripcion_es": "Descripción detallada de personas, acciones y escenas, con opiniones personales y uso de lenguaje funcional para organizar el discurso.",
+      "ejemplos": ["In the foreground, there are two people sitting on a bench.", "It looks as if they are enjoying the afternoon."]
+    },
+    {
+      "id": "narrate-past",
+      "area": "actos",
+      "track": ["general", "itm"],
+      "titulo_es": "Narrar hechos pasados",
+      "titulo_en": "Narrating Past Events",
+      "descripcion_es": "Relatar experiencias y secuencias de hechos con pasados, conectores y cláusulas temporales.",
+      "ejemplos": ["I was finishing my coffee when suddenly my phone rang.", "First, we checked in; then we went out."]
+    },
+    {
+      "id": "future-plans",
+      "area": "actos",
+      "track": ["general"],
+      "titulo_es": "Hablar de planes futuros",
+      "titulo_en": "Talking About Future Plans",
+      "descripcion_es": "Expresar intenciones, expectativas y planes personales con going to, will y expresiones de tiempo.",
+      "ejemplos": ["I am going to visit Canada next summer.", "I hope to start work in June."]
+    },
+    {
+      "id": "brief-orders",
+      "area": "actos",
+      "track": ["itm"],
+      "titulo_es": "Dar órdenes e instrucciones",
+      "titulo_en": "Briefing and Giving Orders",
+      "descripcion_es": "Transmitir órdenes, instrucciones de despliegue y procedimientos de forma clara, ordenada y verificable.",
+      "ejemplos": ["Use the taxiways instead of the runway.", "Launch at 1400 Zulu."]
+    },
+    {
+      "id": "pros-cons",
+      "area": "actos",
+      "track": ["general", "itm"],
+      "titulo_es": "Ventajas y desventajas",
+      "titulo_en": "Discussing Pros and Cons",
+      "descripcion_es": "Presentar argumentos a favor y en contra, ejemplificar y concluir en monólogos y ensayos.",
+      "ejemplos": ["On the one hand, the pay is good; on the other hand, the hours are long.", "The main advantage is flexibility."]
+    },
+    {
+      "id": "listening",
+      "area": "habilidades",
+      "track": ["general", "itm"],
+      "titulo_es": "Comprensión auditiva",
+      "titulo_en": "Listening",
+      "descripcion_es": "Identificar el tema, información general y específica, la función comunicativa y opiniones en textos orales escuchados dos veces.",
+      "ejemplos": ["Listen and identify specific information.", "Listen again and complete the gaps."]
+    },
+    {
+      "id": "reading",
+      "area": "habilidades",
+      "track": ["general", "itm"],
+      "titulo_es": "Comprensión lectora",
+      "titulo_en": "Reading",
+      "descripcion_es": "Reconocer tipos de texto, identificar tema, buscar información específica, inferir significados y detectar relaciones lógicas.",
+      "ejemplos": ["Read and match the descriptions with the headings.", "Decide if the statements are true or false."]
+    },
+    {
+      "id": "use-of-english",
+      "area": "habilidades",
+      "track": ["general", "itm"],
+      "titulo_es": "Uso de la lengua",
+      "titulo_en": "Use of English",
+      "descripcion_es": "Control de tiempos verbales, clases de palabras, palabras estructurales, conectores y actos de comunicación en textos breves.",
+      "ejemplos": ["Choose the correct option.", "Complete the text with one word."]
+    },
+    {
+      "id": "writing",
+      "area": "habilidades",
+      "track": ["general", "itm"],
+      "titulo_es": "Producción escrita",
+      "titulo_en": "Writing",
+      "descripcion_es": "Redactar mensajes, correos formales e informales, historias, biografías, briefings y ensayos con coherencia, ortografía y puntuación adecuadas.",
+      "ejemplos": ["Write an email of 80-100 words.", "Write a briefing of 120-150 words."]
+    },
+    {
+      "id": "speaking",
+      "area": "habilidades",
+      "track": ["general", "itm"],
+      "titulo_es": "Producción oral",
+      "titulo_en": "Speaking",
+      "descripcion_es": "Participar en entrevistas, descripciones de imágenes, monólogos y juegos de roles con fluidez, precisión e interacción.",
+      "ejemplos": ["Describe this picture in detail.", "Discuss the pros and cons of two topics."]
+    }
+  ]
+}

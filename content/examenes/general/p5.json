@@ -1,0 +1,321 @@
+{
+  "track": "general",
+  "parte": 5,
+  "titulo": "IDIOMA INGLÉS – EXAMEN NIVEL 3 – PARTE 5 (SPEAKING)",
+  "duracion_min": 15,
+  "puntaje": 20,
+  "fuente": "content/raw/txt/Escuela-Idiomas-Examen-Ingles-Nivel-3-Parte-5.txt (PDF original: content/raw/Escuela-Idiomas-Examen-Ingles-Nivel-3-Parte-5.pdf)",
+  "tareas": [
+    {
+      "id": "general-p5-t1",
+      "numero": 1,
+      "tipo": "speaking",
+      "instruccion_en": "Guided interview. This part lasts about 5 minutes. Each candidate interacts with the interlocutor. It is a general conversation giving information of a factual personal kind, used as a warm-up to overcome the initial nervousness. Candidates should be told not to give one-word answers and to extend their answers giving reasons and examples. This part assesses the candidates' ability to take part in spontaneous communication in an everyday setting.",
+      "instruccion_es": "Entrevista guiada. Esta parte dura unos 5 minutos. Cada candidato interactúa con el interlocutor en una conversación general de tipo personal y factual, como calentamiento para superar los nervios iniciales. Se les indica que no den respuestas de una sola palabra, sino que las amplíen con razones y ejemplos. Se evalúa la capacidad de participar en una comunicación espontánea en un contexto cotidiano.",
+      "estimulo": "Example questions. Interlocutor and Student A: Greetings and Introductions. What's your surname? How do you spell it? Where do you come from? Do you work or are you a student? What do you do/study? Do you enjoy studying English? Why (not)? What did you do last weekend? Thank you. / Interlocutor and Student B: Greetings and Introductions. What's your surname? How do you write it? Where do you live? Have you got a job? What job do you do? What subject do you study? What did you enjoy doing when you were a child? Thank you.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Student A. Answer the interlocutor's questions: greetings and introductions; What's your surname? How do you spell it? Where do you come from? Do you work or are you a student? What do you do/study? Do you enjoy studying English? Why (not)? What did you do last weekend?",
+          "requisitos": [
+            "Responder con frases completas, no con una sola palabra.",
+            "Ampliar cada respuesta con una razón o un ejemplo.",
+            "Dar información personal real sobre presente, pasado y planes.",
+            "Mantener la interacción de forma espontánea durante unos 2-3 minutos."
+          ],
+          "modelo": "Good morning. My surname is Fernández: F-e-r-n-a-n-d-e-z. I come from Buenos Aires, but I live in a small town near the river. I am a student and I also work part-time in a café at weekends. I enjoy studying English because I want to travel and talk to people from other countries. Last weekend I visited my grandparents and we had lunch together. Useful language: 'Let me think...', 'I'd say that...', 'For example, last year I...'",
+          "rubrica": [
+            {
+              "criterio": "Contenido y relevancia",
+              "descripcion": "Responde a todas las preguntas con información personal pertinente y ejemplos.",
+              "puntos": 5
+            },
+            {
+              "criterio": "Fluidez y extensión",
+              "descripcion": "Sostiene la conversación sin pausas excesivas y evita respuestas de una palabra.",
+              "puntos": 5
+            },
+            {
+              "criterio": "Precisión gramatical",
+              "descripcion": "Uso correcto de presente, pasado simple y preguntas de la entrevista.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Vocabulario",
+              "descripcion": "Léxico cotidiano variado para describir estudios, trabajo y tiempo libre.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Pronunciación e inteligibilidad",
+              "descripcion": "Pronunciación clara y entonación que favorece la comprensión.",
+              "puntos": 2
+            }
+          ],
+          "temas": [
+            "speaking",
+            "ask-give-info",
+            "social-life",
+            "past-tenses",
+            "future-plans"
+          ]
+        },
+        {
+          "n": 2,
+          "prompt": "Student B. Answer the interlocutor's questions: greetings and introductions; What's your surname? How do you write it? Where do you live? Have you got a job? What job do you do? What subject do you study? What did you enjoy doing when you were a child?",
+          "requisitos": [
+            "Responder con frases completas y ampliar con razones y ejemplos.",
+            "Incluir información sobre el lugar de residencia, el trabajo o estudio y una experiencia de la infancia.",
+            "Usar lenguaje funcional para iniciar y cerrar la interacción.",
+            "Participar de forma espontánea durante unos 2-3 minutos."
+          ],
+          "modelo": "Hello. My surname is Ruiz, R-u-i-z. I live in the centre of town, near the main square. Yes, I have got a job: I work in a bookshop three afternoons a week. At the moment I am studying tourism at college. When I was a child, I loved drawing and I spent hours making comics with my brother. Useful language: 'Nice to meet you.', 'I used to...', 'That's why I...'",
+          "rubrica": [
+            {
+              "criterio": "Contenido y relevancia",
+              "descripcion": "Da información personal completa sobre el lugar de residencia, el trabajo, el estudio y el pasado.",
+              "puntos": 5
+            },
+            {
+              "criterio": "Fluidez y extensión",
+              "descripcion": "Responde sin interrupciones largas y desarrolla cada respuesta.",
+              "puntos": 5
+            },
+            {
+              "criterio": "Precisión gramatical",
+              "descripcion": "Correctitud de have got, presente continuo, used to y pasado simple.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Vocabulario",
+              "descripcion": "Léxico preciso para rutinas, trabajos y aficiones infantiles.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Pronunciación e inteligibilidad",
+              "descripcion": "Pronunciación inteligible y entonación adecuada a la conversación.",
+              "puntos": 2
+            }
+          ],
+          "temas": [
+            "speaking",
+            "ask-give-info",
+            "used-to",
+            "social-life",
+            "job-search"
+          ]
+        }
+      ],
+      "notas": "Rúbrica orientativa: propuesta didáctica propia; el modelo de examen del PDF no incluye KEY ni criterios oficiales de corrección. There are two examiners: an interlocutor and an assessor; candidates are examined in pairs."
+    },
+    {
+      "id": "general-p5-t2",
+      "numero": 2,
+      "tipo": "speaking",
+      "instruccion_en": "Photograph description. This part lasts around 5 minutes. Each candidate is given a photograph to describe in detail, as if they were describing it to someone who could not see it. Then, they will be asked to express their own opinions, likes and dislikes on the subject, personal experiences, interests, etc; they might also have to give reasons for their views and references. Both photographs refer to the same topic: people spending their free time on a weekend.",
+      "instruccion_es": "Descripción de fotografía. Esta parte dura unos 5 minutos. Cada candidato recibe una fotografía para describir en detalle, como si se la describiera a alguien que no puede verla. Luego se le pide que exprese opiniones, gustos y preferencias, experiencias personales e intereses, y que dé razones y ejemplos. Ambas fotografías se refieren al mismo tema: personas que pasan su tiempo libre un fin de semana.",
+      "estimulo": "PICTURES FOR DESCRIPTION. STUDENT A: Describe this picture about people spending their free time on a weekend. Include as much detail as you can. Follow-up: *How do you like to spend your free time? *What places in your area would you recommend to someone who wants to enjoy their free time? *What advice would you give someone who is not taking much free time? STUDENT B: Describe this picture about people spending their free time on a weekend. Include as much detail as you can. Follow-up: *Do you prefer to spend your free time alone or with others? *What kind of activities would you recommend doing indoors to enjoy some free time? *What advice would you give to someone who needs to start spending some free time with other people?",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Student A. Describe this picture about people spending their free time on a weekend. Include as much detail as you can. Then answer: How do you like to spend your free time? What places in your area would you recommend to someone who wants to enjoy their free time? What advice would you give someone who is not taking much free time?",
+          "requisitos": [
+            "Describir personas, acciones, lugar y ambiente con detalle y orden.",
+            "Usar lenguaje funcional para organizar el monólogo (in the foreground, on the left, it looks as if...).",
+            "Expresar opiniones, gustos y preferencias personales con razones.",
+            "Dar recomendaciones y consejos usando I recommend..., You should...",
+            "Hablar de forma sostenida durante unos 2-3 minutos."
+          ],
+          "modelo": "In the foreground, there are two people sitting on a bench in a park, and they look relaxed. The woman is reading a book while the man is holding a cup of coffee. In the background, a group of friends is playing football on the grass. It looks as if it is a sunny afternoon. Personally, I like spending my free time outdoors, especially walking in the park. I would recommend the botanic gardens in my area because they are quiet and beautiful. If someone never takes free time, I would say: you should plan one afternoon a week just for yourself. Useful language: 'On the left...', 'I'd rather...', 'In my opinion...'",
+          "rubrica": [
+            {
+              "criterio": "Contenido y detalle",
+              "descripcion": "Describe la imagen con suficiente detalle y responde las tres preguntas de seguimiento.",
+              "puntos": 5
+            },
+            {
+              "criterio": "Fluidez y manejo del discurso",
+              "descripcion": "Monólogo sostenido y organizado, con conectores y marcadores de secuencia.",
+              "puntos": 5
+            },
+            {
+              "criterio": "Precisión gramatical",
+              "descripcion": "Uso correcto de presente continuo, comparaciones y estructuras de consejo.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Vocabulario",
+              "descripcion": "Léxico apropiado sobre tiempo libre, lugares y actividades; variedad y precisión.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Pronunciación e inteligibilidad",
+              "descripcion": "Pronunciación clara, ritmo y entonación adecuados a una descripción.",
+              "puntos": 2
+            }
+          ],
+          "temas": [
+            "speaking",
+            "describe-photo",
+            "hobbies",
+            "express-opinion",
+            "recommend",
+            "suggest-advise"
+          ]
+        },
+        {
+          "n": 2,
+          "prompt": "Student B. Describe this picture about people spending their free time on a weekend. Include as much detail as you can. Then answer: Do you prefer to spend your free time alone or with others? What kind of activities would you recommend doing indoors to enjoy some free time? What advice would you give to someone who needs to start spending some free time with other people?",
+          "requisitos": [
+            "Describir la escena en detalle: personas, acciones y entorno.",
+            "Usar expresiones de descripción y opinión para sostener el monólogo.",
+            "Comparar las dos opciones de tiempo libre y justificar la preferencia.",
+            "Recomendar actividades de interior y aconsejar a otra persona.",
+            "Hablar de forma sostenida durante unos 2-3 minutos."
+          ],
+          "modelo": "The picture shows a group of people in a living room on a Saturday afternoon. Two of them are playing a board game on the table, and another one is making popcorn in the kitchen. There are books and a guitar near the sofa, so it seems a friendly, relaxed scene. I prefer spending time with others because I enjoy talking and laughing with friends, although I also like reading alone sometimes. Indoors, I would recommend board games or cooking together; they are cheap and fun. My advice is to join a local club or invite one friend for coffee every week. Useful language: 'The picture shows...', 'I prefer... because...', 'Why don't you...?'",
+          "rubrica": [
+            {
+              "criterio": "Contenido y detalle",
+              "descripcion": "Descripción detallada y respuesta clara a las tres preguntas del interlocutor.",
+              "puntos": 5
+            },
+            {
+              "criterio": "Fluidez y manejo del discurso",
+              "descripcion": "Discurso sostenido, con organización y marcadores funcionales.",
+              "puntos": 5
+            },
+            {
+              "criterio": "Precisión gramatical",
+              "descripcion": "Correctitud de presente continuo, preferencias y formas de consejo.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Vocabulario",
+              "descripcion": "Léxico de actividades de interior y relaciones sociales con precisión.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Pronunciación e inteligibilidad",
+              "descripcion": "Pronunciación clara y entonación expresiva y comprensible.",
+              "puntos": 2
+            }
+          ],
+          "temas": [
+            "speaking",
+            "describe-photo",
+            "hobbies",
+            "express-opinion",
+            "suggest-advise",
+            "negotiate-agree"
+          ]
+        }
+      ],
+      "notas": "Cada candidato recibe una fotografía distinta sobre el mismo tema. Rúbrica orientativa: propuesta didáctica propia; el modelo de examen del PDF no incluye KEY ni criterios oficiales de corrección.",
+      "imagen": {
+        "A": "content/images/general-p5-foto-a.jpg",
+        "B": "content/images/general-p5-foto-b.jpg"
+      }
+    },
+    {
+      "id": "general-p5-t3",
+      "numero": 3,
+      "tipo": "speaking",
+      "instruccion_en": "Roleplay. It lasts about 4-5 minutes. The two candidates interact in a given imaginary situation where they are asked to assume a certain role. They are expected to engage in the task independently, negotiating turns and keeping the conversation going on. They will speak to each other and the interlocutor will only intervene if there is a possible breakdown in the interaction.",
+      "instruccion_es": "Juego de roles. Dura aproximadamente 4-5 minutos. Los dos candidatos interactúan en una situación imaginaria en la que deben asumir un rol determinado. Se espera que lleven a cabo la tarea de forma autónoma, negociando los turnos y manteniendo la conversación. Hablan entre sí y el interlocutor sólo interviene si la interacción corre peligro de interrumpirse.",
+      "estimulo": "ROLEPLAY. STUDENT A: You are the manager of the 'Sunny café' at Preston International Hotel. You need to hire a new server. Job Details: Position: Server/Waiter at 'Sunny Café'; Hours: Part-time, weekends + 2 weekdays; Pay: $12 per hour; Requirements: Friendly, good English, some experience preferred; offer training. Ask the applicant about: when / finish school?; work in a restaurant before? any previous experience in hotels?; how long / study English?; live in the area? for how long?; previous job? Why / leave? STUDENT B: You are looking for a part-time job. You want to work at the café at Preston International Hotel. Your Background: previous work: local cafés in your hometown; a fast-food restaurant for 6 months (last year); want new experiences; Finished school 4 years ago; English (studying for 3 years); Friendly, hardworking, punctual; live in town; move: three months ago. Questions about the job: opening hours; many customers?; salary?; training for new employees?",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Student A (manager). Interview the applicant for the server position at Sunny Café. Ask when they finished school, about previous restaurant or hotel experience, how long they have studied English, how long they have lived in the area and about their previous job and the reason for leaving. Explain the job details and offer training.",
+          "requisitos": [
+            "Presentarse como manager y explicar las condiciones del puesto: horarios, salario y requisitos.",
+            "Formular las cinco preguntas indicadas con tiempos verbales correctos.",
+            "Responder a las preguntas del candidato con información del puesto.",
+            "Negociar turnos y mantener la conversación sin ayuda del interlocutor."
+          ],
+          "modelo": "Good morning, I'm the manager of Sunny Café at Preston International Hotel. We need a server for weekends and two weekdays, and the pay is twelve dollars an hour. When did you finish school? Have you worked in a restaurant before? How long have you been studying English? How long have you lived in the area? Why did you leave your previous job? We can offer training, so don't worry if you need to learn our system. Useful language: 'Tell me a bit about...', 'Would you be able to...?', 'We can offer you...'",
+          "rubrica": [
+            {
+              "criterio": "Contenido y cumplimiento del rol",
+              "descripcion": "Cumple el rol de manager, transmite las condiciones y formula todas las preguntas pautadas.",
+              "puntos": 5
+            },
+            {
+              "criterio": "Interacción y negociación de turnos",
+              "descripcion": "Escucha, responde y mantiene el intercambio de forma autónoma.",
+              "puntos": 5
+            },
+            {
+              "criterio": "Precisión gramatical",
+              "descripcion": "Uso correcto de preguntas con When did...?, Have you ever...?, How long have you...?",
+              "puntos": 4
+            },
+            {
+              "criterio": "Vocabulario y registro",
+              "descripcion": "Léxico de entrevista de trabajo y registro profesional pero cercano.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Pronunciación e inteligibilidad",
+              "descripcion": "Pronunciación y entonación claras en preguntas y respuestas.",
+              "puntos": 2
+            }
+          ],
+          "temas": [
+            "speaking",
+            "job-search",
+            "ask-give-info",
+            "negotiate-agree",
+            "present-perfect-simple"
+          ]
+        },
+        {
+          "n": 2,
+          "prompt": "Student B (applicant). Apply for the part-time server job at Sunny Café. Use your background: local cafés in your hometown; a fast-food restaurant for 6 months last year; finished school 4 years ago; studying English for 3 years; friendly, hardworking, punctual; moved to town three months ago. Ask about opening hours, number of customers, salary and training for new employees.",
+          "requisitos": [
+            "Dar información personal y profesional coherente con el perfil asignado.",
+            "Responder a las preguntas del manager ampliando las respuestas.",
+            "Formular las cuatro preguntas sobre el puesto.",
+            "Usar actos de comunicación para negociar y llegar a un acuerdo."
+          ],
+          "modelo": "Hello, I'd like to apply for the server job. I finished school four years ago and I worked in local cafés in my hometown. Last year I worked in a fast-food restaurant for six months, but I want new experiences. I have been studying English for three years and I moved here three months ago. I'm friendly, hardworking and punctual. Could you tell me what the opening hours are? Are there many customers? What is the salary? Do you offer training for new employees? Useful language: 'I'd like to...', 'Could you tell me...?', 'I'd be available...'",
+          "rubrica": [
+            {
+              "criterio": "Contenido y cumplimiento del rol",
+              "descripcion": "Presenta el perfil asignado y pregunta los cuatro puntos sobre el trabajo.",
+              "puntos": 5
+            },
+            {
+              "criterio": "Interacción y negociación de turnos",
+              "descripcion": "Responde y pregunta de forma autónoma, contribuyendo a acordar detalles.",
+              "puntos": 5
+            },
+            {
+              "criterio": "Precisión gramatical",
+              "descripcion": "Correctitud de pasado simple, presente perfecto y preguntas indirectas.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Vocabulario y registro",
+              "descripcion": "Léxico de empleo, cualidades personales y condiciones laborales.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Pronunciación e inteligibilidad",
+              "descripcion": "Pronunciación clara y entonación adecuada en una entrevista.",
+              "puntos": 2
+            }
+          ],
+          "temas": [
+            "speaking",
+            "job-search",
+            "ask-give-info",
+            "negotiate-agree",
+            "recommend"
+          ]
+        }
+      ],
+      "notas": "Rúbrica orientativa: propuesta didáctica propia; el modelo de examen del PDF no incluye KEY ni criterios oficiales de corrección. El interlocutor sólo interviene ante una posible ruptura de la interacción."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "track": "itm",
+  "parte": 4,
+  "titulo": "IDIOMA INGLÉS TÉCNICO MILITAR – EXAMEN NIVEL 3 – PARTE 4 (WRITING)",
+  "duracion_min": 90,
+  "puntaje": 20,
+  "fuente": "content/raw/txt/Escuela-Idiomas-Examen-ITM-Nivel-3-Parte-4.txt (PDF original: content/raw/Escuela-Idiomas-Examen-ITM-Nivel-3-Parte-4.pdf)",
+  "tareas": [
+    {
+      "id": "itm-p4-t1",
+      "numero": 1,
+      "tipo": "writing",
+      "instruccion_en": "PART A: Briefing. Write a briefing on this afternoon's tasks using the information below. Number of words: 120-150. Objective: Transport humanitarian supplies for a disaster relief mission in Bam, Iran.",
+      "instruccion_es": "PARTE A: Briefing. Escribí un briefing sobre las tareas de esta tarde usando la información siguiente. Cantidad de palabras: 120-150. Objetivo: transportar suministros humanitarios para una misión de socorro en desastres en Bam, Irán.",
+      "estimulo": "Details: Take off weight: 141,000 kilos. Full fuel load / Air refuelling from KC 135: no refuelling on ground. Range 1,410 nautical miles. Tower frequency of Tehran: 141.0. Cruising speed: Mach 0.49. Ceiling: 14,000 feet - (migrating birds above that height). No electricity at Tehran airport so no ground approach radar. Fly on visual necessary. Use taxiways instead of runway. Launch at 1400 Zulu.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Write a briefing on this afternoon's tasks using the information below. Objective: transport humanitarian supplies for a disaster relief mission in Bam, Iran. Number of words: 120-150.",
+          "requisitos": [
+            "Mencionar el objetivo y el destino: misión de socorro y Bam, Irán.",
+            "Incluir peso de despegue de 141.000 kg, carga completa de combustible y reabastecimiento en vuelo desde un KC-135, sin reabastecimiento en tierra.",
+            "Incluir alcance de 1.410 millas náuticas, frecuencia de la torre de Teherán 141.0, velocidad de crucero Mach 0,49 y techo de 14.000 pies con aves migratorias por encima.",
+            "Señalar que no hay electricidad en el aeropuerto de Teherán, por lo que no hay radar de aproximación a tierra y es necesario volar visualmente.",
+            "Indicar el uso de calles de rodaje en lugar de la pista y el despegue a las 1400 Zulu.",
+            "Redactar entre 120 y 150 palabras con estructura de briefing, orden de la información y lenguaje operativo claro."
+          ],
+          "modelo": "BRIEFING - AFTERNOON TASKS\n\nObjective: transport humanitarian supplies for a disaster relief mission in Bam, Iran. Take-off weight will be 141,000 kilos with a full fuel load. Air refuelling will be provided by a KC-135; there will be no refuelling on the ground. Range is 1,410 nautical miles. Tehran tower frequency is 141.0. Cruising speed will be Mach 0.49 and our ceiling is 14,000 feet; be aware of migrating birds above that height. Tehran airport has no electricity, so ground approach radar is unavailable and a visual approach is necessary. Use the taxiways instead of the runway. Launch is at 1400 Zulu. All crew members must check the load sheet before boarding and keep the frequency open throughout the flight. Report any delay to the tower before taxiing.",
+          "rubrica": [
+            {
+              "criterio": "Contenido y cobertura de datos",
+              "descripcion": "Incluye todos los datos operativos del enunciado sin omisiones ni contradicciones.",
+              "puntos": 6
+            },
+            {
+              "criterio": "Organización y formato de briefing",
+              "descripcion": "Estructura clara: objetivo, datos, restricciones y acción final; información jerarquizada.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Precisión gramatical",
+              "descripcion": "Uso correcto de futuro, modales, conectores de causa y estructuras de instrucción.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Vocabulario técnico militar",
+              "descripcion": "Empleo preciso de términos de aviación y logística: refuelling, ceiling, taxiways, Zulu, visual approach.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Ortografía y puntuación; extensión",
+              "descripcion": "Escritura legible, puntuación correcta y extensión dentro del rango de 120-150 palabras.",
+              "puntos": 2
+            }
+          ],
+          "temas": ["writing", "briefing", "brief-orders", "logistics", "equipment", "communications", "humanitarian-assistance", "cause-effect-itm"]
+        }
+      ],
+      "notas": "Rúbrica orientativa: propuesta didáctica propia; el modelo de examen del PDF no incluye KEY ni criterios oficiales de corrección. El texto modelo respeta el rango de 120-150 palabras."
+    },
+    {
+      "id": "itm-p4-t2",
+      "numero": 2,
+      "tipo": "writing",
+      "instruccion_en": "PART B: Essay. Write an essay about the extent to which all military leaders should exhibit the same leadership qualities. Number of words: 180-200. Some people say successful leaders may demonstrate different leadership qualities depending on: the specific situation; the historical period; their military education/training; the prevailing political or social environment; the level of education or training of their subordinates.",
+      "instruccion_es": "PARTE B: Ensayo. Escribí un ensayo sobre en qué medida todos los líderes militares deberían demostrar las mismas cualidades de liderazgo. Cantidad de palabras: 180-200. Algunas personas sostienen que los líderes exitosos pueden demostrar distintas cualidades según: la situación específica; el período histórico; su formación o entrenamiento militar; el entorno político o social predominante; el nivel de educación o entrenamiento de sus subalternos.",
+      "estimulo": "Some people say successful leaders may demonstrate different leadership qualities depending on: the specific situation; the historical period; their military education/training; the prevailing political or social environment; the level of education or training of their subordinates.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Write an essay about the extent to which all military leaders should exhibit the same leadership qualities. Number of words: 180-200.",
+          "requisitos": [
+            "Pronunciarse explícitamente sobre en qué medida los líderes militares deben compartir las mismas cualidades.",
+            "Considerar al menos tres de los cinco factores propuestos: situación, período histórico, formación militar, entorno político o social y nivel de entrenamiento de los subalternos.",
+            "Presentar argumentos, ejemplos y una conclusión personal.",
+            "Usar conectores de contraste, causa y conclusión, con lenguaje argumentativo de nivel avanzado.",
+            "Redactar entre 180 y 200 palabras."
+          ],
+          "modelo": "Some people argue that all military leaders should display exactly the same leadership qualities. In my view, this is only partly true. Certain core qualities are essential in every context: integrity, discipline, sound judgement and the ability to remain calm under pressure. A commander who lacks them cannot be trusted by subordinates or by the civilian population.\n\nHowever, the way those qualities are expressed depends on the specific situation, the historical period and the level of training of the subordinates. During a humanitarian relief operation, for example, a leader needs empathy and negotiating skills to work with NGOs and local authorities. In a high-intensity combat scenario, decisiveness and strict respect for the laws of armed conflict become more important. Military education and the prevailing political or social environment also shape leadership: an officer assigned to a multinational coalition must coordinate with partners from very different cultures.\n\nIn conclusion, the same fundamental values should apply to all military leaders, but the emphasis placed on particular qualities must vary with the mission and the people they lead. A flexible leader is therefore more effective than one who follows a single model.",
+          "rubrica": [
+            {
+              "criterio": "Contenido y argumentación",
+              "descripcion": "Toma posición clara sobre la consigna, desarrolla argumentos y considera los factores propuestos con ejemplos.",
+              "puntos": 6
+            },
+            {
+              "criterio": "Organización y coherencia",
+              "descripcion": "Introducción, desarrollo y conclusión diferenciados; conectores de contraste, causa y conclusión.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Precisión gramatical y variedad",
+              "descripcion": "Control de condicionales, cláusulas de concesión, voz pasiva y estructuras complejas.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Vocabulario y registro",
+              "descripcion": "Léxico argumentativo avanzado y terminología militar adecuada; tono formal.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Ortografía, puntuación y extensión",
+              "descripcion": "Escritura correcta y extensión dentro del rango de 180-200 palabras.",
+              "puntos": 2
+            }
+          ],
+          "temas": ["writing", "leadership", "command-dilemmas", "humanitarian-assistance", "loc", "coalition", "pros-cons", "cause-effect-itm"]
+        }
+      ],
+      "notas": "Rúbrica orientativa: propuesta didáctica propia; el modelo de examen del PDF no incluye KEY ni criterios oficiales de corrección. El texto modelo respeta el rango de 180-200 palabras."
+    }
+  ]
+}

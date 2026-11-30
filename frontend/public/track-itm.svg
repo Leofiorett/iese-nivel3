@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="Ilustración de inglés técnico militar con radar y circuitos">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#312e81"/>
+      <stop offset=".55" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+    <radialGradient id="radar">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".05"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="260" fill="url(#g)"/>
+  <circle cx="104" cy="62" r="80" fill="#ffffff" opacity=".07"/>
+  <circle cx="580" cy="226" r="104" fill="#ffffff" opacity=".07"/>
+  <g transform="translate(50 42)">
+    <circle cx="90" cy="90" r="84" fill="url(#radar)"/>
+    <circle cx="90" cy="90" r="66" fill="none" stroke="#ffffff" stroke-width="3" opacity=".55"/>
+    <circle cx="90" cy="90" r="40" fill="none" stroke="#ffffff" stroke-width="3" opacity=".4"/>
+    <path d="M90 90L154 34" stroke="#fde68a" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="118" cy="66" r="7" fill="#fde68a"/>
+    <circle cx="62" cy="108" r="6" fill="#a5f3fc"/>
+    <path d="M90 90l-28-24" stroke="#a5f3fc" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="90" cy="90" r="8" fill="#ffffff"/>
+  </g>
+  <g transform="translate(260 44)">
+    <rect x="0" y="0" width="250" height="78" rx="24" fill="#ffffff" opacity=".95"/>
+    <text x="26" y="35" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#6366f1">STANAG 3333</text>
+    <text x="26" y="60" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700" fill="#1e293b">B1+ / B2 · ITM</text>
+  </g>
+  <g transform="translate(300 145)" stroke="#ffffff" stroke-width="4" fill="none" opacity=".8">
+    <path d="M0 40h40l16-24h36l16 24h52"/>
+    <path d="M20 0v40M160 16v48"/>
+    <circle cx="0" cy="40" r="6" fill="#ffffff"/>
+    <circle cx="160" cy="16" r="6" fill="#fde68a"/>
+  </g>
+  <g transform="translate(520 112)">
+    <path d="M36 8a42 42 0 0 1 84 0" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" opacity=".9"/>
+    <rect x="18" y="6" width="26" height="48" rx="13" fill="#1e293b"/>
+    <rect x="112" y="6" width="26" height="48" rx="13" fill="#1e293b"/>
+    <rect x="22" y="12" width="18" height="36" rx="9" fill="#f59e0b"/>
+    <rect x="116" y="12" width="18" height="36" rx="9" fill="#f59e0b"/>
+  </g>
+</svg>

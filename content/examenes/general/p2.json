@@ -1,0 +1,295 @@
+{
+  "track": "general",
+  "parte": 2,
+  "titulo": "Comprensión lectora / Reading comprehension",
+  "duracion_min": 35,
+  "puntaje": 20,
+  "fuente": "Escuela de Idiomas del Ejército - Examen Inglés Nivel 3 Parte 2",
+  "tareas": [
+    {
+      "id": "general-p2-ej1",
+      "numero": 1,
+      "tipo": "true_false",
+      "instruccion_en": "Read the following magazine interviews with people talking about work experience, and say if the sentences below are TRUE or FALSE:",
+      "instruccion_es": "Leé las siguientes entrevistas de revista con personas que hablan sobre su experiencia laboral y decí si las oraciones de abajo son VERDADERAS o FALSAS:",
+      "estimulo": "1) ALI HUMAIDI, receptionist\n\"I applied for work experience in a primary school but they couldn't take me. I got a placement in a library instead. Work experience taught me about myself and skills I didn't know I had, such as working with other people and meeting members of the public. I liked listening to people and helping them. Perhaps that's why I became a receptionist.\"\n\n2) MEL OLIVER, TV chef\n\"I was quite good in class but I never did well in exams. Towards the end of school I developed negative attitudes. I thought work experience was going to be a waste of time. I didn't think it would help me to decide what I wanted to be. But then I did work experience in a restaurant and I loved it. A year later I got a place at a local college on a food preparation course. That was the start of my career.\"\n\n3) JOSIE PARKER, singer\n\"No one believes me now but I was once so shy that I could only sing to myself in the shower. I did my work experience in a hairdresser's. I didn't cut hair but I helped with the customers, took people cups of tea and tidied up the salon. The staff and customers were so nice and friendly. I stopped being frightened of people. After that I started singing for my friends at parties and then for small audiences in clubs.\"\n\n4) MIKE STEEL, record producer\n“My mother owns a pharmacy and she expected me to work there. I suppose I did, too. When it was time for work experience I applied to a recording Studio. From the first day I knew I had to work in the music business. And that’s what I did.”\n\n5) TED SURKEES, businessman\n“On the first day everything went wrong. I forgot to wear a jacket and tie. I spilled coffee on the manager’s desk. I broke the office lift - I can’t explain how. It was awful. After that I became determined to set up my own business and never to work for anyone else.”",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Ali Humaidi did work experience in a school.",
+          "options": {
+            "T": "True",
+            "F": "False"
+          },
+          "answer": "F",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra FALSE: Ali no pudo hacer la experiencia en una escuela y la hizo en una biblioteca.",
+          "temas": [
+            "reading",
+            "job-search",
+            "life-changes"
+          ]
+        },
+        {
+          "n": 2,
+          "prompt": "School experience helped Mel Oliver choose her job.",
+          "options": {
+            "T": "True",
+            "F": "False"
+          },
+          "answer": "T",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra TRUE: la experiencia en un restaurante inició su carrera.",
+          "temas": [
+            "reading",
+            "job-search",
+            "life-changes"
+          ]
+        },
+        {
+          "n": 3,
+          "prompt": "Before her work experience Josie Parker only used to sing alone.",
+          "options": {
+            "T": "True",
+            "F": "False"
+          },
+          "answer": "T",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra TRUE: antes cantaba solo para sí misma en la ducha.",
+          "temas": [
+            "reading",
+            "used-to",
+            "hobbies"
+          ]
+        },
+        {
+          "n": 4,
+          "prompt": "Mike Steel has worked as a pharmacist and a record producer.",
+          "options": {
+            "T": "True",
+            "F": "False"
+          },
+          "answer": "F",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra FALSE: su madre era farmacéutica; él trabajó en música.",
+          "temas": [
+            "reading",
+            "job-search",
+            "biographies"
+          ]
+        },
+        {
+          "n": 5,
+          "prompt": "Ted Sarkees doesn’t know why the lift broke.",
+          "options": {
+            "T": "True",
+            "F": "False"
+          },
+          "answer": "T",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra TRUE: «I broke the office lift - I can’t explain how».",
+          "temas": [
+            "reading",
+            "job-search",
+            "biographies"
+          ]
+        }
+      ],
+      "notas": "Errata del PDF: el estímulo presenta a «TED SURKEES, businessman» pero el ítem 5 dice «Ted Sarkees»; se conservan ambas formas. La KEY oficial es FALSE, TRUE, TRUE, FALSE, TRUE."
+    },
+    {
+      "id": "general-p2-ej2",
+      "numero": 2,
+      "tipo": "matching",
+      "instruccion_en": "Read the signs or notes (6-10) and choose an appropriate explanation from options a - c:",
+      "instruccion_es": "Leé los carteles o notas (6-10) y elegí una explicación apropiada entre las opciones a - c:",
+      "estimulo": "6) [cartel/imagen del PDF original: ver modelo]\n7) [cartel/imagen del PDF original: ver modelo]\n8) [cartel/imagen del PDF original: ver modelo]\n9) [cartel/imagen del PDF original: ver modelo]\n10) Paul, There’s still a little petrol in the car, so you won’t need to get any more until you reach Benton, where you can buy it cheaply. Sally",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "6)",
+          "options": {
+            "A": "The show is not taking place at the usual room.",
+            "B": "The new room is smaller than room 4.",
+            "C": "The old room was in the West Building."
+          },
+          "answer": "A",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra A: la función no se realiza en la sala habitual.",
+          "temas": [
+            "reading",
+            "use-of-english"
+          ]
+        },
+        {
+          "n": 7,
+          "prompt": "7)",
+          "options": {
+            "A": "Magazínes are only received by the receptionist.",
+            "B": "All magazínes must be recent.",
+            "C": "There is a box for donors to leave the magazínes in."
+          },
+          "answer": "C",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra C: hay una caja para que los donantes dejen las revistas.",
+          "temas": [
+            "reading",
+            "use-of-english"
+          ]
+        },
+        {
+          "n": 8,
+          "prompt": "8)",
+          "options": {
+            "A": "If you are not satisfied with your purchase, you can give it back.",
+            "B": "You can try clothes on before you buy them.",
+            "C": "All clothes can be returned."
+          },
+          "answer": "B",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra B: se puede probar la ropa antes de comprarla.",
+          "temas": [
+            "reading",
+            "use-of-english"
+          ]
+        },
+        {
+          "n": 9,
+          "prompt": "9)",
+          "options": {
+            "A": "Heating is on all day long.",
+            "B": "People can modify heating hours.",
+            "C": "People shouldn’t try to modify heating hours."
+          },
+          "answer": "C",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra C: no se debe intentar modificar los horarios de calefacción.",
+          "temas": [
+            "reading",
+            "modals"
+          ]
+        },
+        {
+          "n": 10,
+          "prompt": "10)",
+          "options": {
+            "A": "Paul must fill in the tank as soon as possible.",
+            "B": "Paul can get cheap petrol in a nearby town.",
+            "C": "Paul doesn’t need to fill in the tank for a couple of days."
+          },
+          "answer": "B",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra B: Paul puede comprar nafta barata en Benton.",
+          "temas": [
+            "reading",
+            "modals"
+          ]
+        }
+      ],
+      "notas": "Los carteles/imágenes de los ítems 6-9 no son recuperables del texto extraído con pdftotext; se conserva cada opción y la KEY oficial (6 A, 7 C, 8 B, 9 C, 10 B). Se mantienen las erratas tipográficas «Magazínes» y «fill in the tank».",
+      "imagenes": {
+        "6": "content/images/general-p2-senal-6.jpg",
+        "7": "content/images/general-p2-senal-7.jpg",
+        "8": "content/images/general-p2-senal-8.jpg",
+        "9": "content/images/general-p2-senal-9.jpg",
+        "10": "content/images/general-p2-senal-10.jpg"
+      }
+    },
+    {
+      "id": "general-p2-ej3",
+      "numero": 3,
+      "tipo": "multiple_choice",
+      "instruccion_en": "Read the text about two sisters and choose the best answer for questions 11 to 15.",
+      "instruccion_es": "Leé el texto sobre dos hermanas y elegí la mejor respuesta para las preguntas 11 a 15.",
+      "estimulo": "Something very strange happened to Tamara. She never knew she had a twin sister until she started university!\nTamara was born in Mexico. Her parents could not look after her so she went to live with a family in Manhattan, USA.\nWhen Tamara was twenty years old, she started university in Long Island. She enjoyed her university life. But one day she was walking home from class, and a student smiled at her. “Hello Adriana!” said the student. “I’m not Adriana,” said Tamara.\nThis happened to Tamara again and again. People Tamara didn’t know kept calling her Adriana. It was very strange. One day, when a woman called her Adriana, Tamara asked “Why do you keep calling me Adriana?”\nThe woman replied, “You look like my friend Adriana. You have the same face and the same hair. Is Adriana your sister?” Tamara said that she did not have a sister called Adriana. But she was interested in this girl Adriana. Finally, she asked someone for Adriana’s email address.\nWhen Tamara wrote to Adriana, she found out that they both had the same birthday, they looked the same and both of them were from Mexico. When Tamara went to live with the family in Manhattan, Adriana moved to Long Island to live with a family there. It had to be true! Adriana and Tamara were twin sisters!",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "Tamara’s parents .............",
+          "options": {
+            "A": "moved from Mexico to Manhattan",
+            "B": "sent Tamara and Adriana away",
+            "C": "are still alive"
+          },
+          "answer": "B",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra B: sus padres no podían cuidarla y la enviaron a vivir con otra familia.",
+          "temas": [
+            "reading",
+            "biographies",
+            "life-changes"
+          ]
+        },
+        {
+          "n": 12,
+          "prompt": "Tamara and her sister were both born ...",
+          "options": {
+            "A": "in Mexico.",
+            "B": "in Manhattan",
+            "C": "in Long Island"
+          },
+          "answer": "A",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra A: ambas nacieron en México.",
+          "temas": [
+            "reading",
+            "biographies",
+            "past-time-clauses"
+          ]
+        },
+        {
+          "n": 13,
+          "prompt": "Adriana wrote to Tamara",
+          "options": {
+            "A": "after speaking to friends",
+            "B": "to reply to an email",
+            "C": "to suggest a meeting"
+          },
+          "answer": "B",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra B: to reply to an email.",
+          "temas": [
+            "reading",
+            "biographies",
+            "past-time-clauses"
+          ]
+        },
+        {
+          "n": 14,
+          "prompt": "How did the sisters meet?",
+          "options": {
+            "A": "Adriana contacted Tamara.",
+            "B": "A friend introduced them.",
+            "C": "Tamara contacted Adriana."
+          },
+          "answer": "C",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra C: Tamara contactó a Adriana por correo electrónico.",
+          "temas": [
+            "reading",
+            "biographies",
+            "past-time-clauses"
+          ]
+        },
+        {
+          "n": 15,
+          "prompt": "Tamara didn't know ...",
+          "options": {
+            "A": "that she was born in Mexico",
+            "B": "what day her birthday was",
+            "C": "that she had a sister"
+          },
+          "answer": "C",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra C: no sabía que tenía una hermana.",
+          "temas": [
+            "reading",
+            "biographies",
+            "life-changes"
+          ]
+        }
+      ],
+      "notas": "La KEY oficial es B, A, B, C, C. Errata/inconsistencia del original: el ítem 13 dice «Adriana wrote to Tamara» mientras el texto afirma «When Tamara wrote to Adriana»; se mantienen la consigna y la KEY del PDF. La KEY indica «1.33 point each correct answer. Total: 20 points»."
+    }
+  ]
+}

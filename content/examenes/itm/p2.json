@@ -1,0 +1,425 @@
+{
+  "track": "itm",
+  "parte": 2,
+  "titulo": "Lectura comprensiva / Reading comprehension",
+  "duracion_min": 35,
+  "puntaje": 20,
+  "fuente": "Escuela de Idiomas del Ejército - Examen ITM Nivel 3 Parte 2",
+  "tareas": [
+    {
+      "id": "itm-p2-ej1",
+      "numero": 1,
+      "tipo": "matching",
+      "instruccion_en": "One sentence has been removed from each of the texts below. Read the texts carefully and decide which sentence best fits its gap. Use each sentence only once. An example (0) has been done for you.",
+      "instruccion_es": "Se ha extraído una oración de cada uno de los textos siguientes. Leé los textos con atención y decidí qué oración encaja mejor en el espacio. Usá cada oración una sola vez. Se incluye un ejemplo (0) ya resuelto.",
+      "estimulo": "Ejemplo 0 (no cuenta como ítem): \"Enlisted personnel salute all commissioned officers, and commissioned officers salute their superiors. ________ The officer returns the salute and will generally offer a similar greeting.\" → E. Banco de oraciones A-I (de uso único): A. They are also sent to friendly countries to give advice or as observers. / B. Medical personnel may carry weapons as long as they are used only to defend a medical facility against unlawful attack. / C. You will need to make your own transport arrangements to the garrison. / D. It would be appreciated if you could review the attached specifications and let me have your comments. / E. The salute is a sign of respect towards the officer’s commission and is generally accompanied by a polite greeting. / F. One gunman opened the car door. / G. Forty-one square kilometres of the city were destroyed and more than 100,000 civilians died in the firestorm. / H. Secondly, because embeds are usually selected from national media. / I. Combatants are proper targets that can be attacked.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Please refer to your joining letter for your reporting date. ________ The nearest railway station is Basingstoke, and trains depart from Waterloo station, London every 30 minutes.",
+          "options": {
+            "A": "They are also sent to friendly countries to give advice or as observers.",
+            "B": "Medical personnel may carry weapons as long as they are used only to defend a medical facility against unlawful attack.",
+            "C": "You will need to make your own transport arrangements to the garrison.",
+            "D": "It would be appreciated if you could review the attached specifications and let me have your comments.",
+            "E": "The salute is a sign of respect towards the officer’s commission and is generally accompanied by a polite greeting.",
+            "F": "One gunman opened the car door.",
+            "G": "Forty-one square kilometres of the city were destroyed and more than 100,000 civilians died in the firestorm.",
+            "H": "Secondly, because embeds are usually selected from national media.",
+            "I": "Combatants are proper targets that can be attacked."
+          },
+          "answer": "c",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: C. La oración sobre organizar el propio transporte hasta el acuartelamiento precede a la información sobre la estación de tren más cercana.",
+          "temas": [
+            "reading",
+            "ask-give-info",
+            "logistics"
+          ]
+        },
+        {
+          "n": 2,
+          "prompt": "It was a cold, wet afternoon and I was travelling in a press convoy along a quiet road. As the convoy turned a corner, our driver stopped. A blue van was blocking the road ahead and we were suddenly surrounded by a group of masked gunmen armed with assault rifles. ________ He ordered us to get out of the vehicle and to line up.",
+          "options": {
+            "A": "They are also sent to friendly countries to give advice or as observers.",
+            "B": "Medical personnel may carry weapons as long as they are used only to defend a medical facility against unlawful attack.",
+            "C": "You will need to make your own transport arrangements to the garrison.",
+            "D": "It would be appreciated if you could review the attached specifications and let me have your comments.",
+            "E": "The salute is a sign of respect towards the officer’s commission and is generally accompanied by a polite greeting.",
+            "F": "One gunman opened the car door.",
+            "G": "Forty-one square kilometres of the city were destroyed and more than 100,000 civilians died in the firestorm.",
+            "H": "Secondly, because embeds are usually selected from national media.",
+            "I": "Combatants are proper targets that can be attacked."
+          },
+          "answer": "f",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: F. 'One gunman opened the car door' precede a 'He ordered us...'.",
+          "temas": [
+            "reading",
+            "media-military",
+            "hostage-rescue"
+          ]
+        },
+        {
+          "n": 3,
+          "prompt": "Whether or not they wear a uniform, all persons directly participating in military operations are combatants. ________ All other persons, including civilians, medical personnel, chaplains, prisoners of war and enemy wounded, are considered non-combatants.",
+          "options": {
+            "A": "They are also sent to friendly countries to give advice or as observers.",
+            "B": "Medical personnel may carry weapons as long as they are used only to defend a medical facility against unlawful attack.",
+            "C": "You will need to make your own transport arrangements to the garrison.",
+            "D": "It would be appreciated if you could review the attached specifications and let me have your comments.",
+            "E": "The salute is a sign of respect towards the officer’s commission and is generally accompanied by a polite greeting.",
+            "F": "One gunman opened the car door.",
+            "G": "Forty-one square kilometres of the city were destroyed and more than 100,000 civilians died in the firestorm.",
+            "H": "Secondly, because embeds are usually selected from national media.",
+            "I": "Combatants are proper targets that can be attacked."
+          },
+          "answer": "i",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: I. Define a los combatantes como objetivos legítimos antes de contrastarlos con los no combatientes.",
+          "temas": [
+            "reading",
+            "loc",
+            "medical-facilities"
+          ]
+        },
+        {
+          "n": 4,
+          "prompt": "On the night of March 9, 1945, 334 USAF B-29 bombers dropped a total of 1,700 tons of bombs on the Japanese capital, Tokyo. ________ The objective of the raid was to destroy Japan’s ability to produce war materials as well as the Japanese Government’s will to continue the war.",
+          "options": {
+            "A": "They are also sent to friendly countries to give advice or as observers.",
+            "B": "Medical personnel may carry weapons as long as they are used only to defend a medical facility against unlawful attack.",
+            "C": "You will need to make your own transport arrangements to the garrison.",
+            "D": "It would be appreciated if you could review the attached specifications and let me have your comments.",
+            "E": "The salute is a sign of respect towards the officer’s commission and is generally accompanied by a polite greeting.",
+            "F": "One gunman opened the car door.",
+            "G": "Forty-one square kilometres of the city were destroyed and more than 100,000 civilians died in the firestorm.",
+            "H": "Secondly, because embeds are usually selected from national media.",
+            "I": "Combatants are proper targets that can be attacked."
+          },
+          "answer": "g",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: G. La oración describe las consecuencias del bombardeo de Tokio.",
+          "temas": [
+            "reading",
+            "generations-of-warfare"
+          ]
+        },
+        {
+          "n": 5,
+          "prompt": "SAS personnel are frequently deployed abroad both for team tasks – training overseas special forces operatives – and on exercise with SF operatives from other countries. ________ Although the SAS are considered to be one of the best CT units in the world, they have always been the first to admit that they are continually looking for better ways of doing things.",
+          "options": {
+            "A": "They are also sent to friendly countries to give advice or as observers.",
+            "B": "Medical personnel may carry weapons as long as they are used only to defend a medical facility against unlawful attack.",
+            "C": "You will need to make your own transport arrangements to the garrison.",
+            "D": "It would be appreciated if you could review the attached specifications and let me have your comments.",
+            "E": "The salute is a sign of respect towards the officer’s commission and is generally accompanied by a polite greeting.",
+            "F": "One gunman opened the car door.",
+            "G": "Forty-one square kilometres of the city were destroyed and more than 100,000 civilians died in the firestorm.",
+            "H": "Secondly, because embeds are usually selected from national media.",
+            "I": "Combatants are proper targets that can be attacked."
+          },
+          "answer": "a",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: A. 'They are also sent to friendly countries...' continúa el despliegue en el exterior del SAS.",
+          "temas": [
+            "reading",
+            "overseas-missions",
+            "coalition"
+          ]
+        },
+        {
+          "n": 6,
+          "prompt": "I am resending information regarding the final arrangements for the next regional group meeting. Attached you will find a draft agenda and summary report of the last meeting. ________ I will assume that the final draft is acceptable if no objections are raised by 1 December.",
+          "options": {
+            "A": "They are also sent to friendly countries to give advice or as observers.",
+            "B": "Medical personnel may carry weapons as long as they are used only to defend a medical facility against unlawful attack.",
+            "C": "You will need to make your own transport arrangements to the garrison.",
+            "D": "It would be appreciated if you could review the attached specifications and let me have your comments.",
+            "E": "The salute is a sign of respect towards the officer’s commission and is generally accompanied by a polite greeting.",
+            "F": "One gunman opened the car door.",
+            "G": "Forty-one square kilometres of the city were destroyed and more than 100,000 civilians died in the firestorm.",
+            "H": "Secondly, because embeds are usually selected from national media.",
+            "I": "Combatants are proper targets that can be attacked."
+          },
+          "answer": "d",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: D. La petición de revisar los documentos adjuntos enlaza con el plazo del 1 de diciembre.",
+          "temas": [
+            "reading",
+            "writing",
+            "ask-give-info"
+          ]
+        },
+        {
+          "n": 7,
+          "prompt": "It is unlawful to attack medical personnel, facilities and vehicles provided they are properly marked with a red cross or red crescent. ________ Note that it is a serious breach of the Law of Armed conflict to store weapons together with medical supplies or to place combat assets in a medical facility or vehicle.",
+          "options": {
+            "A": "They are also sent to friendly countries to give advice or as observers.",
+            "B": "Medical personnel may carry weapons as long as they are used only to defend a medical facility against unlawful attack.",
+            "C": "You will need to make your own transport arrangements to the garrison.",
+            "D": "It would be appreciated if you could review the attached specifications and let me have your comments.",
+            "E": "The salute is a sign of respect towards the officer’s commission and is generally accompanied by a polite greeting.",
+            "F": "One gunman opened the car door.",
+            "G": "Forty-one square kilometres of the city were destroyed and more than 100,000 civilians died in the firestorm.",
+            "H": "Secondly, because embeds are usually selected from national media.",
+            "I": "Combatants are proper targets that can be attacked."
+          },
+          "answer": "b",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: B. Matiza cuándo el personal médico puede portar armas.",
+          "temas": [
+            "reading",
+            "loc",
+            "medical-facilities"
+          ]
+        },
+        {
+          "n": 8,
+          "prompt": "Few people in the military today can argue that we do not need the media. Firstly, media coverage has a direct effect on public opinion. ________ Thirdly, the media has undeniable strategic value either in simply making soldiers feel good about the work they do or by influencing the enemy.",
+          "options": {
+            "A": "They are also sent to friendly countries to give advice or as observers.",
+            "B": "Medical personnel may carry weapons as long as they are used only to defend a medical facility against unlawful attack.",
+            "C": "You will need to make your own transport arrangements to the garrison.",
+            "D": "It would be appreciated if you could review the attached specifications and let me have your comments.",
+            "E": "The salute is a sign of respect towards the officer’s commission and is generally accompanied by a polite greeting.",
+            "F": "One gunman opened the car door.",
+            "G": "Forty-one square kilometres of the city were destroyed and more than 100,000 civilians died in the firestorm.",
+            "H": "Secondly, because embeds are usually selected from national media.",
+            "I": "Combatants are proper targets that can be attacked."
+          },
+          "answer": "h",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: H. 'Secondly...' completa la secuencia Firstly / Secondly / Thirdly.",
+          "temas": [
+            "reading",
+            "media-military"
+          ]
+        }
+      ],
+      "notas": "El ejemplo 0 (no cuenta como ítem) usa la opción E; la KEY oficial no lo incluye porque ya está resuelto en el PDF. Las nueve opciones A-I se repiten en cada ítem del PDF con leves variaciones de puntuación (p. ej., la opción B a veces sin punto final); se unifican a una sola redacción canónica. La KEY está en mayúsculas (1 C, 2 F, 3 I, 4 G, 5 A, 6 D, 7 B, 8 H) y se normaliza a minúsculas."
+    },
+    {
+      "id": "itm-p2-ej2",
+      "numero": 2,
+      "tipo": "multiple_choice",
+      "instruccion_en": "Read the texts and choose the correct option A, B or C. An example (0) has been done for you.",
+      "instruccion_es": "Leé los textos y elegí la opción correcta A, B o C. Se incluye un ejemplo (0) ya resuelto.",
+      "estimulo": "Ejemplo 0 (no cuenta como ítem): texto sobre primeros auxilios ('Cut or remove the casualty’s clothing to expose the wound...') → C. being ambushed / B. wounding the enemy / C. administering first aid; respuesta del ejemplo: C.",
+      "items": [
+        {
+          "n": 9,
+          "prompt": "For security reasons, it is recommended that you travel to the barracks in civilian clothes. You are to wear the combat/field uniform of your service during normal working hours and for exercises. You are to wear dress uniform for ceremonial occasions. You will also need a suit or jacket and tie for evening wear in the mess. There will be a copy of mess dress regulations in your room, but if you have any doubts, please ask the other mess members who will be happy to advise you on the dress regulations. This text comes from …",
+          "options": {
+            "A": "a copy of mess dress regulations.",
+            "B": "a set of mess rules.",
+            "C": "some joining instructions."
+          },
+          "answer": "c",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: C. Es un texto de instrucciones de incorporación (joining instructions).",
+          "temas": [
+            "reading",
+            "ask-give-info",
+            "ranks-career"
+          ]
+        },
+        {
+          "n": 10,
+          "prompt": "I was one of 12 participants on a five-day hostile environment course run by a company that specialises in survival courses for journalists, aid workers and others who work in dangerous parts of the world. With an alarming increase in the number of deaths of journalists in recent years, these kinds of courses have become so popular that some news agencies, like the BBC, will not allow journalists to travel to war zones unless they have done a recognised training course. The importance of hostile environment training courses for journalists …",
+          "options": {
+            "A": "is being recognised as essential by some employers.",
+            "B": "could soon be undermined by BBC reports.",
+            "C": "appears to have dwindled in popularity."
+          },
+          "answer": "a",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: A. Algunas agencias, como la BBC, las exigen antes de enviar periodistas a zonas de guerra.",
+          "temas": [
+            "reading",
+            "media-military",
+            "humanitarian-assistance"
+          ]
+        },
+        {
+          "n": 11,
+          "prompt": "Provided they are unarmed, wounded enemy combatants are considered to be hors de combat, or ‘out of the fight’, and are not to be attacked. Similarly, it is illegal to fire upon aircrew parachuting from a disabled aircraft unless they commit a hostile act. However, airborne troops (paratroopers) are lawful targets as they descend. This Law of Armed Conflict excerpt is about …",
+          "options": {
+            "A": "legitimate targets.",
+            "B": "wounding hors de combat troops.",
+            "C": "providing the unarmed with weapons."
+          },
+          "answer": "a",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: A. El fragmento distingue objetivos legítimos de personas fuera de combate.",
+          "temas": [
+            "reading",
+            "loc",
+            "emergency-landings"
+          ]
+        },
+        {
+          "n": 12,
+          "prompt": "Fourth Generation Warfare (4GW) largely results from cultural, ethnic and religious conflict although it is also a product of globalisation and modern communications technologies. In 4GW, the state loses its control on war and nation states find themselves in conflict with guerrillas, insurgents, terrorists and even drug cartels. The message is that 4GW will be …",
+          "options": {
+            "A": "conventional.",
+            "B": "asymmetrical.",
+            "C": "cultural."
+          },
+          "answer": "b",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: B. La guerra de cuarta generación se describe como asimétrica (estados vs. actores no estatales).",
+          "temas": [
+            "reading",
+            "generations-of-warfare",
+            "strategic-corporal"
+          ]
+        },
+        {
+          "n": 13,
+          "prompt": "The terrain of Rafiki makes lines of communication difficult. There are a large number of unimproved dirt roads and tracks, but the only hard surface roads trafficable by heavy vehicles are Route 2 across the Wangari Highlands, Route 4, running along the coast up to Rakava and Route 4 that runs from Rakava through the Moanu Vally and across the eastern part of Odero. An appropriate heading for the text would be …",
+          "options": {
+            "A": "Communication.",
+            "B": "Terrain.",
+            "C": "Key Transportation."
+          },
+          "answer": "c",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: C. El texto enumera las rutas transitables por vehículos pesados: Key Transportation.",
+          "temas": [
+            "reading",
+            "logistics",
+            "communications"
+          ]
+        },
+        {
+          "n": 14,
+          "prompt": "1 to use all necessary means to implement Resolution 470, which had called for the withdrawal of Matatan troops from the territory of Rafiki. 2 to use all necessary means to restore international peace and security in the area. 3 to facilitate the provision of humanitarian assistance and the access of international humanitarian workers to the Rafikian people in need. The above is part of …",
+          "options": {
+            "A": "the rules of engagement.",
+            "B": "a UN mandate.",
+            "C": "International Humanitarian Law."
+          },
+          "answer": "b",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: B. La referencia a una resolución del Consejo de Seguridad y a 'all necessary means' corresponde a un mandato de la ONU.",
+          "temas": [
+            "reading",
+            "humanitarian-assistance",
+            "task-forces"
+          ]
+        },
+        {
+          "n": 15,
+          "prompt": "Second Generation Warfare (2GW) was largely brought about by developments in firepower, communications and transport. New technologies like barbed wire and the machine gun greatly increased the destructive power employed on the battlefield with the result that the old line and column tactics became suicidal. Thus, the aim in war became attrition – to wear down the enemy to the point of collapse. 2GW was fought by generals with no room for independence and no initiative on the part of junior commanders. In 2GW, line and column tactics…",
+          "options": {
+            "A": "were commonplace.",
+            "B": "became things of the past.",
+            "C": "improved a side’s chances of winning."
+          },
+          "answer": "b",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: B. Las tácticas de línea y columna se volvieron suicidas y quedaron obsoletas.",
+          "temas": [
+            "reading",
+            "generations-of-warfare"
+          ]
+        }
+      ],
+      "notas": "El ejemplo 0 (no cuenta como ítem) tiene como respuesta C según el propio PDF. La KEY oficial está en mayúsculas (9 C, 10 A, 11 A, 12 B, 13 C, 14 B, 15 B) y se normaliza a minúsculas. Errata del texto en el ítem 13: aparece 'Route 4' dos veces ('Route 4, running along the coast...' y 'Route 4 that runs from Rakava...'), sospechosamente la segunda debería ser otra numeración; se transcribe tal cual y no se corrige. También se conserva 'Vally' (sic) y la numeración 1/2/3 del ítem 14."
+    },
+    {
+      "id": "itm-p2-ej3",
+      "numero": 3,
+      "tipo": "true_false",
+      "instruccion_en": "Read the text below and decide if the sentences below are T (true) or F (false).",
+      "instruccion_es": "Leé el texto siguiente y decidí si las afirmaciones son T (verdadera) o F (falsa).",
+      "estimulo": "Texto base: \"Defender 25\" (en el PDF es una imagen; la extracción de texto con pdftotext no permite recuperarlo). No se reconstruye ni se inventa su contenido; solo se transcriben las afirmaciones 16-20 y su KEY oficial.",
+      "items": [
+        {
+          "n": 16,
+          "prompt": "The scope of Defender 25 extends from the far north of Europe down to the southern Mediterranean.",
+          "options": {
+            "T": "True",
+            "F": "False"
+          },
+          "answer": "t",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: True.",
+          "temas": [
+            "reading",
+            "military-exercises",
+            "coalition"
+          ]
+        },
+        {
+          "n": 17,
+          "prompt": "All 25,000 troops taking part in the drills are from the United States.",
+          "options": {
+            "T": "True",
+            "F": "False"
+          },
+          "answer": "f",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: False.",
+          "temas": [
+            "reading",
+            "military-exercises",
+            "coalition"
+          ]
+        },
+        {
+          "n": 18,
+          "prompt": "One aim of the exercise is to evaluate how quickly U.S. forces can be moved into Europe with their equipment.",
+          "options": {
+            "T": "True",
+            "F": "False"
+          },
+          "answer": "t",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: True.",
+          "temas": [
+            "reading",
+            "military-exercises",
+            "logistics"
+          ]
+        },
+        {
+          "n": 19,
+          "prompt": "General Christopher Donahue believes the capabilities demonstrated in Europe could be applied in other specific parts of the world.",
+          "options": {
+            "T": "True",
+            "F": "False"
+          },
+          "answer": "f",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: False.",
+          "temas": [
+            "reading",
+            "military-exercises",
+            "leadership"
+          ]
+        },
+        {
+          "n": 20,
+          "prompt": "The primary emphasis of Defender 25 is on deterring potential military threats rather than practising disaster relief.",
+          "options": {
+            "T": "True",
+            "F": "False"
+          },
+          "answer": "t",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: True.",
+          "temas": [
+            "reading",
+            "military-exercises",
+            "humanitarian-assistance"
+          ]
+        }
+      ],
+      "notas": "El texto base 'Defender 25' es una imagen ilegible por pdftotext en el PDF fuente; no se transcribe ni se inventa. Las afirmaciones 16-20 se reproducen tal cual figuran en la extracción. KEY oficial en palabras: 16 True, 17 False, 18 True, 19 False, 20 True; se normaliza a t/f con options T/F según el esquema.",
+      "imagen": "content/images/itm-p2-defender25.jpg",
+      "imagen_adicional": "content/images/itm-p2-defender25-detalle.jpg"
+    }
+  ]
+}

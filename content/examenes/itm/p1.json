@@ -1,0 +1,212 @@
+{
+  "track": "itm",
+  "parte": 1,
+  "titulo": "Comprensión auditiva / Listening comprehension",
+  "duracion_min": 25,
+  "puntaje": 20,
+  "fuente": "Escuela de Idiomas del Ejército - Examen ITM Nivel 3 Parte 1",
+  "tareas": [
+    {
+      "id": "itm-p1-ej1",
+      "numero": 1,
+      "tipo": "multiple_choice",
+      "instruccion_en": "Listen to the briefing and circle only 1 correct answer (a, b or c). Please find your audio file at: https://drive.google.com/file/d/1m2ghLwLgTEysG69G33NW7fZlj0vFBrI7/view?usp=drive_link",
+      "instruccion_es": "Escuchá el briefing y circundá solo 1 respuesta correcta (a, b o c). Archivo de audio: https://drive.google.com/file/d/1m2ghLwLgTEysG69G33NW7fZlj0vFBrI7/view?usp=drive_link",
+      "estimulo": "Briefing sobre el curso de selección de las Fuerzas Especiales (SAS): duración, fases (Hill Phase, Initial Continuation Training, Combat Survival Phase) y requisitos de parachutist training.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The Special Forces briefing course lasts",
+          "options": {"A": "one week.", "B": "two weeks.", "C": "two days."},
+          "answer": "c",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra la opción c: two days.",
+          "temas": ["listening", "briefing"]
+        },
+        {
+          "n": 2,
+          "prompt": "During this course",
+          "options": {"A": "candidates learn about potential risks.", "B": "candidates are selected.", "C": "candidates will know about their immediate future."},
+          "answer": "c",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra la opción c: candidates will know about their immediate future.",
+          "temas": ["listening", "briefing"]
+        },
+        {
+          "n": 3,
+          "prompt": "The Hill Phase is held in",
+          "options": {"A": "Beacons Valley.", "B": "Brecon Beacons.", "C": "Wales Valley."},
+          "answer": "b",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra la opción b: Brecon Beacons.",
+          "temas": ["listening", "briefing", "military-exercises"]
+        },
+        {
+          "n": 4,
+          "prompt": "During these four weeks candidates will",
+          "options": {"A": "drop out.", "B": "have to deal with real difficulties.", "C": "be briefed on what to expect during selection."},
+          "answer": "b",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra la opción b: have to deal with real difficulties.",
+          "temas": ["listening", "briefing", "military-exercises"]
+        },
+        {
+          "n": 5,
+          "prompt": "The “Long Drag” refers to",
+          "options": {"A": "the final exercise on flat terrain.", "B": "the final exercise in the last week.", "C": "the name of a mission."},
+          "answer": "b",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra la opción b: the final exercise in the last week.",
+          "temas": ["listening", "briefing", "military-exercises"]
+        },
+        {
+          "n": 6,
+          "prompt": "The Initial Continuation Training deals with",
+          "options": {"A": "combat survival.", "B": "weapon training and patrol tactics.", "C": "survival skills."},
+          "answer": "b",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra la opción b: weapon training and patrol tactics.",
+          "temas": ["listening", "briefing", "battlefield-skills"]
+        },
+        {
+          "n": 7,
+          "prompt": "Unless you are a qualified parachutist, you",
+          "options": {"A": "are supposed to move on to Initial Continuation Training.", "B": "are not supposed to take the SAS parachute training course.", "C": "are supposed to take the SAS parachute training course."},
+          "answer": "c",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra la opción c: are supposed to take the SAS parachute training course.",
+          "temas": ["listening", "briefing", "conditionals-itm"]
+        },
+        {
+          "n": 8,
+          "prompt": "The next six-week course is about",
+          "options": {"A": "ski skills.", "B": "evasion tactics.", "C": "survival skills."},
+          "answer": "c",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra la opción c: survival skills.",
+          "temas": ["listening", "briefing", "battlefield-skills"]
+        },
+        {
+          "n": 9,
+          "prompt": "The Combat Survival Phase involves",
+          "options": {"A": "living off the land.", "B": "evading capture individually.", "C": "resisting tactical questioning."},
+          "answer": "c",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra la opción c: resisting tactical questioning.",
+          "temas": ["listening", "briefing", "battlefield-skills"]
+        },
+        {
+          "n": 10,
+          "prompt": "Provided that the soldier resists the questioning by the Hunter Force he",
+          "options": {"A": "returns home.", "B": "is returned to unit.", "C": "completes the course successfully."},
+          "answer": "c",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra la opción c: completes the course successfully.",
+          "temas": ["listening", "briefing", "conditionals-itm"]
+        }
+      ],
+      "notas": "Las opciones se transcriben sin la numeración 'a-, b-, c-' del PDF; la KEY oficial está en minúsculas (1 c, 2 c, 3 b, 4 b, 5 b, 6 b, 7 c, 8 c, 9 c, 10 c). El audio es un enlace externo a Google Drive y no está incluido en los archivos locales."
+    },
+    {
+      "id": "itm-p1-ej2",
+      "numero": 2,
+      "tipo": "gap_fill",
+      "instruccion_en": "Listen to the briefing twice and complete these notes in no more than 4 words. (You have 1 minute to check your answers). Please find your audio file at: https://drive.google.com/file/d/10qci0vfZtwtFgSutJpAxP75-z9az10B2/view?usp=drive_link",
+      "instruccion_es": "Escuchá el briefing dos veces y completá estas notas con no más de 4 palabras. (Tenés 1 minuto para revisar tus respuestas). Archivo de audio: https://drive.google.com/file/d/10qci0vfZtwtFgSutJpAxP75-z9az10B2/view?usp=drive_link",
+      "estimulo": "There are four tasks carried out by (11) ______\n\nMobility involves (12) ______ obstacles.\n\nExamples of such obstacles are (13) ______ and (14) ______\n\nShort bridges for crossing gaps are laid by means of (15) ______\n\n(16) ______ includes destroying airstrips or planting booby traps.\n\nAnother way of preventing the enemy from moving around the battlefield is (17) ______\n\nSetting armoured vehicle fighting positions is one example of the tasks related to (18) ______\n\nGeneral engineering tasks include (19) ______ and (20) ______",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "There are four tasks carried out by (11) ______",
+          "options": {},
+          "answer": "Combat Engineer Units",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: Combat Engineer Units.",
+          "temas": ["listening", "engineer-corps"]
+        },
+        {
+          "n": 12,
+          "prompt": "Mobility involves (12) ______ obstacles.",
+          "options": {},
+          "answer": "breaching enemy",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: breaching enemy.",
+          "temas": ["listening", "engineer-corps", "battlefield-skills"]
+        },
+        {
+          "n": 13,
+          "prompt": "Examples of such obstacles are (13) ______ and (14) ______",
+          "options": {},
+          "answer": "minefields",
+          "alternatives": ["anti-tank ditches", "wire obstacles", "anti vehicle barriers", "wall and door breaching"],
+          "explicacion_es": "KEY oficial para 13/14: cualquiera de minefields / anti-tank ditches / wire obstacles / anti vehicle barriers / wall and door breaching.",
+          "temas": ["listening", "engineer-corps", "battlefield-skills"]
+        },
+        {
+          "n": 14,
+          "prompt": "Examples of such obstacles are (13) ______ and (14) ______",
+          "options": {},
+          "answer": "minefields",
+          "alternatives": ["anti-tank ditches", "wire obstacles", "anti vehicle barriers", "wall and door breaching"],
+          "explicacion_es": "KEY oficial para 13/14: cualquiera de minefields / anti-tank ditches / wire obstacles / anti vehicle barriers / wall and door breaching.",
+          "temas": ["listening", "engineer-corps", "battlefield-skills"]
+        },
+        {
+          "n": 15,
+          "prompt": "Short bridges for crossing gaps are laid by means of (15) ______",
+          "options": {},
+          "answer": "armoured vehicles",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: armoured vehicles.",
+          "temas": ["listening", "engineer-corps", "equipment"]
+        },
+        {
+          "n": 16,
+          "prompt": "(16) ______ includes destroying airstrips or planting booby traps.",
+          "options": {},
+          "answer": "Counter mobility",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: Counter mobility (mayúscula inicial según el PDF).",
+          "temas": ["listening", "engineer-corps", "battlefield-skills"]
+        },
+        {
+          "n": 17,
+          "prompt": "Another way of preventing the enemy from moving around the battlefield is (17) ______",
+          "options": {},
+          "answer": "blocking roads",
+          "alternatives": ["destroying bridges", "planting landmines"],
+          "explicacion_es": "KEY oficial: cualquiera de blocking roads / destroying bridges / planting landmines.",
+          "temas": ["listening", "engineer-corps", "battlefield-skills"]
+        },
+        {
+          "n": 18,
+          "prompt": "Setting armoured vehicle fighting positions is one example of the tasks related to (18) ______",
+          "options": {},
+          "answer": "survivability",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: survivability.",
+          "temas": ["listening", "engineer-corps", "equipment"]
+        },
+        {
+          "n": 19,
+          "prompt": "General engineering tasks include (19) ______ and (20) ______",
+          "options": {},
+          "answer": "constructing and repairing facilities",
+          "alternatives": ["buying and maintaining properties"],
+          "explicacion_es": "KEY oficial: 19/20 en cualquier orden: constructing and repairing facilities / buying and maintaining properties.",
+          "temas": ["listening", "engineer-corps", "logistics"]
+        },
+        {
+          "n": 20,
+          "prompt": "General engineering tasks include (19) ______ and (20) ______",
+          "options": {},
+          "answer": "buying and maintaining properties",
+          "alternatives": ["constructing and repairing facilities"],
+          "explicacion_es": "KEY oficial: 19/20 en cualquier orden: constructing and repairing facilities / buying and maintaining properties.",
+          "temas": ["listening", "engineer-corps", "logistics"]
+        }
+      ],
+      "notas": "Erratas/normalización de la KEY: los ítems 13 y 14 comparten un mismo banco de cinco respuestas aceptadas ('any of these'); se usa la primera como answer y se listan las restantes en alternatives, sin asignarlas a un hueco específico. Los ítems 19 y 20 son intercambiables ('in any order'), por eso cada uno acepta la respuesta del otro. La KEY escribe 'anti vehicle barriers' sin guion y 'Counter mobility' con mayúscula inicial; se reproducen tal cual. Los puntos suspensivos de las líneas del PDF se normalizan a una sola línea de guion bajo por hueco."
+    }
+  ]
+}

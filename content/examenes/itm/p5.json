@@ -1,0 +1,188 @@
+{
+  "track": "itm",
+  "parte": 5,
+  "titulo": "IDIOMA INGLÉS TÉCNICO MILITAR – EXAMEN NIVEL 3 – PARTE 5 (SPEAKING)",
+  "duracion_min": 20,
+  "puntaje": 20,
+  "fuente": "content/raw/txt/Escuela-Idiomas-Examen-ITM-Nivel-3-Parte-5.txt (PDF original: content/raw/Escuela-Idiomas-Examen-ITM-Nivel-3-Parte-5.pdf)",
+  "tareas": [
+    {
+      "id": "itm-p5-t1",
+      "numero": 1,
+      "tipo": "speaking",
+      "instruccion_en": "PART 1: Military Career. Conversational exchange with the examiner about your military career.",
+      "instruccion_es": "PARTE 1: Carrera militar. Intercambio conversacional con el examinador sobre tu carrera militar.",
+      "estimulo": "PART 1: Military Career. Conversational exchange with the examiner about your military career. Suggested interlocutor prompts (derived from the syllabus): How long have you been in the service? What is your rank and what duties do you perform? Have you been deployed overseas? What did you learn on that mission? What are your plans for the next years?",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Talk to the examiner about your military career: enlistment, rank, duties, assignments, overseas missions and future plans. Extend your answers with reasons and examples.",
+          "requisitos": [
+            "Dar información sobre ingreso, antigüedad, grado y funciones actuales.",
+            "Mencionar una misión o destino y lo aprendido allí.",
+            "Usar presente perfecto y pasado simple con precisión.",
+            "Ampliar las respuestas con razones, ejemplos y lenguaje funcional de entrevista.",
+            "Participar en un intercambio fluido durante varios minutos."
+          ],
+          "modelo": "I joined the army six years ago and I am currently a sergeant. I work as a section leader, so I am responsible for training and for reporting to my commanding officer. Last year I was deployed on an overseas mission, where I worked with an interpreter and with an NGO. I learned to speak slowly and to check that people had understood me. I have also learned to remain calm when plans change. In the future, I would like to apply for a staff position. Useful language: 'I have been serving for...', 'My main duty is...', 'That experience taught me that...'",
+          "rubrica": [
+            {
+              "criterio": "Contenido y relevancia",
+              "descripcion": "Aporta información militar pertinente sobre carrera, funciones, misiones y planes.",
+              "puntos": 6
+            },
+            {
+              "criterio": "Fluidez y organización",
+              "descripcion": "Mantiene el intercambio sin pausas excesivas y ordena la información.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Precisión gramatical",
+              "descripcion": "Correctitud de tiempos verbales, presente perfecto y estructuras de experiencia.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Vocabulario técnico y registro",
+              "descripcion": "Léxico militar preciso: rank, duties, deployment, commanding officer, interpreter.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Pronunciación e inteligibilidad",
+              "descripcion": "Pronunciación clara y entonación adecuada en la conversación con el examinador.",
+              "puntos": 2
+            }
+          ],
+          "temas": [
+            "speaking",
+            "ranks-career",
+            "overseas-missions",
+            "ask-give-info",
+            "present-perfect-itm",
+            "future-plans"
+          ]
+        }
+      ],
+      "notas": "Rúbrica orientativa: propuesta didáctica propia; el modelo de examen del PDF no incluye KEY ni criterios oficiales de corrección. El PDF indica sólo 'Conversational exchange with the examiner about your military career'."
+    },
+    {
+      "id": "itm-p5-t2",
+      "numero": 2,
+      "tipo": "speaking",
+      "instruccion_en": "PART 2: Discussion. Monologue: discuss in detail two of the topics below (taken from the syllabus). 'Military Service', 'Humanitarian Assistance', 'The Laws of Armed Conflict', 'Hostage Rescue', 'The Military and the Media', 'Women in the Armed Forces'. Speak at length on the topic, state pros and cons, give examples, talk about personal experiences etc.",
+      "instruccion_es": "PARTE 2: Discusión. Monólogo: tratá en detalle dos de los temas siguientes (tomados del programa): 'Military Service', 'Humanitarian Assistance', 'The Laws of Armed Conflict', 'Hostage Rescue', 'The Military and the Media', 'Women in the Armed Forces'. Hablá extensamente sobre el tema, presentá ventajas y desventajas, dá ejemplos y hablá de experiencias personales, etc.",
+      "estimulo": "Choose two topics: 'Military Service', 'Humanitarian Assistance', 'The Laws of Armed Conflict', 'Hostage Rescue', 'The Military and the Media', 'Women in the Armed Forces'. Speak at length, state pros and cons, give examples and talk about personal experiences.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Choose two of the six topics and develop a detailed monologue. State the pros and cons of each one, give examples and refer to personal experience where appropriate.",
+          "requisitos": [
+            "Elegir exactamente dos de los seis temas propuestos.",
+            "Presentar ventajas y desventajas de cada tema con ejemplos concretos.",
+            "Incluir experiencias personales o referencias a misiones cuando sea pertinente.",
+            "Usar conectores de contraste y conclusión y vocabulario militar específico.",
+            "Sostener el monólogo de forma organizada durante varios minutos."
+          ],
+          "modelo": "I would like to talk about Humanitarian Assistance and Women in the Armed Forces. On the one hand, humanitarian assistance gives real help to people after a disaster and it also improves relations with the local community. On the other hand, it can be dangerous, because the rules of engagement are not always clear and we must coordinate with NGOs that have different procedures. In my experience, patience and good communication are as important as transport. As for women in the armed forces, the main advantage is that the unit benefits from different perspectives and skills. The disadvantage is that some people still have old-fashioned attitudes, especially in remote areas. I believe that fair selection and the same training for everyone solve most of these problems. Useful language: 'On the one hand...', 'The main drawback is...', 'In my experience...', 'To sum up...'",
+          "rubrica": [
+            {
+              "criterio": "Contenido y desarrollo",
+              "descripcion": "Desarrolla dos temas en detalle con pros, contras, ejemplos y experiencias.",
+              "puntos": 6
+            },
+            {
+              "criterio": "Fluidez y cohesión del monólogo",
+              "descripcion": "Discurso sostenido y bien organizado, con marcadores de contraste y conclusión.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Precisión gramatical",
+              "descripcion": "Correctitud de estructuras comparativas, condicionales y lenguaje valorativo.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Vocabulario militar y registro",
+              "descripcion": "Términos específicos de cada tema: rules of engagement, NGOs, selection, training.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Pronunciación e inteligibilidad",
+              "descripcion": "Pronunciación clara, ritmo y entonación que sostienen la atención del oyente.",
+              "puntos": 2
+            }
+          ],
+          "temas": [
+            "speaking",
+            "pros-cons",
+            "humanitarian-assistance",
+            "ngos",
+            "women-armed-forces",
+            "loc",
+            "media-military",
+            "military-exercises"
+          ]
+        }
+      ],
+      "notas": "Rúbrica orientativa: propuesta didáctica propia; el modelo de examen del PDF no incluye KEY ni criterios oficiales de corrección. La respuesta modelo ilustra dos de los seis temas; el candidato puede elegir otros dos."
+    },
+    {
+      "id": "itm-p5-t3",
+      "numero": 3,
+      "tipo": "speaking",
+      "instruccion_en": "PART 3: Picture description. Choose one of the pictures below and describe the situation using as much detail and military vocabulary as possible.",
+      "instruccion_es": "PARTE 3: Descripción de imagen. Elegí una de las imágenes siguientes y describí la situación usando la mayor cantidad posible de detalles y vocabulario militar.",
+      "estimulo": "Choose one of the pictures below and describe the situation using as much detail and military vocabulary as possible. The pictures are not reproduced in the text extracted from the PDF; the candidate should identify people, equipment, uniforms, vehicles, terrain and activity.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Describe the situation in the chosen picture in detail, using military vocabulary: personnel, ranks, uniforms, vehicles, equipment, terrain and ongoing activity.",
+          "requisitos": [
+            "Identificar la escena, el lugar y la actividad principal.",
+            "Describir a las personas y su función con vocabulario militar específico.",
+            "Mencionar equipamiento y vehículos con precisión.",
+            "Usar marcadores de descripción y opinión para organizar el monólogo.",
+            "Mantener una descripción detallada y comprensible durante varios minutos."
+          ],
+          "modelo": "In the picture I can see a group of soldiers in uniform near a military vehicle at the edge of an airfield. In the foreground, one soldier is wearing a helmet and a vest and is checking a radio. Next to him, two members of the engineer corps are inspecting a piece of equipment, probably before the convoy moves out. In the background, there is a runway and a taxiway, and a transport aircraft is being prepared for a supply mission. The terrain is flat and dusty, so visibility may be a problem. It looks as if they are carrying out a routine deployment briefing. Useful language: 'In the foreground...', 'They seem to be...', 'It looks as if...', 'As far as I can tell...'",
+          "rubrica": [
+            {
+              "criterio": "Contenido y detalle",
+              "descripcion": "Describe la escena con detalles suficientes sobre personas, actividad y entorno.",
+              "puntos": 6
+            },
+            {
+              "criterio": "Fluidez y organización",
+              "descripcion": "Monólogo sostenido con orden espacial y marcadores de descripción.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Precisión gramatical",
+              "descripcion": "Uso correcto de presente continuo, there is/there are y expresiones de inferencia.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Vocabulario militar",
+              "descripcion": "Empleo abundante y preciso de léxico militar: helmet, vest, radio, engineer corps, runway, taxiway, deployment.",
+              "puntos": 4
+            },
+            {
+              "criterio": "Pronunciación e inteligibilidad",
+              "descripcion": "Pronunciación clara de términos técnicos y entonación adecuada.",
+              "puntos": 2
+            }
+          ],
+          "temas": [
+            "speaking",
+            "describe-photo",
+            "equipment",
+            "ranks-career",
+            "engineer-corps",
+            "logistics",
+            "area-control"
+          ]
+        }
+      ],
+      "notas": "Rúbrica orientativa: propuesta didáctica propia; el modelo de examen del PDF no incluye KEY ni criterios oficiales de corrección. Las imágenes del PDF no se incluyen en el texto extraído; el modelo es ilustrativo.",
+      "imagen": "content/images/itm-p5-foto.jpg"
+    }
+  ]
+}

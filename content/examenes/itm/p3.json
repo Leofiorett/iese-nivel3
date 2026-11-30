@@ -1,0 +1,435 @@
+{
+  "track": "itm",
+  "parte": 3,
+  "titulo": "Uso de la lengua / Use of English",
+  "duracion_min": 35,
+  "puntaje": 20,
+  "fuente": "Escuela de Idiomas del Ejército - Examen ITM Nivel 3 Parte 3",
+  "tareas": [
+    {
+      "id": "itm-p3-ej1",
+      "numero": 1,
+      "tipo": "open_cloze",
+      "instruccion_en": "Complete the text using any ONE correct word in each gap. An example has been done for you.",
+      "instruccion_es": "Completá el texto usando UNA sola palabra correcta en cada espacio. Se incluye un ejemplo ya resuelto.",
+      "estimulo": "On 4 January 2006, (0) the United Nations Security Council, acting (1) ______ Chapter VI of the UN Charter, authorised the deployment of the United Nations Operation in Rafiki (UNOR) for an initial period of six months. The operation’s mandate included the use (2) ______ all necessary means (3) ______ ensure respect (4) ______ the ceasefire agreements, disarmament, demobilisation and reintegration (DDR) of (5) ______ combatants, creation of necessary security conditions for the provision of humanitarian assistance and for the voluntary return of refugees and internally displaced persons (IDP), and assistance (6) ______ the electoral process. UNOR deployed (7) ______ Odero in March 2005 with two infantry battalions plus support units. Almost immediately (8) ______ deploying, UNOR was augmented with two additional battalions. After rapidly establishing a demilitarised zone (9) ______ the Matata-Rafiki border, UNOR began the disarmament and cantonment of former OLF combatants, simultaneously supervising the preparation of cantonment facilities (10) ______ conducting an extensive disarmament campaign.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "On 4 January 2006, (0) the United Nations Security Council, acting (1) ______ Chapter VI of the UN Charter, authorised the deployment of the United Nations Operation in Rafiki (UNOR)...",
+          "options": {},
+          "answer": "under",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: under ('acting under Chapter VI').",
+          "temas": [
+            "use-of-english",
+            "task-forces"
+          ]
+        },
+        {
+          "n": 2,
+          "prompt": "The operation’s mandate included the use (2) ______ all necessary means...",
+          "options": {},
+          "answer": "of",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: of ('the use of all necessary means').",
+          "temas": [
+            "use-of-english",
+            "task-forces"
+          ]
+        },
+        {
+          "n": 3,
+          "prompt": "...all necessary means (3) ______ ensure respect (4) ______ the ceasefire agreements...",
+          "options": {},
+          "answer": "to",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: to (infinitivo de propósito: 'to ensure').",
+          "temas": [
+            "use-of-english",
+            "infinitive-ing"
+          ]
+        },
+        {
+          "n": 4,
+          "prompt": "...to ensure respect (4) ______ the ceasefire agreements, disarmament, demobilisation and reintegration (DDR)...",
+          "options": {},
+          "answer": "for",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: for ('respect for the ceasefire agreements').",
+          "temas": [
+            "use-of-english",
+            "task-forces"
+          ]
+        },
+        {
+          "n": 5,
+          "prompt": "...reintegration (DDR) of (5) ______ combatants, creation of necessary security conditions...",
+          "options": {},
+          "answer": "former",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: former ('former combatants').",
+          "temas": [
+            "use-of-english",
+            "humanitarian-assistance"
+          ]
+        },
+        {
+          "n": 6,
+          "prompt": "...and for the voluntary return of refugees and internally displaced persons (IDP), and assistance (6) ______ the electoral process.",
+          "options": {},
+          "answer": "in",
+          "alternatives": [
+            "with"
+          ],
+          "explicacion_es": "KEY oficial: in/with; ambas formas son aceptadas para 'assistance in/with the electoral process'.",
+          "temas": [
+            "use-of-english",
+            "humanitarian-assistance"
+          ]
+        },
+        {
+          "n": 7,
+          "prompt": "UNOR deployed (7) ______ Odero in March 2005 with two infantry battalions plus support units.",
+          "options": {},
+          "answer": "to",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: to ('deployed to Odero').",
+          "temas": [
+            "use-of-english",
+            "overseas-missions"
+          ]
+        },
+        {
+          "n": 8,
+          "prompt": "Almost immediately (8) ______ deploying, UNOR was augmented with two additional battalions.",
+          "options": {},
+          "answer": "after",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: after ('almost immediately after deploying').",
+          "temas": [
+            "use-of-english",
+            "infinitive-ing"
+          ]
+        },
+        {
+          "n": 9,
+          "prompt": "After rapidly establishing a demilitarised zone (9) ______ the Matata-Rafiki border, UNOR began the disarmament...",
+          "options": {},
+          "answer": "along",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: along ('along the Matata-Rafiki border').",
+          "temas": [
+            "use-of-english",
+            "area-control"
+          ]
+        },
+        {
+          "n": 10,
+          "prompt": "...cantonment of former OLF combatants, simultaneously supervising the preparation of cantonment facilities (10) ______ conducting an extensive disarmament campaign.",
+          "options": {},
+          "answer": "while",
+          "alternatives": [
+            "whilst"
+          ],
+          "explicacion_es": "KEY oficial: while/whilst; ambas variantes son aceptadas.",
+          "temas": [
+            "use-of-english",
+            "subordinating-conjunctions"
+          ]
+        }
+      ],
+      "notas": "El ejemplo (0) ya resuelto es 'the' y no cuenta como ítem. La KEY declara dos respuestas aceptadas en 6 (in/with) y 10 (while/whilst): se toma la primera como answer y la otra como alternative. Errata de coherencia interna del texto fuente: la resolución del Consejo de Seguridad se fecha el 4 de enero de 2006, pero se dice que UNOR se desplegó en marzo de 2005; se reproduce tal cual y no se corrige."
+    },
+    {
+      "id": "itm-p3-ej2",
+      "numero": 2,
+      "tipo": "paraphrase",
+      "instruccion_en": "Complete the second sentence so that it has similar meaning to the first sentence, using the word given. Do not change the word given. You must use between two and five words, including the word given. There is an example at the beginning (0).",
+      "instruccion_es": "Completá la segunda oración para que tenga un significado similar a la primera, usando la palabra dada. No cambies la palabra dada. Debés usar entre dos y cinco palabras, incluida la palabra dada. Hay un ejemplo al principio (0).",
+      "estimulo": "Ejemplo 0 (no cuenta como ítem): \"This gate is closed. Please use Gate D.\" / SHOULD → \"He says that this gate is closed and that we should use Gate D.\" Cada ítem indica su palabra clave en mayúsculas. Las respuestas se transcriben exactamente como figuran en la KEY oficial.",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "DUE — The old line and column tactics became suicidal ________ that new technologies greatly expanded the destructive power employed on the battlefield.",
+          "options": {},
+          "answer": "due to the fact",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: due to the fact (la palabra clave DUE aparece dentro de la expresión).",
+          "temas": [
+            "use-of-english",
+            "cause-effect-itm",
+            "generations-of-warfare"
+          ]
+        },
+        {
+          "n": 12,
+          "prompt": "DO — If ________ hostile acts, they cannot be directly targeted.",
+          "options": {},
+          "answer": "non-combatants do not engage in",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: non-combatants do not engage in.",
+          "temas": [
+            "use-of-english",
+            "conditionals-itm",
+            "loc"
+          ]
+        },
+        {
+          "n": 13,
+          "prompt": "HAVE — The Colonel is rumoured ________ promoted.",
+          "options": {},
+          "answer": "to have been",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: to have been (estilo indirecto con infinitivo perfectivo).",
+          "temas": [
+            "use-of-english",
+            "reported-speech",
+            "ranks-career"
+          ]
+        },
+        {
+          "n": 14,
+          "prompt": "GO — He ordered Bombardier Wilcox ________ immediately.",
+          "options": {},
+          "answer": "to go to his office",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: to go to his office (orden en estilo indirecto con 'ordered ... to').",
+          "temas": [
+            "use-of-english",
+            "reported-speech",
+            "brief-orders"
+          ]
+        },
+        {
+          "n": 15,
+          "prompt": "FOR — He apologised to the lads ________.",
+          "options": {},
+          "answer": "for letting them down",
+          "alternatives": [
+            "having let them down"
+          ],
+          "explicacion_es": "KEY oficial: for letting them down / having let them down; ambas redacciones son aceptadas.",
+          "temas": [
+            "use-of-english",
+            "infinitive-ing"
+          ]
+        },
+        {
+          "n": 16,
+          "prompt": "HAD — He wanted to know how tough ________.",
+          "options": {},
+          "answer": "the course had been",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: the course had been (pregunta indirecta en estilo indirecto).",
+          "temas": [
+            "use-of-english",
+            "reported-speech",
+            "past-tenses"
+          ]
+        },
+        {
+          "n": 17,
+          "prompt": "WERE — He said ________ landing and taking off on a dirt strip.",
+          "options": {},
+          "answer": "they were to practise",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: they were to practise (estilo indirecto con 'were to' para instrucciones).",
+          "temas": [
+            "use-of-english",
+            "reported-speech",
+            "brief-orders"
+          ]
+        },
+        {
+          "n": 18,
+          "prompt": "THERE — ________ time for questions after the briefing itself.",
+          "options": {},
+          "answer": "There will be plenty of",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: There will be plenty of (mayúscula inicial según la KEY, por iniciar la oración).",
+          "temas": [
+            "use-of-english",
+            "tenses-review",
+            "briefing"
+          ]
+        },
+        {
+          "n": 19,
+          "prompt": "BEEN — You ________ to go through the checkpoint if you had had a pass.",
+          "options": {},
+          "answer": "would have been able",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: would have been able (condicional de tercer tipo con 'if you had had').",
+          "temas": [
+            "use-of-english",
+            "conditionals-itm"
+          ]
+        },
+        {
+          "n": 20,
+          "prompt": "CLEAR — In today’s world of complex peace support operations, ________ military are increasingly involved in providing humanitarian assistance in cooperation with NGOs.",
+          "options": {},
+          "answer": "it is clear that the",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: it is clear that the ('it' como sujeto formal + that).",
+          "temas": [
+            "use-of-english",
+            "reporting-passive",
+            "ngos",
+            "humanitarian-assistance"
+          ]
+        }
+      ],
+      "notas": "El ejemplo (0) no cuenta como ítem. Cada prompt incluye la palabra clave en mayúsculas; las respuestas se copian literalmente de la KEY oficial. La KEY acepta dos variantes en 15 ('for letting them down / having let them down'). Erratas del PDF: en 17 el enunciado usa 'Practice landing and taking-off' mientras la KEY prefiere el británico 'practise' y escribe 'taking off' sin guion; en 19 la KEY dice 'would have been able' aunque la oración requiere además 'to go through', que ya figura en el prompt."
+    },
+    {
+      "id": "itm-p3-ej3",
+      "numero": 3,
+      "tipo": "word_building",
+      "instruccion_en": "For questions 21-25, read the text below. Use the word given in capitals at the end of each line to form a word that fits in the space in the same line. An example has been done for you.",
+      "instruccion_es": "Para las preguntas 21-25, leé el texto siguiente. Usá la palabra en mayúsculas al final de cada línea para formar una palabra que encaje en el espacio de la misma línea. Se incluye un ejemplo ya resuelto.",
+      "estimulo": "First of all, don’t assume that the press are experts on military matters. Some of them are, but (0) probably not most of them. PROBABLE / Explain yourself very clearly and be prepared to answer quite (21) ______ questions about military matters. BASE / For this reason, you should also avoid technical military language or abbreviations that are not familiar to the average person. / Then, when you are giving military information, remember OPSEC- that’s (22) ______ security. OPERATE / You should avoid giving specific information on troop (23) ______, aircraft, weapons lifting or equipment. Instead, give an approximate number about friendly forces troops. STRONG / In a similar way, you should normally avoid giving (24) ______ figures on friendly force casualties. DETAIL / I won’t say anything about hostile forces’ casualties-that’s really a question for the force commander. You can generally talk about date, time, results and location of previous (25) ______ military operations. CONVENTION / If you are asked questions about classified military information, make it clear that you can’t talk about these issues.",
+      "items": [
+        {
+          "n": 21,
+          "prompt": "Explain yourself very clearly and be prepared to answer quite (21) ______ questions about military matters. BASE",
+          "options": {},
+          "answer": "basic",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: basic (derivado de BASE).",
+          "temas": [
+            "use-of-english",
+            "media-military",
+            "ask-give-info"
+          ]
+        },
+        {
+          "n": 22,
+          "prompt": "Then, when you are giving military information, remember OPSEC- that’s (22) ______ security. OPERATE",
+          "options": {},
+          "answer": "operational",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: operational ('operational security', OPSEC).",
+          "temas": [
+            "use-of-english",
+            "opsec",
+            "communications"
+          ]
+        },
+        {
+          "n": 23,
+          "prompt": "You should avoid giving specific information on troop (23) ______, aircraft, weapons lifting or equipment. STRONG",
+          "options": {},
+          "answer": "strength",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: strength ('troop strength').",
+          "temas": [
+            "use-of-english",
+            "opsec",
+            "equipment"
+          ]
+        },
+        {
+          "n": 24,
+          "prompt": "In a similar way, you should normally avoid giving (24) ______ figures on friendly force casualties. DETAIL",
+          "options": {},
+          "answer": "detailed",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: detailed ('detailed figures').",
+          "temas": [
+            "use-of-english",
+            "opsec",
+            "media-military"
+          ]
+        },
+        {
+          "n": 25,
+          "prompt": "You can generally talk about date, time, results and location of previous (25) ______ military operations. CONVENTION",
+          "options": {},
+          "answer": "conventional",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: conventional ('conventional military operations').",
+          "temas": [
+            "use-of-english",
+            "media-military",
+            "military-exercises"
+          ]
+        }
+      ],
+      "notas": "Errata de numeración normalizada: la consigna del PDF dice 'For questions 21-26' y 'For questions 21-26, read the text below', pero el ejercicio contiene solo los ítems 21-25 (las preguntas 26-30 pertenecen al ejercicio 4 de vocabulario); se ajusta la instrucción a 21-25. El ejemplo (0) 'probably' (PROBABLE) no cuenta como ítem. Se conservan 'OPSEC-' y 'casualties-that’s' tal como aparecen en la extracción."
+    },
+    {
+      "id": "itm-p3-ej4",
+      "numero": 4,
+      "tipo": "vocabulary",
+      "instruccion_en": "Provide the correct word or phrase to complete the following statements.",
+      "instruccion_es": "Proporcioná la palabra o frase correcta para completar las siguientes afirmaciones.",
+      "estimulo": "Vocabulario técnico militar: dispositivos de apertura de brechas en campos minados, comunicaciones, control de áreas, fuerzas desplegadas y expresión 'in the loop'.",
+      "items": [
+        {
+          "n": 26,
+          "prompt": "______ is a British apparatus which is used for clearing a lane through a minefield. The system consists of a rocket attached to a long flexible hose filled with explosive.",
+          "options": {},
+          "answer": "Giant Viper",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: Giant Viper.",
+          "temas": [
+            "engineer-corps",
+            "equipment"
+          ]
+        },
+        {
+          "n": 27,
+          "prompt": "When a military unit decides not to use communication equipment, it is called a ______",
+          "options": {},
+          "answer": "blackout",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: blackout.",
+          "temas": [
+            "communications",
+            "opsec"
+          ]
+        },
+        {
+          "n": 28,
+          "prompt": "A control line to monitor or stop movement into or out of an area is known as a ______",
+          "options": {},
+          "answer": "cordon",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: cordon.",
+          "temas": [
+            "area-control",
+            "battlefield-skills"
+          ]
+        },
+        {
+          "n": 29,
+          "prompt": "The ______ forces are those forces already on the ground.",
+          "options": {},
+          "answer": "committed",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: committed.",
+          "temas": [
+            "area-control",
+            "battlefield-skills",
+            "military-exercises"
+          ]
+        },
+        {
+          "n": 30,
+          "prompt": "When you are in the ______, you know all the facts.",
+          "options": {},
+          "answer": "loop",
+          "alternatives": [],
+          "explicacion_es": "KEY oficial: loop ('in the loop').",
+          "temas": [
+            "communications",
+            "ask-give-info"
+          ]
+        }
+      ],
+      "notas": "Las respuestas se transcriben con la capitalización de la KEY oficial ('Giant Viper' con mayúsculas iniciales, el resto en minúsculas). No hay ejemplos ni respuestas alternativas declaradas en la KEY para este ejercicio."
+    }
+  ]
+}

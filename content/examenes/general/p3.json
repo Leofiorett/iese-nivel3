@@ -1,0 +1,223 @@
+{
+  "track": "general",
+  "parte": 3,
+  "titulo": "Uso de la lengua / Use of English",
+  "duracion_min": 30,
+  "puntaje": 20,
+  "fuente": "Escuela de Idiomas del Ejército - Examen Inglés Nivel 3 Parte 3",
+  "tareas": [
+    {
+      "id": "general-p3-ej1",
+      "numero": 1,
+      "tipo": "gap_fill",
+      "instruccion_en": "Read the e-mail below and fill in the blanks (1 – 5) with ONE word.",
+      "instruccion_es": "Leé el correo electrónico de abajo y completá los espacios (1 – 5) con UNA palabra.",
+      "estimulo": "From: Katie\nTo: Maria\nSubject: My holiday\n\nWe are having a lovely time on holiday. The weather has been very good and I love the food!\nTomorrow, we're going to visit my uncle and aunt, (1) ……......... live in a little village near our hotel.\n(2) ………..... we have enough time we might visit some (3) ……...... our other relatives in the area.\nThere are a lot of things to do here if you like sightseeing. We are going on (4) ............... trip to the other side of the island one day and I want to do some shopping before I come home. Anyway, I am looking forward to seeing you next week. I'll phone you (5) ............... soon as I get back.\nBest wishes\nKatie",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Tomorrow, we're going to visit my uncle and aunt, (1) ……......... live in a little village near our hotel.",
+          "options": {},
+          "answer": "who",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial da «who» para introducir la cláusula relativa.",
+          "temas": ["use-of-english", "relative-clauses"]
+        },
+        {
+          "n": 2,
+          "prompt": "(2) ………..... we have enough time we might visit some (3) ……...... our other relatives in the area.",
+          "options": {},
+          "answer": "If",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial da «If» para la oración condicional.",
+          "temas": ["use-of-english", "conditionals-0-1-2"]
+        },
+        {
+          "n": 3,
+          "prompt": "(2) ………..... we have enough time we might visit some (3) ……...... our other relatives in the area.",
+          "options": {},
+          "answer": "of",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial da «of» en «some of our other relatives».",
+          "temas": ["use-of-english", "determiners-pronouns", "prepositions"]
+        },
+        {
+          "n": 4,
+          "prompt": "We are going on (4) ............... trip to the other side of the island one day and I want to do some shopping before I come home.",
+          "options": {},
+          "answer": "a",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial da el artículo «a» en «a trip».",
+          "temas": ["use-of-english", "determiners-pronouns"]
+        },
+        {
+          "n": 5,
+          "prompt": "I'll phone you (5) ............... soon as I get back.",
+          "options": {},
+          "answer": "as",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial da «as» en la estructura «as soon as».",
+          "temas": ["use-of-english", "comparatives", "connectors"]
+        }
+      ],
+      "notas": "La KEY oficial es who / If / of / a / as. Se respeta la escritura «e-mail» de la consigna y los puntos suspensivos del original."
+    },
+    {
+      "id": "general-p3-ej2",
+      "numero": 2,
+      "tipo": "multiple_choice",
+      "instruccion_en": "Read the text below and choose the correct verb tense option to fill in each blank.",
+      "instruccion_es": "Leé el texto de abajo y elegí la opción de tiempo verbal correcta para cada espacio.",
+      "estimulo": "I (6) ............................... to Italy only three times in my life and the third time, in 1963, was the best because it was then that I finally (7) ................................... Laura to be my wife and we got married in one of the most beautiful cities in the world, Florence. We then toured the country, staying in different little towns for the night. Then back to England where I (8) ………………… my first job. I (9) ....................... the next seven years as a salesman working for the family business before I (10) .................................. writing books. I (11) ………………………. to return to Italy and I think in my heart that perhaps one day when I retire, I will spend my last days there.",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "I (6) ............................... to Italy only three times in my life",
+          "options": {"A": "went", "B": "came", "C": "have been", "D": "have come"},
+          "answer": "C",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra C: have been.",
+          "temas": ["use-of-english", "present-perfect-simple", "present-perfect-vs-past"]
+        },
+        {
+          "n": 7,
+          "prompt": "the third time, in 1963, was the best because it was then that I finally (7) ................................... Laura to be my wife",
+          "options": {"A": "have asked", "B": "was asking", "C": "asked", "D": "would like"},
+          "answer": "C",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra C: asked.",
+          "temas": ["use-of-english", "past-time-clauses", "present-perfect-vs-past"]
+        },
+        {
+          "n": 8,
+          "prompt": "Then back to England where I (8) ………………… my first job.",
+          "options": {"A": "have got", "B": "started", "C": "have started", "D": "will start"},
+          "answer": "B",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra B: started.",
+          "temas": ["use-of-english", "past-time-clauses"]
+        },
+        {
+          "n": 9,
+          "prompt": "I (9) ....................... the next seven years as a salesman working for the family business",
+          "options": {"A": "have passed", "B": "passed", "C": "have spent", "D": "spent"},
+          "answer": "D",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra D: spent.",
+          "temas": ["use-of-english", "past-time-clauses", "present-perfect-vs-past"]
+        },
+        {
+          "n": 10,
+          "prompt": "before I (10) .................................. writing books.",
+          "options": {"A": "began", "B": "have began", "C": "was beginning", "D": "have begun"},
+          "answer": "A",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra A: began.",
+          "temas": ["use-of-english", "past-time-clauses", "past-perfect"]
+        },
+        {
+          "n": 11,
+          "prompt": "I (11) ………………………. to return to Italy",
+          "options": {"A": "always wanted", "B": "have always wanted", "C": "have always been wanting", "D": "was wanting"},
+          "answer": "B",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra B: have always wanted.",
+          "temas": ["use-of-english", "present-perfect-simple", "present-perfect-continuous"]
+        }
+      ],
+      "notas": "La KEY oficial es C, C, B, D, A, B. Se conserva la errata «have began» de la opción B del ítem 10 tal como aparece en el PDF."
+    },
+    {
+      "id": "general-p3-ej3",
+      "numero": 3,
+      "tipo": "multiple_choice",
+      "instruccion_en": "Read the article about Jack Novak and choose the best word (A, B or C) for each space.",
+      "instruccion_es": "Leé el artículo sobre Jack Novak y elegí la mejor palabra (A, B o C) para cada espacio.",
+      "estimulo": "The (12) …………………….…… man in the whole of St. Helena, 70-year-old Jack Novak, has been the owner of the biggest national newspaper, the St. Helena Times, (13)……………………… 1994. He (14)……………..………… to Qeenstown a month ago. Police have been investigating (15)................................. connections with the local mafia (16)……………….……. more than a year, but (17)…….………………… they have not (18)………………………… any reason to arrest him. He promises to reduce taxes and (19)………………………. a lot of money on facilites in the city (for example, a new swimming pool and a sports centre). His slogan is, “With Jack Novak, (20)……………………. will be better off”.",
+      "items": [
+        {
+          "n": 12,
+          "prompt": "The (12) …………………….…… man in the whole of St. Helena",
+          "options": {"A": "richer", "B": "most rich", "C": "richest"},
+          "answer": "A",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra A: richer.",
+          "temas": ["use-of-english", "comparatives"]
+        },
+        {
+          "n": 13,
+          "prompt": "has been the owner of the biggest national newspaper, the St. Helena Times, (13)……………………… 1994.",
+          "options": {"A": "in", "B": "since", "C": "for"},
+          "answer": "B",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra B: since.",
+          "temas": ["use-of-english", "present-perfect-simple", "prepositions"]
+        },
+        {
+          "n": 14,
+          "prompt": "He (14)……………..………… to Qeenstown a month ago.",
+          "options": {"A": "moved", "B": "translated", "C": "arrived"},
+          "answer": "A",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra A: moved.",
+          "temas": ["use-of-english", "past-time-clauses"]
+        },
+        {
+          "n": 15,
+          "prompt": "Police have been investigating (15)................................. connections with the local mafia",
+          "options": {"A": "their", "B": "his", "C": "its"},
+          "answer": "B",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra B: his.",
+          "temas": ["use-of-english", "determiners-pronouns"]
+        },
+        {
+          "n": 16,
+          "prompt": "(16)……………….……. more than a year",
+          "options": {"A": "since", "B": "while", "C": "for"},
+          "answer": "C",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra C: for.",
+          "temas": ["use-of-english", "prepositions", "present-perfect-continuous"]
+        },
+        {
+          "n": 17,
+          "prompt": "but (17)…….………………… they have not",
+          "options": {"A": "so far", "B": "so long", "C": "so often"},
+          "answer": "A",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra A: so far.",
+          "temas": ["use-of-english", "connectors", "present-perfect-simple"]
+        },
+        {
+          "n": 18,
+          "prompt": "they have not (18)………………………… any reason to arrest him.",
+          "options": {"A": "found", "B": "encountered", "C": "met"},
+          "answer": "A",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra A: found.",
+          "temas": ["use-of-english", "present-perfect-simple"]
+        },
+        {
+          "n": 19,
+          "prompt": "He promises to reduce taxes and (19)………………………. a lot of money on facilites in the city",
+          "options": {"A": "pay", "B": "waste", "C": "spend"},
+          "answer": "C",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra C: spend.",
+          "temas": ["use-of-english", "gerunds-infinitives"]
+        },
+        {
+          "n": 20,
+          "prompt": "His slogan is, “With Jack Novak, (20)……………………. will be better off”.",
+          "options": {"A": "someone", "B": "everyone", "C": "anyone"},
+          "answer": "B",
+          "alternatives": [],
+          "explicacion_es": "La KEY oficial registra B: everyone.",
+          "temas": ["use-of-english", "indefinite-compounds"]
+        }
+      ],
+      "notas": "Erratas de numeración del PDF normalizadas: el encabezado dice «Exercise 3 - Questions 16-20» pero el texto y la KEY cubren 12-20; la última línea de opciones está nuevamente rotulada «19» y se numeró como 20. Se conservan las erratas textuales «Qeenstown» y «facilites» y la KEY oficial A, B, A, B, C, A, A, C, B (el ítem 12 es A: «richer»)."
+    }
+  ]
+}

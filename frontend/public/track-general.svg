@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="Ilustración de inglés general con un globo y burbujas de conversación">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d4ed8"/>
+      <stop offset=".55" stop-color="#0ea5e9"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#e0f2fe" stop-opacity=".9"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="260" fill="url(#g)"/>
+  <circle cx="90" cy="52" r="72" fill="#ffffff" opacity=".08"/>
+  <circle cx="580" cy="230" r="96" fill="#ffffff" opacity=".08"/>
+  <g transform="translate(56 46)" opacity=".95">
+    <circle cx="84" cy="84" r="76" fill="url(#card)"/>
+    <g stroke="#0f766e" stroke-width="4" fill="none" opacity=".85">
+      <ellipse cx="84" cy="84" rx="34" ry="76"/>
+      <path d="M8 84h152M20 44h128M20 124h128"/>
+    </g>
+    <path d="M84 8v152M84 8c26 20 40 46 40 76s-14 56-40 76M84 8C58 28 44 54 44 84s14 56 40 76" stroke="#1d4ed8" stroke-width="4" fill="none" opacity=".7"/>
+  </g>
+  <g transform="translate(250 42)">
+    <rect x="0" y="0" width="220" height="74" rx="24" fill="#ffffff" opacity=".95"/>
+    <path d="M32 72l-2 22 26-20z" fill="#ffffff" opacity=".95"/>
+    <text x="26" y="46" font-family="Inter,Arial,sans-serif" font-size="28" font-weight="700" fill="#0f172a">A2+ → B1</text>
+  </g>
+  <g transform="translate(320 136)">
+    <rect x="0" y="0" width="248" height="74" rx="24" fill="#fef3c7" opacity=".95"/>
+    <path d="M210 72l6 22-28-20z" fill="#fef3c7" opacity=".95"/>
+    <text x="24" y="47" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700" fill="#92400e">Listening · Reading</text>
+  </g>
+  <g fill="#ffffff" opacity=".7">
+    <circle cx="600" cy="60" r="8"/><circle cx="560" cy="96" r="5"/><circle cx="512" cy="52" r="6"/>
+  </g>
+</svg>

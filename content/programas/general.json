@@ -1,0 +1,362 @@
+{
+  "track": "general",
+  "titulo": "IDIOMA INGLÉS – PROGRAMA DE NIVEL 3 (A2+)",
+  "nivel": "Nivel 3 (A2+ del Marco Europeo Común de Referencia)",
+  "equivalencia": "A2 + del MCER",
+  "carga_horaria": "102 horas reloj / 136 horas cátedra.",
+  "carga_acumulada": "Carga horaria acumulada Niveles 1, 2 y 3: 306 horas reloj / 408 horas cátedra.",
+  "objetivo_general": "Que el usuario comience a comunicarse en forma razonablemente satisfactoria en variadas situaciones altamente predecibles de la vida cotidiana, desarrollando la capacidad de reformular su discurso, dependiendo en menor grado de fórmulas estereotipadas, no sólo en referencia a lo concreto sino también en cuanto a los sentimientos, actitudes y expresiones de deseo.",
+  "notas": "Para preparar satisfactoriamente el Nivel 3 se deben tener adquiridas las competencias de los niveles anteriores. Datos de contacto: Av. Cabildo 65 2do Piso (CABA) - 11-4576-5655 int. 7939; cursos presenciales y online sincrónicos: secridiomas@seadea.edu.ar; cursos a distancia Inglés 'CLOSER': closerea@seadea.edu.ar.",
+  "expectativas": [
+    "Reconocer diferentes tipos de textos: artículos de periódicos y revistas sobre hechos de la realidad, folletos turísticos, textos literarios y biografías.",
+    "Aplicar las estrategias de lecto-comprensión integrando los objetivos de niveles 1 y 2 para reconocer el tema principal, buscar información específica, identificar referentes e inferir significados.",
+    "Identificar relaciones de causa-efecto, consecuencia, condición, secuencias lógicas, contrastes, adición y propósito.",
+    "Redactar narraciones de experiencias y/o conocimientos acerca de viviendas, hábitos, hechos del pasado, planes y expectativas.",
+    "Redactar cartas o correos electrónicos informales y formales postulándose para un puesto de trabajo, además de textos autobiográficos y biografías de terceros.",
+    "Identificar el tema del texto oral, buscar información general y específica, distinguir la función comunicativa, inferir información, comprender palabras y frases conocidas en diferentes contextos y seleccionar información relevante para cumplimentar una tarea.",
+    "Comenzar, sostener y finalizar interacciones sencillas; intercambiar ideas y opiniones sobre temas habituales de manera espontánea; describir y comparar situaciones, actividades y experiencias personales o de terceros."
+  ],
+  "competencias_tematicas": [
+    {
+      "bloque": "Tenses",
+      "contenidos": [
+        "Present Perfect Simple with ever, never, just, already, yet, since, for, how long.",
+        "Present Perfect Continuous.",
+        "Present Perfect Simple vs. Simple Past.",
+        "Past Simple in time clauses in the past: when, before, after, as soon as, since.",
+        "Past Continuous with 'as'."
+      ]
+    },
+    {
+      "bloque": "Modals",
+      "contenidos": [
+        "can/could/be able to",
+        "should-ought to (advice)",
+        "may-might (probability)",
+        "have to vs. must",
+        "must / can't (conclusion). Only for recognition, especially in picture descriptions."
+      ]
+    },
+    {
+      "bloque": "Other grammar",
+      "contenidos": [
+        "Conditional sentences: Type 0, Type 1, Type 2.",
+        "Used to (past habits or states).",
+        "Comparative and superlative forms. Regular and irregular. Adjectives and Adverbs.",
+        "Comparison: as / not as + adjective or adverb... + as; as many / as much + adjective or adverb... + as.",
+        "Participial adjectives ('ing', 'ed').",
+        "Gerunds & Infinitives: before/after + ing; verb + infinitive (ask, prefer, need, tell, want, would like); adjective + infinitive (It's difficult/easy to understand); verb + gerunds (love, like, enjoy, dislike, hate); gerund as subject or object (only for recognition, not directly tested).",
+        "Reflexive pronouns.",
+        "Both, None, Either, Neither + of them; All, Most + of them (only for recognition).",
+        "Indefinite compounds: some/any/every + one/-body/-thing/-where; no/any + one/-body/-thing/-where.",
+        "Relative clauses for people and things with 'who, which, that'.",
+        "Embedded questions (only for recognition, not directly tested).",
+        "Question tags and short answers (Simple Present, Simple Past, Present Continuous, Simple Future, modals: can, must).",
+        "Rejoinders: I do too vs. I don't. Too vs. enough.",
+        "Passive voice (present, past) (only for recognition, not directly tested).",
+        "Dependent prepositions.",
+        "Past Perfect (only for recognition, not directly tested)."
+      ]
+    },
+    {
+      "bloque": "Connectors",
+      "contenidos": [
+        "Addition: besides.",
+        "Condition: if not.",
+        "Cause-reason: for this reason.",
+        "Contrast: although, though, even though, however.",
+        "Exemplification: for instance.",
+        "Purpose: in order to.",
+        "Time-sequence-conclusion: first, second, third, in the end, after that."
+      ]
+    },
+    {
+      "bloque": "Phrasal verbs",
+      "contenidos": [
+        "ask for, get along, take after, look (it) up, look forward to + noun/verb+ing, find out, run into, run out of, take off vs land, work out."
+      ]
+    },
+    {
+      "bloque": "Vocabulario",
+      "contenidos": [
+        "Free time and hobbies",
+        "Looking for a job",
+        "Media: Press / TV / Radio / Internet",
+        "The body",
+        "Health and Medicine",
+        "Sports",
+        "Entertainment",
+        "Changes in military life - Moving house and jobs",
+        "Modes of address",
+        "Briefings"
+      ]
+    },
+    {
+      "bloque": "Actividades de evaluación",
+      "contenidos": [
+        "Comprensión Lectora: reconocimiento de tipos de texto, estrategias de lecto-comprensión y relaciones lógicas.",
+        "Producción Escrita: narraciones, cartas y correos informales y formales, textos autobiográficos y biografías.",
+        "Comprensión Auditiva: identificación de temas, información general y específica, función comunicativa, inferencia y selección de información.",
+        "Producción Oral: interacciones sencillas, intercambio de ideas y opiniones, descripción y comparación de situaciones y experiencias."
+      ]
+    }
+  ],
+  "reflexion_intercultural": [
+    "Modes of address: el registro y las formas de tratamiento varían según la relación entre los interlocutores y el contexto cultural.",
+    "Changes in military life - Moving house and jobs: mudanzas y cambios de destino afectan a la familia y a la vida cotidiana en distintas culturas.",
+    "Briefings: la transmisión clara y ordenada de información facilita la comprensión entre personas de distintas procedencias.",
+    "La comunicación en situaciones altamente predecibles de la vida cotidiana requiere adaptar el discurso a los sentimientos, actitudes y expresiones de deseo del interlocutor."
+  ],
+  "gramatica": [
+    {
+      "tema": "present-perfect-simple",
+      "detalle": "Present Perfect Simple with ever, never, just, already, yet, since, for, how long.",
+      "evaluable": true
+    },
+    {
+      "tema": "present-perfect-continuous",
+      "detalle": "Present Perfect Continuous.",
+      "evaluable": true
+    },
+    {
+      "tema": "present-perfect-vs-past",
+      "detalle": "Present Perfect Simple vs. Simple Past.",
+      "evaluable": true
+    },
+    {
+      "tema": "past-time-clauses",
+      "detalle": "Past Simple in time clauses in the past: when, before, after, as soon as, since.",
+      "evaluable": true
+    },
+    {
+      "tema": "past-continuous",
+      "detalle": "Past Continuous with 'as'.",
+      "evaluable": true
+    },
+    {
+      "tema": "modals",
+      "detalle": "can/could/be able to; should-ought to (advice); may-might (probability); have to vs. must; must / can't (conclusion). Only for recognition, especially in picture descriptions.",
+      "evaluable": true
+    },
+    {
+      "tema": "conditionals-0-1-2",
+      "detalle": "Conditional sentences: Type 0, Type 1, Type 2.",
+      "evaluable": true
+    },
+    {
+      "tema": "used-to",
+      "detalle": "Used to (past habits or states).",
+      "evaluable": true
+    },
+    {
+      "tema": "comparatives",
+      "detalle": "Comparative and superlative forms. Regular and irregular. Adjectives and adverbs. Comparison: as / not as + adjective or adverb... + as; as many / as much + adjective or adverb... + as.",
+      "evaluable": true
+    },
+    {
+      "tema": "participial-adjectives",
+      "detalle": "Participial adjectives ('ing', 'ed').",
+      "evaluable": true
+    },
+    {
+      "tema": "gerunds-infinitives",
+      "detalle": "Gerunds & Infinitives: before/after + ing; verb + infinitive (ask, prefer, need, tell, want, would like); adjective + infinitive (It's difficult/easy to understand); verb + gerunds (love, like, enjoy, dislike, hate); gerund as subject or object (only for recognition, not directly tested).",
+      "evaluable": true
+    },
+    {
+      "tema": "reflexives",
+      "detalle": "Reflexive pronouns.",
+      "evaluable": true
+    },
+    {
+      "tema": "determiners-pronouns",
+      "detalle": "Both, None, Either, Neither + of them; All, Most + of them (only for recognition). Rejoinders: I do too vs. I don't. Too vs. enough.",
+      "evaluable": true
+    },
+    {
+      "tema": "indefinite-compounds",
+      "detalle": "Indefinite compounds: some/any/every + one/-body/-thing/-where; no/any + one/-body/-thing/-where.",
+      "evaluable": true
+    },
+    {
+      "tema": "relative-clauses",
+      "detalle": "Relative clauses for people and things with 'who, which, that'.",
+      "evaluable": true
+    },
+    {
+      "tema": "embedded-questions",
+      "detalle": "Embedded questions (only for recognition, not directly tested).",
+      "evaluable": false
+    },
+    {
+      "tema": "question-tags",
+      "detalle": "Question tags and short answers (Simple Present, Simple Past, Present Continuous, Simple Future, modals: can, must).",
+      "evaluable": true
+    },
+    {
+      "tema": "connectors",
+      "detalle": "Connectors. Addition: besides; condition: if not; cause-reason: for this reason; contrast: although, though, even though, however; exemplification: for instance; purpose: in order to; time-sequence-conclusion: first, second, third, in the end, after that.",
+      "evaluable": true
+    },
+    {
+      "tema": "phrasal-verbs",
+      "detalle": "Phrasal verbs: ask for, get along, take after, look (it) up, look forward to + noun/verb+ing, find out, run into, run out of, take off vs land, work out.",
+      "evaluable": true
+    },
+    {
+      "tema": "passive-voice",
+      "detalle": "Passive voice (present, past). Only for recognition, not directly tested.",
+      "evaluable": false
+    },
+    {
+      "tema": "prepositions",
+      "detalle": "Dependent prepositions.",
+      "evaluable": true
+    },
+    {
+      "tema": "past-perfect",
+      "detalle": "Past Perfect. Only for recognition, not directly tested.",
+      "evaluable": false
+    }
+  ],
+  "vocabulario": [
+    {
+      "tema": "hobbies",
+      "detalle": "Free time and hobbies.",
+      "evaluable": true
+    },
+    {
+      "tema": "job-search",
+      "detalle": "Looking for a job.",
+      "evaluable": true
+    },
+    {
+      "tema": "media",
+      "detalle": "Media: Press / TV / Radio / Internet.",
+      "evaluable": true
+    },
+    {
+      "tema": "body-health",
+      "detalle": "The body. Health and Medicine.",
+      "evaluable": true
+    },
+    {
+      "tema": "sports",
+      "detalle": "Sports.",
+      "evaluable": true
+    },
+    {
+      "tema": "entertainment",
+      "detalle": "Entertainment.",
+      "evaluable": true
+    },
+    {
+      "tema": "military-life-changes",
+      "detalle": "Changes in military life - Moving house and jobs.",
+      "evaluable": true
+    },
+    {
+      "tema": "intercultural",
+      "detalle": "Modes of address.",
+      "evaluable": true
+    },
+    {
+      "tema": "briefing",
+      "detalle": "Briefings.",
+      "evaluable": true
+    },
+    {
+      "tema": "social-life",
+      "detalle": "Variadas situaciones altamente predecibles de la vida cotidiana; sentimientos, actitudes y expresiones de deseo.",
+      "evaluable": true
+    },
+    {
+      "tema": "life-changes",
+      "detalle": "Narración de experiencias y conocimientos acerca de viviendas, hábitos, hechos del pasado, planes y expectativas.",
+      "evaluable": true
+    },
+    {
+      "tema": "biographies",
+      "detalle": "Textos literarios. Biografías. Texto autobiográfico y biografía de terceros.",
+      "evaluable": true
+    },
+    {
+      "tema": "environment",
+      "detalle": "Folletos turísticos y artículos de periódicos y revistas sobre hechos de la realidad.",
+      "evaluable": true
+    }
+  ],
+  "actos_de_habla": [
+    {
+      "acto": "Comenzar, sostener y finalizar interacciones sencillas",
+      "detalle": "Producción Oral, punto 1.",
+      "temas": ["ask-give-info", "speaking"]
+    },
+    {
+      "acto": "Intercambiar ideas y opiniones sobre temas habituales de manera espontánea",
+      "detalle": "Producción Oral, punto 2.",
+      "temas": ["express-opinion", "suggest-advise", "negotiate-agree", "recommend"]
+    },
+    {
+      "acto": "Describir y comparar situaciones, actividades y experiencias personales o de terceros",
+      "detalle": "Producción Oral, punto 3.",
+      "temas": ["describe-photo", "comparatives", "social-life"]
+    },
+    {
+      "acto": "Narrar experiencias, hábitos, hechos del pasado, planes y expectativas",
+      "detalle": "Producción Escrita, redacción de narraciones.",
+      "temas": ["narrate-past", "used-to", "life-changes"]
+    },
+    {
+      "acto": "Postularse para un puesto de trabajo mediante carta o correo electrónico formal",
+      "detalle": "Producción Escrita.",
+      "temas": ["job-search", "writing"]
+    }
+  ],
+  "evaluacion": {
+    "lectora": [
+      "1. Reconocer diferentes tipos de textos: artículos de periódicos y revistas sobre hechos de la realidad; folletos turísticos; textos literarios; biografías.",
+      "2. Aplicar las estrategias de lecto-comprensión integrando los objetivos de niveles 1 y 2 para: reconocer el tema principal; buscar información específica; identificar referentes; inferir significados.",
+      "3. Identificar relaciones de causa-efecto, consecuencia, condición, secuencias lógicas, contrastes, adición y propósito."
+    ],
+    "escrita": [
+      "Redacción de narración de experiencias y/o conocimientos acerca de viviendas, hábitos, hechos del pasado, planes y expectativas.",
+      "Redacción de carta o correo electrónico informal.",
+      "Redacción de carta o correo electrónico formal postulándose para un puesto de trabajo.",
+      "Redacción de texto autobiográfico y de biografía de terceros."
+    ],
+    "auditiva": [
+      "1. Identificar el tema del texto oral.",
+      "2. Buscar información general y específica.",
+      "3. Distinguir la función comunicativa de un texto. Ejemplo: narración, descripción, información.",
+      "4. Inferir información.",
+      "5. Demostrar comprensión de palabras y frases conocidas en diferentes contextos.",
+      "6. Seleccionar información relevante para cumplimentar una tarea."
+    ],
+    "oral": [
+      "1. Comenzar, sostener y finalizar interacciones sencillas.",
+      "2. Intercambiar ideas y opiniones sobre temas habituales de manera espontánea.",
+      "3. Describir y comparar situaciones, actividades y experiencias personales o de terceros."
+    ]
+  },
+  "material": {
+    "basico": [
+      "ENGLISH FILE - PRE-INTERMEDIATE - 5th EDITION",
+      "Cuadernillo de actividades adicionales recopiladas o preparadas por el departamento."
+    ],
+    "alternativo": [
+      "Cutting Edge Pre-Intermediate 3rd edition. Pearson",
+      "Headway Pre-Intermediate 5th edition. OUP",
+      "Focus on Grammar Intermediate Pearson Education",
+      "Grammar in Use Intermediate 4th edition. Raymond Murphy. Cambridge.",
+      "English Grammar in Use 5th edition. Raymond Murphy. Cambridge"
+    ],
+    "sitografia": [
+      "https://elllo.org/",
+      "https://www.onestopenglish.com/",
+      "https://learnenglish.britishcouncil.org/",
+      "https://www.liveworksheets.com/worksheets"
+    ]
+  },
+  "fuente": "content/raw/txt/03-Escuela-Idiomas-Programa-Ingles-Nivel-3.txt (PDF original: content/raw/03-Escuela-Idiomas-Programa-Ingles-Nivel-3.pdf; https://ecidiomas.ejercito.mil.ar/files/Programas/Ingles/03-Escuela-Idiomas-Programa-Ingles-Nivel-3.pdf)"
+}

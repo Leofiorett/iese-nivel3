@@ -1,0 +1,366 @@
+{
+  "track": "itm",
+  "titulo": "IDIOMA INGLÉS TÉCNICO MILITAR – PROGRAMA DE NIVEL 3",
+  "nivel": "Nivel 3",
+  "equivalencia": "NATO STANAG 3333 - Minimum Professional (B1+ B2 Common European Framework)",
+  "carga_horaria": "200 horas reloj / 268 horas cátedra.",
+  "objetivo_general": "Que el alumno asimile contenidos de la lengua inglesa de nivel avanzado para comunicarse satisfactoriamente en el ámbito militar; sea capaz de, a través de un proceso activo de aprendizaje, inferir, deducir y operar conceptualizaciones y nociones aplicables a situaciones específicas de las fuerzas asignadas a misiones de paz y humanitarias de las Naciones Unidas; incorpore el vocabulario específico militar para su aplicación apropiada en contextos comunicativos avanzados; y posea la habilidad de interactuar con los contingentes de los diferentes países y las ONGs con fluidez y precisión.",
+  "notas": "Las expectativas de logro se enuncian en el programa como 'Expectativas de logro: Que el alumno...'. Datos de contacto: Av. Cabildo 65 2do Piso (CABA) - 11-4576-5655 int. 7939; cursos presenciales y online sincrónicos: secridiomas@seadea.edu.ar; cursos a distancia Inglés 'CLOSER': closerea@seadea.edu.ar.",
+  "expectativas": [
+    "Asimilar contenidos de la lengua inglesa de nivel avanzado para comunicarse satisfactoriamente en el ámbito militar.",
+    "Ser capaz de, a través de un proceso activo de aprendizaje, inferir, deducir y operar conceptualizaciones y nociones aplicables a situaciones específicas de las fuerzas asignadas a misiones de paz y humanitarias de las Naciones Unidas.",
+    "Incorporar el vocabulario específico militar para su aplicación apropiada en contextos comunicativos avanzados.",
+    "Poseer la habilidad de interactuar con los contingentes de los diferentes países y las ONGs con fluidez y precisión."
+  ],
+  "competencias_tematicas": [
+    {
+      "bloque": "Contenidos gramaticales",
+      "contenidos": [
+        "Review of present tenses: dynamic and stative verbs",
+        "Sentence structure",
+        "Simple and compound sentences",
+        "Past Simple and Continuous",
+        "Present Perfect and Present Perfect continuous",
+        "Likes and dislikes",
+        "Contrasts and concession",
+        "Future forms with will",
+        "Comment, example and generalisation",
+        "Real and unreal conditionals",
+        "Reported speech",
+        "Referencing words",
+        "Past Perfect and Past Simple",
+        "Past conditional sentences",
+        "Reported questions and instructions",
+        "Defining and non-defining relative clauses",
+        "To-infinitive / -ing forms",
+        "Vague language",
+        "Clauses introduced by that",
+        "Past habits",
+        "Subordinating conjunctions (as long as, even if, if, unless, whether or not)",
+        "Time clauses",
+        "Reporting verbs in the passive",
+        "Clauses of reason",
+        "Conclusions",
+        "Cause and effect"
+      ]
+    },
+    {
+      "bloque": "Vocabulario",
+      "contenidos": [
+        "Misiones en el extranjero",
+        "Asignación de nuevas funciones",
+        "Instalaciones médicas",
+        "Sesión informativa (Briefing)",
+        "Informe de funciones",
+        "Oficiales y suboficiales",
+        "Servicio militar, alistamiento, carrera militar, conscriptos y profesionales",
+        "Ejercicios militares",
+        "Asistencia humanitaria en desastres naturales",
+        "Organizaciones no gubernamentales y militares",
+        "En el terreno. Trabajando con intérpretes",
+        "Concepto de 'strategic corporal'",
+        "Operación de Ayuda Rápida",
+        "Líderes y liderazgos. Personajes memorables",
+        "Dilemas de mando",
+        "Ejercicios Militares: reunión de personal, informes y retroalimentación",
+        "Aterrizajes de emergencia",
+        "Cuerpo de Ingenieros militares",
+        "Comisión de servicios",
+        "Habilidades en el campo de batalla (mobility, counter-mobility, survivability)",
+        "Corresponsables integrados",
+        "Los militares y los medios de comunicación",
+        "Leyes de conflicto armado",
+        "Equipos de trabajos",
+        "Organización de conferencias",
+        "Grupos aéreos de tareas especiales",
+        "Rescate de Rehenes",
+        "Mujeres en fuerzas especiales",
+        "Coalición multinacional",
+        "Guerra: las cuatro generaciones"
+      ]
+    },
+    {
+      "bloque": "Actividades de evaluación",
+      "contenidos": [
+        "Comprensión Lectora: interpretar material escrito complejo vinculado a la supervivencia social y militar; comprender documentación específica y textos avanzados sobre vida militar; identificar el mensaje principal y la información específica en textos sobre misiones en el extranjero, conflicto armado, asistencia humanitaria y organizaciones no gubernamentales.",
+        "Producción escrita: notas, mensajes de correo electrónico, correspondencia formal e informal, invitaciones y respuestas; listas, procedimientos y órdenes de operaciones; órdenes de despliegue; textos argumentativos avanzados sobre temáticas militares.",
+        "Comprensión Auditiva: comprender discursos y conversaciones de cierta complejidad sobre situaciones militares; distinguir la función comunicativa; identificar información general y específica.",
+        "Producción Oral: participar en conversaciones sobre una amplia gama de temas militares expresando opiniones y argumentos de manera clara y estructurada; presentar descripciones detalladas y explicar puntos de vista con fluidez y precisión; desenvolverse en sesiones de instrucciones y situaciones sociales del ámbito militar con confianza y exactitud."
+      ]
+    }
+  ],
+  "gramatica": [
+    {
+      "tema": "tenses-review",
+      "detalle": "Review of present tenses: dynamic and stative verbs. Likes and dislikes. Comment, example and generalisation. Future forms with will.",
+      "evaluable": true
+    },
+    {
+      "tema": "sentence-structure",
+      "detalle": "Sentence structure. Simple and compound sentences. Referencing words. Clauses introduced by that.",
+      "evaluable": true
+    },
+    {
+      "tema": "past-tenses",
+      "detalle": "Past Simple and Continuous. Past Perfect and Past Simple. Past habits.",
+      "evaluable": true
+    },
+    {
+      "tema": "present-perfect-itm",
+      "detalle": "Present Perfect and Present Perfect continuous.",
+      "evaluable": true
+    },
+    {
+      "tema": "conditionals-itm",
+      "detalle": "Real and unreal conditionals. Past conditional sentences.",
+      "evaluable": true
+    },
+    {
+      "tema": "reported-speech",
+      "detalle": "Reported speech. Reported questions and instructions.",
+      "evaluable": true
+    },
+    {
+      "tema": "relative-clauses-itm",
+      "detalle": "Defining and non-defining relative clauses.",
+      "evaluable": true
+    },
+    {
+      "tema": "infinitive-ing",
+      "detalle": "To-infinitive / -ing forms.",
+      "evaluable": true
+    },
+    {
+      "tema": "vague-language",
+      "detalle": "Vague language.",
+      "evaluable": true
+    },
+    {
+      "tema": "subordinating-conjunctions",
+      "detalle": "Subordinating conjunctions (as long as, even if, if, unless, whether or not). Time clauses. Contrasts and concession.",
+      "evaluable": true
+    },
+    {
+      "tema": "reporting-passive",
+      "detalle": "Reporting verbs in the passive.",
+      "evaluable": true
+    },
+    {
+      "tema": "cause-effect-itm",
+      "detalle": "Clauses of reason. Conclusions. Cause and effect.",
+      "evaluable": true
+    }
+  ],
+  "vocabulario": [
+    {
+      "tema": "overseas-missions",
+      "detalle": "Misiones en el extranjero.",
+      "evaluable": true
+    },
+    {
+      "tema": "ranks-career",
+      "detalle": "Asignación de nuevas funciones. Oficiales y suboficiales. Servicio militar, alistamiento, carrera militar, conscriptos y profesionales.",
+      "evaluable": true
+    },
+    {
+      "tema": "medical-facilities",
+      "detalle": "Instalaciones médicas.",
+      "evaluable": true
+    },
+    {
+      "tema": "briefing",
+      "detalle": "Sesión informativa (Briefing). Informe de funciones. Ejercicios militares: reunión de personal, informes y retroalimentación.",
+      "evaluable": true
+    },
+    {
+      "tema": "military-exercises",
+      "detalle": "Ejercicios militares. Comisión de servicios.",
+      "evaluable": true
+    },
+    {
+      "tema": "humanitarian-assistance",
+      "detalle": "Asistencia humanitaria en desastres naturales.",
+      "evaluable": true
+    },
+    {
+      "tema": "ngos",
+      "detalle": "Organizaciones no gubernamentales y militares.",
+      "evaluable": true
+    },
+    {
+      "tema": "interpreters",
+      "detalle": "En el terreno. Trabajando con intérpretes.",
+      "evaluable": true
+    },
+    {
+      "tema": "strategic-corporal",
+      "detalle": "Concepto de 'strategic corporal'. Corresponsables integrados.",
+      "evaluable": true
+    },
+    {
+      "tema": "rapid-response",
+      "detalle": "Operación de Ayuda Rápida.",
+      "evaluable": true
+    },
+    {
+      "tema": "leadership",
+      "detalle": "Líderes y liderazgos. Personajes memorables.",
+      "evaluable": true
+    },
+    {
+      "tema": "command-dilemmas",
+      "detalle": "Dilemas de mando.",
+      "evaluable": true
+    },
+    {
+      "tema": "emergency-landings",
+      "detalle": "Aterrizajes de emergencia.",
+      "evaluable": true
+    },
+    {
+      "tema": "engineer-corps",
+      "detalle": "Cuerpo de Ingenieros militares.",
+      "evaluable": true
+    },
+    {
+      "tema": "battlefield-skills",
+      "detalle": "Habilidades en el campo de batalla (mobility, counter-mobility, survivability).",
+      "evaluable": true
+    },
+    {
+      "tema": "media-military",
+      "detalle": "Los militares y los medios de comunicación.",
+      "evaluable": true
+    },
+    {
+      "tema": "loc",
+      "detalle": "Leyes de conflicto armado.",
+      "evaluable": true
+    },
+    {
+      "tema": "opsec",
+      "detalle": "Seguridad operacional (OPSEC) en la correspondencia formal e informal, los informes y las operaciones en el terreno.",
+      "evaluable": true
+    },
+    {
+      "tema": "task-forces",
+      "detalle": "Equipos de trabajos. Organización de conferencias. Grupos aéreos de tareas especiales.",
+      "evaluable": true
+    },
+    {
+      "tema": "hostage-rescue",
+      "detalle": "Rescate de Rehenes.",
+      "evaluable": true
+    },
+    {
+      "tema": "women-armed-forces",
+      "detalle": "Mujeres en fuerzas especiales.",
+      "evaluable": true
+    },
+    {
+      "tema": "coalition",
+      "detalle": "Coalición multinacional.",
+      "evaluable": true
+    },
+    {
+      "tema": "generations-of-warfare",
+      "detalle": "Guerra: las cuatro generaciones.",
+      "evaluable": true
+    },
+    {
+      "tema": "area-control",
+      "detalle": "Control y aseguramiento del área de operaciones.",
+      "evaluable": true
+    },
+    {
+      "tema": "communications",
+      "detalle": "Comunicaciones y frecuencias en operaciones; torre de control de Teherán, frecuencia 141.0, en el modelo de examen.",
+      "evaluable": true
+    },
+    {
+      "tema": "logistics",
+      "detalle": "Transporte de suministros humanitarios, peso de despegue, alcance y combustible en la misión de socorro a Bam, Irán.",
+      "evaluable": true
+    },
+    {
+      "tema": "equipment",
+      "detalle": "Equipamiento: KC-135, reabastecimiento en vuelo, radar de aproximación, calles de rodaje y pista.",
+      "evaluable": true
+    },
+    {
+      "tema": "military-life-changes",
+      "detalle": "Asignación de nuevas funciones y cambios de destino en la carrera militar.",
+      "evaluable": true
+    },
+    {
+      "tema": "intercultural",
+      "detalle": "Interacción con contingentes de diferentes países y organizaciones no gubernamentales; trabajo con intérpretes.",
+      "evaluable": true
+    }
+  ],
+  "actos_de_habla": [
+    {
+      "acto": "Participar activamente en conversaciones sobre temas militares con opiniones y argumentos claros y estructurados",
+      "detalle": "Producción Oral, punto 1.",
+      "temas": ["express-opinion", "leadership", "pros-cons"]
+    },
+    {
+      "acto": "Presentar descripciones detalladas y explicar puntos de vista con fluidez y precisión",
+      "detalle": "Producción Oral, punto 2.",
+      "temas": ["describe-photo", "equipment", "speaking"]
+    },
+    {
+      "acto": "Desenvolverse en sesiones de instrucciones y situaciones sociales del ámbito militar",
+      "detalle": "Producción Oral, punto 3.",
+      "temas": ["brief-orders", "briefing", "ask-give-info"]
+    },
+    {
+      "acto": "Redactar correspondencia e invitaciones y responderlas aceptando, rechazando o agradeciendo",
+      "detalle": "Producción escrita.",
+      "temas": ["writing", "ask-give-info"]
+    },
+    {
+      "acto": "Escribir listas, procedimientos, órdenes de operaciones y de despliegue",
+      "detalle": "Producción escrita.",
+      "temas": ["brief-orders", "logistics", "reporting-passive"]
+    },
+    {
+      "acto": "Redactar textos argumentativos avanzados sobre temáticas militares",
+      "detalle": "Producción escrita.",
+      "temas": ["pros-cons", "command-dilemmas", "loc"]
+    }
+  ],
+  "evaluacion": {
+    "lectora": [
+      "Que el alumno logre interpretar material escrito complejo directamente relacionado con situaciones cotidianas de supervivencia social y militar.",
+      "Que el alumno logre comprender documentación específica.",
+      "Que el alumno logre comprender textos de nivel avanzado relacionados con la vida militar para desempeñarse en contextos de habla inglesa.",
+      "Que el alumno logre identificar el mensaje principal e información específica en distintos tipos de texto relacionados con misiones en el extranjero, conflicto armado, asistencia humanitaria, organizaciones no gubernamentales, etc."
+    ],
+    "escrita": [
+      "Que el alumno logre producir notas, mensajes de correo electrónico, correspondencia formal e informal, invitaciones y sus respuestas aceptando, rechazando o agradeciendo.",
+      "Que el alumno logre escribir listas, procedimientos y órdenes de operaciones.",
+      "Que el alumno logre producir órdenes de despliegue.",
+      "Que el alumno logre redactar textos argumentativos de nivel avanzado sobre temáticas del ámbito militar."
+    ],
+    "auditiva": [
+      "Que el alumno logre comprender discursos y conversaciones de cierta complejidad sobre situaciones del ámbito militar.",
+      "Que el alumno logre distinguir la función comunicativa de un texto oral de nivel avanzado.",
+      "Que el alumno logre identificar información general y específica."
+    ],
+    "oral": [
+      "Que el alumno logre participar activamente en conversaciones sobre una amplia gama de temas del ámbito militar, expresando opiniones y argumentos de manera clara y estructurada.",
+      "Que el alumno logre presentar descripciones detalladas y explicar puntos de vista con cierta fluidez y precisión.",
+      "Que el alumno logre desenvolverse en sesiones de instrucciones y situaciones sociales del ámbito militar con confianza y exactitud."
+    ]
+  },
+  "material": {
+    "basico": [
+      "Campaign 3 English for the Military - Student's Book & Activity Book - Simon Mellor-Clark, Macmillan",
+      "Campaign - Dictionary of Military Terms, Macmillan"
+    ],
+    "alternativo": [],
+    "sitografia": []
+  },
+  "fuente": "content/raw/txt/Escuela-Idiomas-Programa-ITM-Nivel-3.txt (PDF original: content/raw/Escuela-Idiomas-Programa-ITM-Nivel-3.pdf; https://ecidiomas.ejercito.mil.ar/files/Programas/ITM/Escuela-Idiomas-Programa-ITM-Nivel-3.pdf)"
+}

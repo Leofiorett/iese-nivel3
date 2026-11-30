@@ -1,0 +1,23 @@
+services:
+  api:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.api
+    ports:
+      - "8400:8400"
+    volumes:
+      - iese-db:/app/data
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.web
+    ports:
+      - "5274:80"
+    depends_on:
+      - api
+    restart: unless-stopped
+
+volumes:
+  iese-db:
