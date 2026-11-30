@@ -133,6 +133,30 @@ const muestras = [
       </div>
     </section>
 
+    <section class="card card-hover overflow-hidden border-l-4 border-l-[#b8912e]">
+      <div class="grid items-center gap-6 lg:grid-cols-[1.05fr_0.95fr]">
+        <img
+          :src="assetUrl('ludmila-fioretto.svg')"
+          class="w-full rounded-lg border border-slate-200 shadow-sm"
+          alt="Retrato ilustrativo de Ludmila Fioretto, docente certificada"
+        />
+        <div>
+          <p class="eyebrow text-blue-700">Tu guía de estudio</p>
+          <h2 class="section-heading mt-2 text-2xl">Ludmila Fioretto</h2>
+          <div class="gold-rule my-4"></div>
+          <p class="text-sm font-bold text-[#0b1f3a]">Docente certificada</p>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">
+            Te acompaña durante el recorrido del Nivel 3: programas oficiales, práctica con KEY,
+            escritura, oral y simulacros cronometrados.
+          </p>
+          <p class="mt-3 text-xs text-slate-400">
+            Personaje ilustrativo creado para la plataforma IESE Nivel 3.
+          </p>
+          <RouterLink class="btn mt-5" to="/simulacro/general/1">Empezar a estudiar</RouterLink>
+        </div>
+      </div>
+    </section>
+
     <section class="card">
       <div class="mb-5 flex flex-wrap items-center gap-3">
         <span class="icon-box bg-[#0b1f3a]">
