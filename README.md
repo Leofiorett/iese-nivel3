@@ -67,7 +67,7 @@ cd frontend && npm run build && npm run lint
 ```
 backend/    FastAPI + SQLModel + SQLite (progreso, intentos, SRS, producciones)
 content/    programas/, temas/, examenes/, audio/, images/, raw/, sources.json
-            Las fotos campus-* son de Pexels (licencia gratuita); los estímulos de examen son oficiales.
+            Las fotos campus-* y ludmila-fioretto.jpg son de Pexels (licencia gratuita; retrato por Vitor Diniz); los estímulos de examen son oficiales.
 frontend/   Vue 3 + TypeScript + Vite + Tailwind
 scripts/    ingesta, extracción, transcripción y validación
 docker/     Dockerfiles y configuración de nginx

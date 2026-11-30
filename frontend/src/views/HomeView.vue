@@ -135,11 +135,16 @@ const muestras = [
 
     <section class="card card-hover overflow-hidden border-l-4 border-l-[#b8912e]">
       <div class="grid items-center gap-6 lg:grid-cols-[1.05fr_0.95fr]">
-        <img
-          :src="assetUrl('ludmila-fioretto.svg')"
-          class="w-full rounded-lg border border-slate-200 shadow-sm"
-          alt="Retrato ilustrativo de Ludmila Fioretto, docente certificada"
-        />
+        <div class="relative overflow-hidden rounded-lg border border-slate-200 shadow-sm">
+          <img
+            :src="mediaUrl('content/images/ludmila-fioretto.jpg')"
+            class="h-[26rem] w-full object-cover object-top"
+            alt="Foto de stock de una joven sonriente con pelo largo y rulos castaño claro"
+          />
+          <span class="absolute bottom-3 left-3 rounded-full bg-[#0b1f3a]/90 px-3 py-1 text-[10px] font-bold uppercase tracking-wide text-white">
+            Imagen ilustrativa · stock
+          </span>
+        </div>
         <div>
           <p class="eyebrow text-blue-700">Tu guía de estudio</p>
           <h2 class="section-heading mt-2 text-2xl">Ludmila Fioretto</h2>
@@ -150,7 +155,7 @@ const muestras = [
             escritura, oral y simulacros cronometrados.
           </p>
           <p class="mt-3 text-xs text-slate-400">
-            Personaje ilustrativo creado para la plataforma IESE Nivel 3.
+            Foto de stock usada como referencia visual; no corresponde a una persona real identificable.
           </p>
           <RouterLink class="btn mt-5" to="/simulacro/general/1">Empezar a estudiar</RouterLink>
         </div>
