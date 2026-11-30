@@ -137,9 +137,9 @@ const muestras = [
       <div class="grid items-center gap-6 lg:grid-cols-[1.05fr_0.95fr]">
         <div class="relative overflow-hidden rounded-lg border border-slate-200 shadow-sm">
           <img
-            :src="mediaUrl('content/images/ludmila-fioretto-rulos-rosa.jpg')"
+            :src="mediaUrl('content/images/ludmila-fioretto-elegida.jpg')"
             class="h-[26rem] w-full object-cover object-top"
-            alt="Foto de stock de una joven sonriente con rulos sobre fondo rosa"
+            alt="Foto de Pexels elegida para el retrato de Ludmila Fioretto"
           />
           <span class="absolute bottom-3 left-3 rounded-full bg-[#0b1f3a]/90 px-3 py-1 text-[10px] font-bold uppercase tracking-wide text-white">
             Retrato de referencia
