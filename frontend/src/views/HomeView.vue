@@ -142,7 +142,7 @@ const muestras = [
             alt="Foto de stock de una joven sonriente con pelo largo y rulos castaño claro"
           />
           <span class="absolute bottom-3 left-3 rounded-full bg-[#0b1f3a]/90 px-3 py-1 text-[10px] font-bold uppercase tracking-wide text-white">
-            Imagen ilustrativa · stock
+            Retrato de referencia
           </span>
         </div>
         <div>
@@ -155,7 +155,7 @@ const muestras = [
             escritura, oral y simulacros cronometrados.
           </p>
           <p class="mt-3 text-xs text-slate-400">
-            Foto de stock usada como referencia visual; no corresponde a una persona real identificable.
+            Foto de referencia de stock; no identifica a una persona concreta.
           </p>
           <RouterLink class="btn mt-5" to="/simulacro/general/1">Empezar a estudiar</RouterLink>
         </div>
